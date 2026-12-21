@@ -41,3 +41,7 @@ Costo total: 91,5 créditos de kie (de 330 a 238,5), incluida 1 tarea de prueba 
 - **Cuero** (`agenda_cuero.jpg`): agenda de cuero camel con esquinas de bronce, elástico y cinta; cara sutil grabada en dorado; brazos y piernas de alambre dorado.
 - **Sin cara** (`agenda_sin_cara.jpg`): lino verde oliva con cierre de bronce; se expresa solo con el cuerpo (se inclina, se abre, la cinta se mueve).
 - **Dorado** (`agenda_dorado.jpg`): tapa crema con cara de línea dorada, pestañas y rubor, birome dorada y botitas con taco.
+
+## Elenco final y escena de prueba
+- Elegidos: **protagonista aspiracional** + **agenda de cuero**. Ver `docs/05_biblia_personajes.md`.
+- `escena_elenco.jpg` (Nano Banana Pro, 18 créditos) y `escena_elenco_kling.mp4` (Kling 2.6, 63 créditos): son las 3 a. m. y ella mira el celular preocupada; la agenda la mira desde la mesa de luz y levanta el brazo para consolarla.
