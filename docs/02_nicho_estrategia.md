@@ -59,3 +59,8 @@ Lo que funciona en inglés, ruso o italiano y todavía no se hizo bien en españ
 2. Producir primero **3–4 shorts** de ese guion (es más barato que el largo) y subirlos intercalados.
 3. A los 3–4 días, mirar "visto vs. deslizado" (≥ 70 %) y % visto.
 4. Si funcionan, se produce el largo y el resto de los shorts. Si no, se prueba el concepto B con el mismo método.
+
+## Decisión (21-dic-2026): solo shorts al comienzo
+- Se publican **solo shorts** hasta que el canal levante. Los videos largos se hacen después.
+- **Señal para pasar al largo:** un short que rinde muy por encima del resto (vistas y suscriptores ganados). Su tema se convierte en el primer video largo.
+- **Ritmo sugerido:** 3–4 shorts por semana, preparados en tandas de 4–5 guiones para no depender del día a día.
