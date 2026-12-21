@@ -8,6 +8,13 @@
 | **Metricool** (conectado) | Programar en YouTube, TikTok e IG y leer métricas | Al publicar y medir |
 | **Make** | Automatizar pasos repetidos (por ejemplo: guion aprobado → aviso; video listo → borrador en Metricool) | Más adelante, cuando haya un paso que se repita igual cada semana |
 
+## Decisión tras las pruebas (21-dic-2026)
+El escenario 3D del curso (estilo ricksclips) queda descartado: se ve igual al de otro canal. El flujo nuevo es:
+1. **Escenas ilustradas** con Nano Banana Pro, usando la libreta, el chico y la chica como referencias (estilo 2D plano propio).
+2. **Movimiento barato en código** (ffmpeg/Python): zoom, paneo y parallax por capas, más subtítulos, stickers y sonido de la fábrica.
+3. **Kling 2.6** (imagen→video) para los 2–3 momentos clave de cada short.
+Ver `mascota/prueba_estilos/`.
+
 ## Ilustraciones: lo que más importa es la consistencia
 En un canal de personaje, "impecable" quiere decir **la misma mascota idéntica en 300 videos**. Ningún generador garantiza eso si se le pide cada escena desde cero.
 
