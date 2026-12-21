@@ -26,3 +26,7 @@ Costo total: 91,5 créditos de kie (de 330 a 238,5), incluida 1 tarea de prueba 
 - `herramientas/armar_muneco.py` recorta las piezas y arma el muñeco en el formato del escenario 3D → `canal/puppets/{libreta,chico,chica}/` (rig.json + capas + preview.png).
 - Prueba en el escenario de ejemplo: `prueba_escenario/sheet.jpg` (fotos fijas) y `prueba.mp4` (9 s, sin audio; el escenario y los subtítulos en inglés son del demo).
 - Pendiente: caras de emociones por personaje (`faces`) y parpadeo (`eyes`).
+
+## Protagonista para público de mujeres 30+ (21-dic-2026)
+- `nanobanana_mujer35.jpg`: mujer de 35–40 a la que le va bien (blazer azul, suéter crema, aros dorados, reloj), con 6 emociones: sonrisa profesional, triste, ansiosa, agotada con mirada vacía, sorprendida y pensativa. 18 créditos.
+- Observación: por la cabeza grande del estilo, se ve algo más joven que 35–40. Si se elige, la próxima versión debería tener proporciones algo más altas (cabeza un poco más chica) y alguna línea de expresión suave.

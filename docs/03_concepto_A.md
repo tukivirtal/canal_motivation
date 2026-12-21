@@ -7,6 +7,15 @@
 - **Lente:** parte de algo concreto que te pasó → una gran idea que lo explica (filósofo, experimento de psicología, dato del cerebro) → qué hacer hoy.
 - **Tono:** un amigo que sabe mucho, no un gurú ni un psicólogo clínico.
 
+## Público y protagonista (decisión 21-dic-2026)
+- **Público:** mujeres de 30 años en adelante.
+- **Protagonista ("tú"):** una mujer de 35–40 **a la que le va bien** (trabajo, casa propia, independencia) y que igual tiene las preguntas de cualquier ser humano. Su éxito no es el problema ni la solución: es el contexto. El contraste "lo tiene todo resuelto por fuera… y a las 3 de la mañana igual se pregunta…" es el gancho natural.
+- **La libreta** sigue como narradora: no tiene edad ni género y funciona para cualquier público.
+- **Personajes secundarios** (más adelante): pareja, madre, amiga, jefa o jefe, hijos o la ausencia de ellos, según la historia.
+- El chico y la chica jóvenes quedan como **extras** o para cuentas futuras con otro público.
+
+**Temas que se abren con este público:** síndrome de la impostora, culpa (por trabajar, por descansar, por decir que no), cansancio que no se va con vacaciones, la crisis de los 40, maternidad elegida o no elegida, padres que envejecen, amistades que se apagan, el cuerpo y la edad, soledad en el éxito, "¿y ahora qué?" cuando ya llegaste a la meta.
+
 ## Qué aprendemos de Psych2Go Español (1,64M, 975 videos)
 - **La consistencia no está en el formato, está en el personaje y en la promesa.** Las miniaturas cambian; lo que se repite es la mascota, el trazo y la promesa de "psicología para llevar".
 - **Funciona con series que se repiten:** "Evita a este tipo de personas: EL CHISMOSO / EL EGOCÉNTRICO", "Hábitos que destruyen tu confianza #2", "¿Te irritas con facilidad?", quizzes. Cada serie es una fábrica de ideas.
