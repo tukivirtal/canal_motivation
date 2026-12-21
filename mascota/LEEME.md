@@ -30,3 +30,8 @@ Costo total: 91,5 créditos de kie (de 330 a 238,5), incluida 1 tarea de prueba 
 ## Protagonista para público de mujeres 30+ (21-dic-2026)
 - `nanobanana_mujer35.jpg`: mujer de 35–40 a la que le va bien (blazer azul, suéter crema, aros dorados, reloj), con 6 emociones: sonrisa profesional, triste, ansiosa, agotada con mirada vacía, sorprendida y pensativa. 18 créditos.
 - Observación: por la cabeza grande del estilo, se ve algo más joven que 35–40. Si se elige, la próxima versión debería tener proporciones algo más altas (cabeza un poco más chica) y alguna línea de expresión suave.
+
+## Protagonista aspiracional (estilo semirealista)
+- Dirección pedida: ilustración elegante y aspiracional, tipo editorial o Pinterest; "las mujeres no queremos vernos grandes".
+- `nanobanana_protagonista.jpg`: protagonista propia (blazer camel-terracota, top de seda marfil, pantalón crema, aros, collar y reloj dorados) con 6 emociones, más la libreta al lado. 18 créditos.
+- Para acercarla más a las referencias en la próxima versión: sombreado más suave, pestañas y rubor marcados, encuadres de medio cuerpo y primer plano.
