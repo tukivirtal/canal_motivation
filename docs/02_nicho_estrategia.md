@@ -18,11 +18,15 @@ La competencia está en el **contenedor** (filosofía, curiosidades, psicología
 
 **Nuestra ventaja:** la fábrica hace **animación propia** (personaje, mundo propio, música sin derechos). Con el mismo contenedor, el producto se ve distinto y es más difícil de copiar.
 
-## El formato escalera
-1. **Video largo** (10–15 min): un Top de 8–12 puntos o un ensayo por capítulos.
-2. **Cada punto o capítulo = 1 short** de 60–65 s, con su propio gancho y el número en pantalla.
-3. Cada short enlaza al largo ("Video relacionado").
-4. **Un guion largo = 1 largo + 8–10 shorts.** Así el guion largo no es un problema: es la fuente de todo.
+## El formato escalera (orden de PUBLICACIÓN corregido)
+La escalera es una forma de **escribir**, no el orden en que se publica.
+En YouTube, los Shorts y los videos largos se reparten por caminos distintos: que un short tenga muchas vistas no hace que el largo las tenga. Un largo en un canal nuevo casi no se muestra, porque YouTube todavía no sabe a quién recomendarlo.
+
+1. **Escribir** el guion largo como **banco de temas** (10 puntos con fuentes).
+2. **Publicar primero solo shorts**, uno por punto.
+3. **Medir:** cuando un short se dispara (muy por encima de la media del canal), ese tema ya demostró interés.
+4. **Recién ahí, producir el largo** sobre el tema que ganó, con un título pensado para la búsqueda, y enlazarlo desde ese short ("Video relacionado").
+5. Los largos se suman cuando el canal ya tiene suscriptores, o cuando el tema tiene búsqueda propia.
 
 ## Tres conceptos que escalan
 
