@@ -20,10 +20,10 @@ Filosofía y psicología para entender tu mente. Historias animadas 📓
 Lo que pasa adentro tiene explicación.
 
 ## Palabras clave del canal
-YouTube Studio → **Configuración → Canal → Información básica → Palabras clave**. Pegar tal cual (las comillas agrupan frases; 360 de 500 caracteres):
+YouTube Studio → **Configuración → Canal → Información básica → Palabras clave**. Pegar tal cual, separadas por comas (sin comillas: el campo nuevo de YouTube usa comas):
 
 ```
-Tintamental "filosofía de la mente" psicología filosofía "salud mental" mente emociones ansiedad pensamientos autoconocimiento "bienestar emocional" "desarrollo personal" mujeres "crecimiento personal" estoicismo "filosofía para la vida" "psicología femenina" "escribir un diario" journaling culpa identidad "historias animadas" sobrepensar insomnio autoestima
+Tintamental, filosofía de la mente, psicología, filosofía, salud mental, mente, emociones, ansiedad, pensamientos, autoconocimiento, bienestar emocional, desarrollo personal, mujeres, crecimiento personal, estoicismo, filosofía para la vida, psicología femenina, escribir un diario, journaling, culpa, identidad, historias animadas, sobrepensar, insomnio, autoestima
 ```
 
 Pesan poco en el algoritmo: lo que más cuenta es el título, la descripción y la retención de cada video. Sirven para que YouTube entienda el tema del canal desde el día uno.
