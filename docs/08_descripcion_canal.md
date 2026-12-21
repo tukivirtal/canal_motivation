@@ -18,3 +18,17 @@ Filosofía y psicología para entender tu mente. Historias animadas 📓
 
 ## Frase de banner
 Lo que pasa adentro tiene explicación.
+
+## Palabras clave del canal
+YouTube Studio → **Configuración → Canal → Información básica → Palabras clave**. Pegar tal cual (las comillas agrupan frases; 360 de 500 caracteres):
+
+```
+Tintamental "filosofía de la mente" psicología filosofía "salud mental" mente emociones ansiedad pensamientos autoconocimiento "bienestar emocional" "desarrollo personal" mujeres "crecimiento personal" estoicismo "filosofía para la vida" "psicología femenina" "escribir un diario" journaling culpa identidad "historias animadas" sobrepensar insomnio autoestima
+```
+
+Pesan poco en el algoritmo: lo que más cuenta es el título, la descripción y la retención de cada video. Sirven para que YouTube entienda el tema del canal desde el día uno.
+
+## Otras opciones de Configuración → Canal
+- **País de residencia:** el tuyo (define la moneda y los requisitos de monetización).
+- **Configuración avanzada → Público:** "No, no es contenido creado para niños".
+- **Valores predeterminados de subida:** idioma del video español; categoría **Educación**.
