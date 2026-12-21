@@ -26,3 +26,13 @@ Criterios: que se entienda la promesa, que suene adulto y aspiracional, que cone
 | Mi agenda interior | Directo y fácil de recordar; algo más común. |
 
 **Antes de decidir:** busca el nombre en YouTube, TikTok e Instagram, y revisa que el @ esté libre (por ejemplo, @loquenoestaenlaagenda).
+
+## Nombre corto (v2, tras el cambio a "diario")
+| Nombre | Idea | Búsqueda rápida (21-dic) |
+|---|---|---|
+| **Tintamente** ⭐ | tinta (el diario) + mente; suena a adverbio ("tintamente"): fácil de recordar, único | sin resultados en la web |
+| Querida Mente | como "Querido diario", pero a la mente; cálido | ya existe un podcast en español con ese nombre |
+| Nota Mental | la frase de todos los días | ya existe un podcast en español con ese nombre |
+| Mente Íntima | la vida interior | sin buscar |
+
+Falta comprobar el @ en YouTube, TikTok e Instagram desde la app (no se puede desde aquí).
