@@ -12,7 +12,7 @@
 - Personalidad: capaz, cálida, inteligente, cansada por dentro. Nunca caricaturizada ni "de revista falsa".
 - Emociones de referencia: sonrisa segura, agotada, ansiosa (se muerde el dedo), triste, sorprendida, pensativa.
 
-## Narradora: la agenda
+## Narrador: el diario (antes "la agenda"; ver docs/07)
 - Referencia: `mascota/agenda_cuero.jpg` (diseño elegido).
 - Agenda de cuero camel con costuras, esquinas de bronce, elástico y cinta marfil.
 - Cara sutil grabada en dorado (ojos almendrados, cejas finas, boca de línea dorada). Brazos y piernas de alambre dorado, con manos finas.

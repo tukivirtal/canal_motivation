@@ -14,6 +14,7 @@ Crear un **canal de marca** dentro de la cuenta de Google de siempre (la de 12 a
 *Los menús de YouTube cambian seguido; si un nombre no coincide, busca "canal de marca" en la ayuda de YouTube.*
 
 ## Nombre (propuestas)
+> ⚠️ Desactualizado: el concepto pasó de "agenda" a "diario". Ver `docs/07_subnicho_definido.md`.
 Criterios: que se entienda la promesa, que suene adulto y aspiracional, que conecte con la agenda y que se pueda usar en TikTok, Instagram, un libro o una app.
 
 | Nombre | Por qué |
