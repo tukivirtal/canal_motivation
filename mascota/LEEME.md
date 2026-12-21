@@ -35,3 +35,9 @@ Costo total: 91,5 créditos de kie (de 330 a 238,5), incluida 1 tarea de prueba 
 - Dirección pedida: ilustración elegante y aspiracional, tipo editorial o Pinterest; "las mujeres no queremos vernos grandes".
 - `nanobanana_protagonista.jpg`: protagonista propia (blazer camel-terracota, top de seda marfil, pantalón crema, aros, collar y reloj dorados) con 6 emociones, más la libreta al lado. 18 créditos.
 - Para acercarla más a las referencias en la próxima versión: sombreado más suave, pestañas y rubor marcados, encuadres de medio cuerpo y primer plano.
+
+## Agenda rediseñada (menos infantil), 3 propuestas
+`comparar_agendas.jpg`: arriba **cuero**, en el medio **sin cara**, abajo **dorado**. Todas con Nano Banana Pro y la protagonista como referencia de estilo, 54 créditos.
+- **Cuero** (`agenda_cuero.jpg`): agenda de cuero camel con esquinas de bronce, elástico y cinta; cara sutil grabada en dorado; brazos y piernas de alambre dorado.
+- **Sin cara** (`agenda_sin_cara.jpg`): lino verde oliva con cierre de bronce; se expresa solo con el cuerpo (se inclina, se abre, la cinta se mueve).
+- **Dorado** (`agenda_dorado.jpg`): tapa crema con cara de línea dorada, pestañas y rubor, birome dorada y botitas con taco.
