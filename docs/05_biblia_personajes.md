@@ -29,3 +29,25 @@
 ## Costos (1 crédito ≈ 0,005 USD)
 - Escena ilustrada: 18 créditos.
 - Clip de Kling de 5 s: 63 créditos.
+
+## Sistema visual: qué es fijo y qué cambia (como Psych2Go)
+En Psych2Go no cambia el personaje: cambia el **papel**. Es siempre la misma familia de muñequitos blancos con brote, a la que se le agregan accesorios (lentes, pelo de colores), colores de fondo y escenarios según el tema y la serie.
+
+**Fijo (da reconocimiento):**
+- El estilo de ilustración y la paleta base.
+- La agenda de cuero (narradora) en todos los videos.
+- La protagonista como "tú" en la mayoría de las historias.
+
+**Cambia según el tema (evita que el canal se vea repetido):**
+- **Elenco secundario** en el mismo estilo, creado a medida: jefa o jefe, pareja, madre, amiga, "la que critica", "el que te usa"…
+- **Escenario y vestuario:** oficina, cocina, auto, cena con amigas, casa de los padres.
+- **Color por serie:**
+
+| Serie | Color dominante |
+|---|---|
+| Lo que te pasa tiene nombre | terracota |
+| ¿Qué haría ___? | verde salvia |
+| Trampas de tu mente | azul noche |
+| Personas que te drenan | borravino |
+
+Esto además protege la monetización: YouTube castiga lo que parece hecho con la misma plantilla una y otra vez.
