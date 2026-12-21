@@ -19,3 +19,10 @@ Costo total: 91,5 créditos de kie (de 330 a 238,5), incluida 1 tarea de prueba 
 - **Mascota elegida: la libreta** (`nanobanana_libreta.jpg`).
 - Humano "tú": a la versión de chico se le sumaron una **chica** y una versión **neutra**, hechas con Nano Banana Pro con la libreta como referencia de estilo (`comparar_humanos.jpg`: arriba chico, en el medio chica, abajo neutro).
 - Costo de la segunda ronda: 36 créditos. Total acumulado: 127,5 créditos (quedan 202,5).
+
+## Muñecos animables (21-dic-2026)
+- Elección final: **libreta** (narradora) + **chico y chica** (el "tú", se alternan según la historia).
+- Por cada personaje se generó una **hoja de piezas** (`piezas/`) con Nano Banana Pro y su hoja de personaje como referencia (54 créditos en total).
+- `herramientas/armar_muneco.py` recorta las piezas y arma el muñeco en el formato del escenario 3D → `canal/puppets/{libreta,chico,chica}/` (rig.json + capas + preview.png).
+- Prueba en el escenario de ejemplo: `prueba_escenario/sheet.jpg` (fotos fijas) y `prueba.mp4` (9 s, sin audio; el escenario y los subtítulos en inglés son del demo).
+- Pendiente: caras de emociones por personaje (`faces`) y parpadeo (`eyes`).

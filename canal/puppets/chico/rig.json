@@ -1,0 +1,105 @@
+{
+ "version": 2,
+ "name": "chico",
+ "size": [
+  385,
+  1000
+ ],
+ "feetY": 998,
+ "layers": {
+  "legL": {
+   "file": "legL.png",
+   "box": [
+    70,
+    627,
+    140,
+    373
+   ],
+   "pivot": [
+    139.6,
+    669.3
+   ]
+  },
+  "legR": {
+   "file": "legR.png",
+   "box": [
+    176,
+    627,
+    139,
+    371
+   ],
+   "pivot": [
+    245.7,
+    669.1
+   ]
+  },
+  "armL": {
+   "file": "armL.png",
+   "box": [
+    0,
+    307,
+    143,
+    386
+   ],
+   "pivot": [
+    97.1,
+    356.9
+   ]
+  },
+  "armR": {
+   "file": "armR.png",
+   "box": [
+    243,
+    307,
+    143,
+    385
+   ],
+   "pivot": [
+    288.2,
+    356.9
+   ]
+  },
+  "body": {
+   "file": "body.png",
+   "box": [
+    60,
+    261,
+    265,
+    458
+   ],
+   "pivot": [
+    192.7,
+    682.2
+   ]
+  },
+  "head": {
+   "file": "head.png",
+   "box": [
+    39,
+    0,
+    307,
+    334
+   ],
+   "pivot": [
+    192.7,
+    306.9
+   ]
+  }
+ },
+ "order": [
+  "legL",
+  "legR",
+  "armL",
+  "armR",
+  "body",
+  "head"
+ ],
+ "head": {
+  "center": [
+   192.5,
+   160.32
+  ],
+  "diameter": 282.4
+ },
+ "skin": "#efc2a4"
+}
