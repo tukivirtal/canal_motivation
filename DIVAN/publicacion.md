@@ -1,25 +1,22 @@
-# El Diván 2.0: datos para subir los 3 shorts
+# El Diván 2.0: publicación
 
-Sugerencia: **uno por día** (no los 3 juntos), a la tarde-noche de México (19–21 h de Ciudad de México = 22–24 h de Montevideo).
-En todos: **Público:** No es para niños · **Categoría:** Comedia · **Contenido alterado o sintético:** No (animación).
+Subidos por Make (escenario **"El Diván · Subir short"**, a pedido; conexión YouTube "conn freud"), como **privados con fecha programada**. Los títulos, descripciones y etiquetas están en `seo.json`.
 
-## Día 1 — `salida/01_tropiezo.mp4`
-**Título:** Se tropezó hace 3 años y sigue pensando en eso 😭
-**Descripción:**
-¿Te pasa que recuerdas a las 3 a. m. algo vergonzoso de hace años? Se llama efecto foco: creemos que los demás nos miran mucho más de lo que realmente lo hacen (Gilovich, Medvec y Savitsky, 2000).
-#shorts #psicologia #humor #ansiedad #terapia
-**Comentario para fijar:** ¿Cuál es el momento vergonzoso que tu cerebro te recuerda cada noche? 😅
+| Short | Video | Se publica (México) | Se publica (Montevideo) |
+|---|---|---|---|
+| 01 Tropiezo (efecto foco) | https://youtube.com/shorts/_So7bh47UQI | mar 23-dic 19:00 | 22:00 |
+| 02 "jaja" (lectura de mente) | https://youtube.com/shorts/GU_zFA3d_t0 | mié 24-dic 12:00 | 15:00 |
+| 03 "Tenemos que hablar" (catastrofización) | https://youtube.com/shorts/J_odF_PtSi0 | jue 25-dic 19:00 | 22:00 |
 
-## Día 2 — `salida/02_jaja.mp4`
-**Título:** Mandó un audio de 4 minutos y le contestaron "jaja" 💀
-**Descripción:**
-"Jaja" y tu cerebro ya escribió una novela. Se llama lectura de mente: creer que sabemos lo que el otro piensa, y siempre imaginar lo peor (distorsión cognitiva descrita por Aaron Beck y David Burns).
-#shorts #psicologia #humor #ansiedad #whatsapp
-**Comentario para fijar:** ¿Qué respuesta te deja pensando todo el día? 👀
+Todos: categoría Comedia · No es para niños · Sin contenido sintético · Notificar a suscriptores.
 
-## Día 3 — `salida/03_tenemos_que_hablar.mp4`
-**Título:** Su jefe le escribió "tenemos que hablar" un viernes a las 18:00 😰
-**Descripción:**
-Un mensaje y el fin de semana arruinado. Se llama catastrofización: la mente salta directo al peor final posible (distorsión cognitiva descrita por Aaron Beck y David Burns).
-#shorts #psicologia #humor #trabajo #ansiedad
-**Comentario para fijar:** ¿Cuál es el mensaje que más miedo te da recibir? 😬
+## Estrategia SEO aplicada
+- **Título (menos de 60 caracteres):** situación reconocible + emoji emocional; sin palabras técnicas (la gente busca "jaja", no "distorsión cognitiva").
+- **Primera línea de la descripción:** repite la situación con otras palabras para búsqueda, y luego el **concepto en MAYÚSCULAS**, que es la palabra clave de nicho (efecto foco, lectura de mente, catastrofización), con su fuente.
+- **Bloque fijo de marca y llamado a suscribirse**, más una **pregunta** para comentarios (los comentarios son la señal que más empuja un short).
+- **5 hashtags** al final: YouTube muestra los 3 primeros sobre el título.
+- **20 etiquetas:** de lo específico a lo amplio, con variantes como se escriben al buscar (sin tildes y en spanglish: "overthinking").
+- **Horario:** según la audiencia, México es 28% y el que más mira. Se evitó la cena de Nochebuena.
+
+## Pendiente manual (2 minutos en YouTube Studio)
+Fijar el comentario con la pregunta de cada short cuando salga.
