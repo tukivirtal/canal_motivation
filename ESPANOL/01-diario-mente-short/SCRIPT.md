@@ -81,3 +81,10 @@ Costo estimado: 10 imágenes (180 créditos) + 4 clips Kling (252) ≈ **430 cr�
 
 ## Revisión del evaluador
 **APROBADO**: los dos datos tienen fuente primaria y están dichos con prudencia; el gancho pone a la espectadora en una escena concreta desde el cuadro 0; se entiende sin saber filosofía; es el primer tema del canal (no repite); 160 palabras.
+
+## Producción (22-dic-2026)
+- **Voz:** ElevenLabs, voz `cIBxLwfshLYhRB9lCXEg`, modelo eleven_multilingual_v2, con tiempos por palabra (`voice/palabras.json`). Duración: 54,8 s.
+- **Escenas:** 10 imágenes Nano Banana Pro (3 regeneradas: reloj, diario y texto en inglés) + 3 clips Kling 2.6 (03, 08, 09). El clip de la escena 00 se descartó: ella cerraba los ojos y el reloj cambiaba a 3:08.
+- **Sonido:** ambiente nocturno y 4 efectos (brillo, página, pluma, diario que se cierra) generados en ElevenLabs. Sin música: la clave no tiene permiso `music_generation`.
+- **Armado:** `python3 armar.py` → `salida/short01.mp4` (1080×1920, 30 fps, 55,5 s, −16 LUFS).
+- **Costo:** imágenes 234 créditos + Kling 252 = 486 créditos kie (~2,4 USD).
