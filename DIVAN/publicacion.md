@@ -5,7 +5,8 @@ Subidos por Make (escenario **"El Diván · Subir short"**, a pedido; conexión 
 | Short | Video | Se publica (México) | Se publica (Montevideo) |
 |---|---|---|---|
 | 01 Tropiezo (efecto foco) | https://youtube.com/shorts/_So7bh47UQI | **público lun 22-dic 20:43** | — |
-| 02 "jaja" (lectura de mente) | https://youtube.com/shorts/GU_zFA3d_t0 | lun 22-dic 20:00 | 23:00 |
+| 04 Nochebuena (ansiedad anticipatoria) | https://youtube.com/shorts/uKQ627PItX4 | lun 22-dic 20:00 | 23:00 |
+| 02 "jaja" (lectura de mente) | https://youtube.com/shorts/GU_zFA3d_t0 | mar 23-dic 13:00 | 16:00 |
 | 03 "Tenemos que hablar" (catastrofización) | https://youtube.com/shorts/J_odF_PtSi0 | mar 23-dic 19:00 | 22:00 |
 
 Todos: categoría Comedia · No es para niños · Sin contenido sintético · Notificar a suscriptores.
