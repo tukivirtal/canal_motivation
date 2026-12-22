@@ -1,32 +1,198 @@
 [
- {"id":"01_tropiezo","cartel":"SE TROPEZÓ HACE 3 AÑOS…\nY SIGUE PENSANDO EN ESO",
-  "titulo":"Se tropezó hace 3 años y sigue pensando en eso 😭",
-  "lineas":[
-   ["JUAN","Hace tres años me tropecé en la calle.","Juan",""],
-   ["DOCTOR","¿Y?","Doctor",""],
-   ["JUAN","Lo vio todo el mundo. Seguro alguien lo grabó.","juan_tropiezo",""],
-   ["JUAN","Seguro todavía soy viral.","juan_panico","temblor"],
-   ["DOCTOR","Se llama efecto foco. Creemos que los demás nos miran mucho más de lo que realmente lo hacen.","Doctor",""],
-   ["JUAN","O sea que nadie se acuerda.","Juan",""],
-   ["DOCTOR","Nadie. Bueno, yo sí. Me lo cuenta todas las semanas.","doctor_ceja","remate"]]},
- {"id":"02_jaja","cartel":"MANDÓ UN AUDIO DE 4 MINUTOS.\nLE CONTESTARON: \"JAJA\"",
-  "titulo":"Mandó un audio de 4 minutos y le contestaron \"jaja\" 💀",
-  "lineas":[
-   ["MARIA","Le mandé un audio de cuatro minutos a mi amiga y me contestó: jaja.","maria_telefono",""],
-   ["DOCTOR","¿Y qué cree que significa?","Doctor",""],
-   ["MARIA","Que está harta de mí. Que me tiene lástima. Que ya se lo contó a todo el grupo.","maria_telefono","temblor"],
-   ["DOCTOR","Se llama lectura de mente: creer que sabemos lo que el otro piensa. Y siempre imaginamos lo peor.","Doctor",""],
-   ["MARIA","Entonces, ¿qué hago?","Maria",""],
-   ["DOCTOR","Pregúntele.","doctor_ceja",""],
-   ["MARIA","¿Y si me contesta jaja?","maria_telefono","remate"]]},
- {"id":"03_tenemos_que_hablar","cartel":"SU JEFE LE ESCRIBIÓ\nUN VIERNES A LAS 18:00",
-  "titulo":"Su jefe le escribió \"tenemos que hablar\" un viernes a las 18:00 😰",
-  "lineas":[
-   ["JUAN","Mi jefe me escribió: tenemos que hablar el lunes. Un viernes a las seis de la tarde.","juan_panico","temblor"],
-   ["DOCTOR","¿Y qué hizo el fin de semana?","Doctor",""],
-   ["JUAN","Actualicé el currículum, puse el auto en venta y elegí la canción para mi funeral.","juan_funeral",""],
-   ["DOCTOR","¿Y el lunes?","Doctor",""],
-   ["JUAN","Quería saber si yo tenía el cargador del proyector.","Juan",""],
-   ["DOCTOR","Se llama catastrofización: la mente salta directo al peor final posible.","doctor_ceja",""],
-   ["JUAN","Igual dejé elegida la canción. Por las dudas.","juan_funeral","remate"]]}
+ {
+  "id": "01_tropiezo",
+  "cartel": "SE TROPEZÓ HACE 3 AÑOS…\nY SIGUE PENSANDO EN ESO",
+  "titulo": "Se tropezó hace 3 años y sigue pensando en eso 😭",
+  "lineas": [
+   [
+    "JUAN",
+    "Hace tres años me tropecé en la calle.",
+    "Juan",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "¿Y?",
+    "Doctor",
+    ""
+   ],
+   [
+    "JUAN",
+    "Lo vio todo el mundo. Seguro alguien lo grabó.",
+    "juan_tropiezo",
+    ""
+   ],
+   [
+    "JUAN",
+    "Seguro todavía soy viral.",
+    "juan_panico",
+    "temblor"
+   ],
+   [
+    "DOCTOR",
+    "Se llama efecto foco. Creemos que los demás nos miran mucho más de lo que realmente lo hacen.",
+    "Doctor",
+    ""
+   ],
+   [
+    "JUAN",
+    "O sea que nadie se acuerda.",
+    "Juan",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Nadie. Bueno, yo sí. Me lo cuenta todas las semanas.",
+    "doctor_ceja",
+    "remate"
+   ]
+  ]
+ },
+ {
+  "id": "02_jaja",
+  "cartel": "MANDÓ UN AUDIO DE 4 MINUTOS.\nLE CONTESTARON: \"JAJA\"",
+  "titulo": "Mandó un audio de 4 minutos y le contestaron \"jaja\" 💀",
+  "lineas": [
+   [
+    "MARIA",
+    "Le mandé un audio de cuatro minutos a mi amiga y me contestó: jaja.",
+    "maria_telefono",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "¿Y qué cree que significa?",
+    "Doctor",
+    ""
+   ],
+   [
+    "MARIA",
+    "Que está harta de mí. Que me tiene lástima. Que ya se lo contó a todo el grupo.",
+    "maria_telefono",
+    "temblor"
+   ],
+   [
+    "DOCTOR",
+    "Se llama lectura de mente: creer que sabemos lo que el otro piensa. Y siempre imaginamos lo peor.",
+    "Doctor",
+    ""
+   ],
+   [
+    "MARIA",
+    "Entonces, ¿qué hago?",
+    "Maria",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Pregúntele.",
+    "doctor_ceja",
+    ""
+   ],
+   [
+    "MARIA",
+    "¿Y si me contesta jaja?",
+    "maria_telefono",
+    "remate"
+   ]
+  ]
+ },
+ {
+  "id": "03_tenemos_que_hablar",
+  "cartel": "SU JEFE LE ESCRIBIÓ\nUN VIERNES A LAS 18:00",
+  "titulo": "Su jefe le escribió \"tenemos que hablar\" un viernes a las 18:00 😰",
+  "lineas": [
+   [
+    "JUAN",
+    "Mi jefe me escribió: tenemos que hablar el lunes. Un viernes a las seis de la tarde.",
+    "juan_panico",
+    "temblor"
+   ],
+   [
+    "DOCTOR",
+    "¿Y qué hizo el fin de semana?",
+    "Doctor",
+    ""
+   ],
+   [
+    "JUAN",
+    "Actualicé el currículum, puse el auto en venta y elegí la canción para mi funeral.",
+    "juan_funeral",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "¿Y el lunes?",
+    "Doctor",
+    ""
+   ],
+   [
+    "JUAN",
+    "Quería saber si yo tenía el cargador del proyector.",
+    "Juan",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Se llama catastrofización: la mente salta directo al peor final posible.",
+    "doctor_ceja",
+    ""
+   ],
+   [
+    "JUAN",
+    "Igual dejé elegida la canción. Por las dudas.",
+    "juan_funeral",
+    "remate"
+   ]
+  ]
+ },
+ {
+  "id": "04_nochebuena",
+  "cartel": "FALTAN 2 DÍAS PARA NOCHEBUENA…\nY YA ESTÁ ENSAYANDO",
+  "titulo": "Faltan 2 días para Nochebuena y ya preparó 40 respuestas para su tía 🎄",
+  "lineas": [
+   [
+    "MARIA",
+    "Doctor, en Nochebuena viene toda mi familia.",
+    "Maria",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Qué lindo.",
+    "doctor_navidad",
+    ""
+   ],
+   [
+    "MARIA",
+    "Mi tía me va a preguntar por qué sigo soltera. Ya preparé cuarenta respuestas. Con diapositivas.",
+    "maria_diapositivas",
+    "temblor"
+   ],
+   [
+    "DOCTOR",
+    "Eso se llama ansiedad anticipatoria: sufrir hoy por algo que todavía no pasó.",
+    "doctor_navidad",
+    ""
+   ],
+   [
+    "MARIA",
+    "Por eso tengo un plan B. Voy a anunciar que estoy embarazada.",
+    "Maria",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "¿Está embarazada?",
+    "doctor_ceja",
+    ""
+   ],
+   [
+    "MARIA",
+    "No. Pero nadie me va a preguntar por el novio.",
+    "maria_diapositivas",
+    "remate"
+   ]
+  ]
+ }
 ]
