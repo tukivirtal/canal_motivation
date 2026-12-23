@@ -1201,5 +1201,54 @@
     "remate"
    ]
   ]
+ },
+ {
+  "id": "28_ok_con_punto",
+  "cartel": "SU JEFA LE CONTESTÓ \"OK\"…\nCON PUNTO",
+  "titulo": "Su jefa le contestó \"ok.\" con punto 😰🐈",
+  "lineas": [
+   [
+    "MARIA",
+    "Doctor, mi jefa me contestó: ok. Con punto.",
+    "maria_gato",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "¿Y?",
+    "Doctor",
+    ""
+   ],
+   [
+    "MARIA",
+    "¡Con punto, doctor! ¡Me va a despedir! ¡Voy a terminar viviendo debajo de un puente!",
+    "maria_gato_panico",
+    "temblor"
+   ],
+   [
+    "DOCTOR",
+    "Baje la voz. Asustó al gato.",
+    "doctor_gato_escondido",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Usted no lee mentes, María. Lee puntos.",
+    "doctor_gato_escondido",
+    ""
+   ],
+   [
+    "MARIA",
+    "¿Y usted cómo contesta los mensajes?",
+    "maria_gato",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Ok. Punto. Y la factura.",
+    "doctor_cobrando",
+    "remate"
+   ]
+  ]
  }
 ]

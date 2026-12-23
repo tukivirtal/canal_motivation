@@ -26,3 +26,13 @@
 4. El Doctor nombra el concepto.
 5. El paciente le devuelve la pregunta ("¿Y usted?").
 6. **Remate del Doctor** que revela su personalidad + "ba dum tss".
+
+## Corrección del diálogo (después de medir retención, 23-dic)
+La gente se iba entre los segundos 5 y 12, justo cuando el Doctor explicaba el concepto con fórmula de libro ("Eso se llama X: definición larga"). Desde ahora:
+- **El concepto va en una frase corta, de 10 palabras como mucho, y con chiste.** Ejemplo: "Usted no lee mentes, María. Lee puntos."
+- El nombre técnico va en la descripción, no en la boca del Doctor.
+- No repetir siempre "¿Y usted…?": variar cómo llega el remate.
+
+## El gato del consultorio (nuevo personaje)
+Gato blanco de línea negra, ojos grandes, mancha negra en una oreja. Duerme tranquilo hasta que el paciente se altera: salta erizado o se esconde detrás del sillón del Doctor ("Baje la voz. Asustó al gato.").
+Imágenes: `maria_gato`, `maria_gato_panico`, `doctor_gato_escondido`.
