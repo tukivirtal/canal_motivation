@@ -11,6 +11,7 @@ VOCES = {"DOCTOR": "HQpgMW8Ge2z0VbRObe6q", "JUAN": "xMJx4r6gDNw8TRLAPrI7", "MARI
          "FABRICIO": "sZZQhJBoI66hYDRWpJqm", "JULI": "FATQNOPvjI2pMF1A8M2D"}
 FONDO = (245, 230, 211)
 PAUSA, PAUSA_REMATE, COLA = 0.18, 0.45, 0.9
+SIN_CARTEL = os.environ.get("SIN_CARTEL") == "1"  # versión TikTok: sin cartel arriba
 FUENTE_CARTEL = os.path.join(AQUI, "fuentes", "Inter-ExtraBold.otf")
 
 def run(cmd):
@@ -121,7 +122,8 @@ def armar(sh):
     with open(f"{tmp}/lista.txt", "w") as f:
         for p in partes: f.write(f"file '{os.path.abspath(p)}'\n")
     run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", f"{tmp}/lista.txt", "-c", "copy", f"{tmp}/video.mp4"])
-    cartel_png(sh["cartel"], f"{tmp}/cartel.png")
+    if SIN_CARTEL: Image.new("RGBA", (W, H), (0, 0, 0, 0)).save(f"{tmp}/cartel.png")
+    else: cartel_png(sh["cartel"], f"{tmp}/cartel.png")
     ass = ["[Script Info]", "ScriptType: v4.00+", f"PlayResX: {W}", f"PlayResY: {H}", "WrapStyle: 2", "",
            "[V4+ Styles]",
            "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
@@ -141,10 +143,10 @@ def armar(sh):
     ent += ["-i", f"{tmp}/video.mp4", "-i", f"{tmp}/cartel.png"]
     vi, ci = k, k + 1
     fc.append(f"[{vi}:v][{ci}:v]overlay=0:0,subtitles='{os.path.abspath(tmp)}/subs.ass':fontsdir='{os.path.abspath('fuentes')}'[v]")
-    os.makedirs("salida", exist_ok=True)
+    os.makedirs("salida/tiktok", exist_ok=True)
     run(["ffmpeg", "-y", *ent, "-filter_complex", ";".join(fc), "-map", "[v]", "-map", "[a]", "-t", str(total),
          "-c:v", "libx264", "-crf", "19", "-preset", "slow", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k",
-         "-movflags", "+faststart", f"salida/{sh['id']}.mp4"])
+         "-movflags", "+faststart", (f"salida/tiktok/{sh['id']}.mp4" if SIN_CARTEL else f"salida/{sh['id']}.mp4")])
     shutil.rmtree(tmp)
     print(sh["id"], total, "s")
 
