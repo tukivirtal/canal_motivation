@@ -1,27 +1,31 @@
-# El Diván: lote de fiestas (24-dic al 1-ene)
+# El Diván: calendario del lote de fiestas
 
-| # | Short | Montevideo | México |
-|---|---|---|---|
-| 05 | Le compró 14 regalos a su suegra… por si no le gusta el primero 🎁 | 24-12 15:00 | 12:00 |
-| 06 | 6 horas desenredando las luces… y cree que el problema es él 🎄 | 24-12 19:00 | 16:00 |
-| 07 | Esta noche viene su prima perfecta… y ella solo tiene un cactus 🌵 | 24-12 23:00 | 20:00 |
-| 08 | Comió 3 platos de pavo y hoy empieza una dieta de 2 años 🦃 | 25-12 16:00 | 13:00 |
-| 09 | Su suegra le regaló una crema antiarrugas 😳 ¿Mensaje oculto? | 25-12 23:00 | 20:00 |
-| 10 | Pasó 3 días con su familia y quedó con 1% de batería 🔋 | 26-12 15:00 | 12:00 |
-| 11 | La dejaron en visto hace 3 minutos y ya está de luto 💔 | 26-12 19:00 | 16:00 |
-| 12 | Son las 4 a. m. y sigue pensando en un correo de 2017 😵 | 26-12 23:00 | 20:00 |
-| 13 | Tenía que mandar un mail de 2 líneas y terminó aprendiendo a tejer 🧶 | 27-12 16:00 | 13:00 |
-| 14 | Hizo el balance del año y le dio negativo 📉 | 27-12 23:00 | 20:00 |
-| 15 | Hoy es el Día de los Inocentes y no le cree a nadie 🤡 | 28-12 15:00 | 12:00 |
-| 16 | Lo saludaron en la calle… pero saludaban al de atrás 😭 | 28-12 19:00 | 16:00 |
-| 17 | Se sacó 200 fotos con el vestido de Navidad y no subió ninguna 📸 | 28-12 23:00 | 20:00 |
-| 18 | Le dieron vacaciones y revisó el correo del trabajo 40 veces 💼 | 29-12 16:00 | 13:00 |
-| 19 | Paga el gimnasio hace 8 meses y fue cero veces 🏋️ | 29-12 23:00 | 20:00 |
-| 20 | Ya tiene 87 propósitos para el año nuevo 📝 | 30-12 15:00 | 12:00 |
-| 21 | Le escribió "feliz año" a su ex el 30 de diciembre 💀 | 30-12 19:00 | 16:00 |
-| 22 | Calzones amarillos, 12 uvas y una maleta: ya tiene todo para año nuevo 🧳 | 30-12 23:00 | 20:00 |
-| 23 | 12 deseos en 12 segundos con la boca llena de uvas 🍇😰 | 31-12 15:00 | 12:00 |
-| 24 | Pasa año nuevo con su gato… y el gato tiene planes 🐈 | 31-12 19:00 | 16:00 |
-| 25 | 1 de enero, 10 de la mañana: ya rompió todos sus propósitos 🫠 | 01-01 15:00 | 12:00 |
-| 26 | "Este año voy a ser otra persona" 🥗⏰ | 01-01 19:00 | 16:00 |
-| 27 | Tiene 200 mensajes de "feliz año" sin contestar 📱 | 01-01 23:00 | 20:00 |
+Subidos como privados programados con el escenario de Make **"El Diván · Subir short por id"**. Horas de Montevideo (México = 3 h menos).
+
+| Short | Video | Sale (Montevideo) |
+|---|---|---|
+| Le compró 14 regalos a su suegra… por si no le gusta el primero 🎁 | https://youtube.com/shorts/Eo8ylU5lyQg | 24-12 15:00 |
+| 6 horas desenredando las luces… y cree que el problema es él 🎄 | https://youtube.com/shorts/QBSK7vqd3eY | 24-12 19:00 |
+| Esta noche viene su prima perfecta… y ella solo tiene un cactus 🌵 | https://youtube.com/shorts/e1d_YAnmJZQ | 24-12 23:00 |
+| Comió 3 platos de pavo y hoy empieza una dieta de 2 años 🦃 | https://youtube.com/shorts/uQXmEDDHW6E | 25-12 16:00 |
+| Su suegra le regaló una crema antiarrugas 😳 ¿Mensaje oculto? | https://youtube.com/shorts/a-zblWsfUxo | 25-12 23:00 |
+| Pasó 3 días con su familia y quedó con 1% de batería 🔋 | https://youtube.com/shorts/NA0ZFkQvV2Q | 26-12 15:00 |
+| La dejaron en visto hace 3 minutos y ya está de luto 💔 | https://youtube.com/shorts/BKblxLMxxPg | 26-12 19:00 |
+| Son las 4 a. m. y sigue pensando en un correo de 2017 😵 | https://youtube.com/shorts/q0PSgCkxqAc | 26-12 23:00 |
+| Tenía que mandar un mail de 2 líneas y terminó aprendiendo a tejer 🧶 | https://youtube.com/shorts/I-iipsufbpQ | 27-12 16:00 |
+| Hizo el balance del año y le dio negativo 📉 | https://youtube.com/shorts/bmysJ7x22a4 | 27-12 23:00 |
+| Hoy es el Día de los Inocentes y no le cree a nadie 🤡 | https://youtube.com/shorts/GRaSjBvL7B8 | 28-12 15:00 |
+| Lo saludaron en la calle… pero saludaban al de atrás 😭 | https://youtube.com/shorts/MEI0LTh6uxk | 28-12 19:00 |
+| Se sacó 200 fotos con el vestido de Navidad y no subió ninguna 📸 | https://youtube.com/shorts/Fa9bFNsXQT0 | 28-12 23:00 |
+| Le dieron vacaciones y revisó el correo del trabajo 40 veces 💼 | https://youtube.com/shorts/DJoeQ1G5byw | 29-12 16:00 |
+| Paga el gimnasio hace 8 meses y fue cero veces 🏋️ | https://youtube.com/shorts/izraYbQeLa0 | 29-12 23:00 |
+| Ya tiene 87 propósitos para el año nuevo 📝 | https://youtube.com/shorts/Eb8ZDf158oc | 30-12 15:00 |
+| Le escribió "feliz año" a su ex el 30 de diciembre 💀 | https://youtube.com/shorts/YJDBhtUmlyI | 30-12 19:00 |
+| Calzones amarillos, 12 uvas y una maleta: ya tiene todo para año nuevo 🧳 | https://youtube.com/shorts/kjRyY0T5o2o | 30-12 23:00 |
+| 12 deseos en 12 segundos con la boca llena de uvas 🍇😰 | https://youtube.com/shorts/qlv_ZIrVOrw | 31-12 15:00 |
+| Pasa año nuevo con su gato… y el gato tiene planes 🐈 | ⏸ en pausa (sin subir) | — |
+| 1 de enero, 10 de la mañana: ya rompió todos sus propósitos 🫠 | ⏸ en pausa (sin subir) | — |
+| "Este año voy a ser otra persona" 🥗⏰ | ⏸ en pausa (sin subir) | — |
+| Tiene 200 mensajes de "feliz año" sin contestar 📱 | ⏸ en pausa (sin subir) | — |
+
+**En pausa:** 24, 25, 26 y 27 (gato, propósitos rotos, otra persona, 200 mensajes). Ya están armados en `salida/`; se suben con el mismo escenario pasando el id, con la fecha que se decida.
