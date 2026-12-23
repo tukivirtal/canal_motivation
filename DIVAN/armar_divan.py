@@ -1,0 +1,156 @@
+#!/usr/bin/env python3
+"""Arma los shorts de El Diván 2.0 a partir de shorts.json.
+Uso: python3 armar_divan.py [id ...]   -> salida/<id>.mp4
+Necesita la clave de ElevenLabs (la inyecta el proxy del entorno)."""
+import base64, json, os, subprocess, sys, shutil, urllib.request
+from PIL import Image, ImageDraw, ImageFont
+
+AQUI = os.path.dirname(os.path.abspath(__file__)); os.chdir(AQUI)
+W, H, FPS = 1080, 1920, 30
+VOCES = {"DOCTOR": "HQpgMW8Ge2z0VbRObe6q", "JUAN": "xMJx4r6gDNw8TRLAPrI7", "MARIA": "ApVAuUin4poWzufuvK44",
+         "FABRICIO": "sZZQhJBoI66hYDRWpJqm", "JULI": "FATQNOPvjI2pMF1A8M2D"}
+FONDO = (245, 230, 211)
+PAUSA, PAUSA_REMATE, COLA = 0.18, 0.45, 0.9
+SIN_CARTEL = os.environ.get("SIN_CARTEL") == "1"  # versión TikTok: sin cartel arriba
+FUENTE_CARTEL = os.path.join(AQUI, "fuentes", "Inter-ExtraBold.otf")
+
+def run(cmd):
+    r = subprocess.run(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
+    if r.returncode: raise SystemExit(r.stderr[-2000:])
+    return r.stdout
+
+def dur(p):
+    return float(run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", p]))
+
+def tts(personaje, texto, destino):
+    """Voz con tiempos por palabra (cacheada en disco para no gastar caracteres de nuevo)."""
+    if os.path.exists(destino + ".json"):
+        return json.load(open(destino + ".json"))
+    body = json.dumps({"text": texto, "model_id": "eleven_multilingual_v2", "language_code": "es",
+                       "voice_settings": {"stability": 0.5, "similarity_boost": 0.75, "style": 0.2}}).encode()
+    req = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{VOCES[personaje]}/with-timestamps"
+                                 "?output_format=mp3_44100_128", body,
+                                 {"xi-api-key": "proxy-injected", "Content-Type": "application/json"})
+    d = json.load(urllib.request.urlopen(req, timeout=120))
+    open(destino + ".mp3", "wb").write(base64.b64decode(d["audio_base64"]))
+    a = d["alignment"]; pal, cur, s, e = [], "", 0, 0
+    for c, t0, t1 in zip(a["characters"], a["character_start_times_seconds"], a["character_end_times_seconds"]):
+        if c.isspace():
+            if cur: pal.append({"w": cur, "s": s, "e": e}); cur = ""
+            continue
+        if not cur: s = t0
+        cur += c; e = t1
+    if cur: pal.append({"w": cur, "s": s, "e": e})
+    json.dump(pal, open(destino + ".json", "w"), ensure_ascii=False)
+    return pal
+
+def imagen_lienzo(nombre, destino):
+    """Dibujo del consultorio sobre lienzo 9:16, con la marca de Gemini tapada."""
+    ruta = f"personajes/{nombre}.png" if os.path.exists(f"personajes/{nombre}.png") else f"escenas/{nombre}.png"
+    im = Image.open(ruta).convert("RGB")
+    w, h = im.size
+    borde = im.getpixel((int(w * .5), int(h * .97)))
+    ImageDraw.Draw(im).rectangle((int(w * .80), int(h * .84), w, h), fill=borde)  # marca ✦
+    im = im.resize((W, int(h * W / w)), Image.LANCZOS)
+    lienzo = Image.new("RGB", (W, H), borde)
+    y = H - im.height - 60
+    lienzo.paste(im, (0, max(380, y)))
+    lienzo.save(destino, quality=95)
+    return borde
+
+def cartel_png(texto, destino):
+    img = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(img)
+    f = ImageFont.truetype(FUENTE_CARTEL, 60)
+    lineas = texto.split("\n")
+    anchos = [d.textlength(l, font=f) for l in lineas]
+    while max(anchos) > 900:
+        f = ImageFont.truetype(FUENTE_CARTEL, f.size - 4); anchos = [d.textlength(l, font=f) for l in lineas]
+    alto_l = f.size * 1.25; caja_h = alto_l * len(lineas) + 50; caja_w = max(anchos) + 80
+    x0, y0 = (W - caja_w) / 2, 170
+    d.rounded_rectangle((x0, y0, x0 + caja_w, y0 + caja_h), 28, fill=(255, 255, 255, 255), outline=(20, 20, 20, 255), width=5)
+    for i, l in enumerate(lineas):
+        d.text((W / 2, y0 + 25 + alto_l * i + alto_l / 2), l, font=f, fill=(20, 20, 20, 255), anchor="mm")
+    img.save(destino)
+
+def ts(x):
+    return f"{int(x // 3600)}:{int(x % 3600 // 60):02d}:{x % 60:05.2f}"
+
+def armar(sh):
+    tmp = f"salida/tmp_{sh['id']}"; os.makedirs(tmp, exist_ok=True); os.makedirs("voces", exist_ok=True)
+    t = 0.0; partes = []; eventos = []; audios = []; remate_t = None
+    for n, (pj, texto, img, efecto) in enumerate(sh["lineas"]):
+        base = f"voces/{sh['id']}_{n:02d}"
+        pal = tts(pj, texto, base)
+        wav = f"{tmp}/a{n:02d}.wav"
+        run(["ffmpeg", "-y", "-i", base + ".mp3", "-af", "loudnorm=I=-16:TP=-2:LRA=7", "-ar", "48000", "-ac", "1", wav])
+        d_voz = dur(wav)
+        siguiente_es_remate = n + 1 < len(sh["lineas"]) and sh["lineas"][n + 1][3] == "remate"
+        pausa = COLA if efecto == "remate" else (PAUSA_REMATE if siguiente_es_remate else PAUSA)
+        d = round(d_voz + pausa, 3); nf = int(round(d * FPS))
+        audios.append((wav, t))
+        if efecto == "remate": remate_t = t + d_voz
+        # subtítulos: grupos de hasta 4 palabras, palabra actual en amarillo
+        grupos, g = [], []
+        for i, p in enumerate(pal):
+            g.append(i)
+            if len(g) == 4 or p["w"][-1] in ".,:;?!": grupos.append(g); g = []
+        if g: grupos.append(g)
+        for gi, g in enumerate(grupos):
+            fin_g = pal[g[-1]]["e"] + 0.12
+            if gi + 1 < len(grupos): fin_g = min(fin_g, pal[grupos[gi + 1][0]]["s"])
+            else: fin_g = d - 0.05
+            for j, i in enumerate(g):
+                ini = pal[i]["s"] if j else (pal[i]["s"] if gi else 0)
+                fin = pal[g[j + 1]]["s"] if j + 1 < len(g) else fin_g
+                txt = " ".join(("{\\c&H3CE2FF&}" + pal[k]["w"].upper() + "{\\c&HFFFFFF&}") if k == i else pal[k]["w"].upper() for k in g)
+                eventos.append(f"Dialogue: 1,{ts(t + ini)},{ts(t + fin)},Sub,,0,0,0,,{txt}")
+        # imagen con movimiento
+        lienzo = f"{tmp}/l{n:02d}.jpg"; imagen_lienzo(img, lienzo)
+        if efecto == "temblor":
+            z = "1.06"; x = f"(iw-iw/zoom)/2+12*sin(on*1.7)"; y = f"(ih-ih/zoom)*0.6+9*cos(on*2.3)"
+        elif efecto == "remate":
+            z = f"1.0+0.12*min(on/{max(1, int(FPS * 0.35))},1)"; x = "(iw-iw/zoom)/2"; y = "(ih-ih/zoom)*0.62"
+        else:
+            z0, z1 = (1.0, 1.05) if n % 2 == 0 else (1.05, 1.0)
+            z = f"{z0}+({z1}-{z0})*on/{nf}"; x = "(iw-iw/zoom)/2"; y = "(ih-ih/zoom)*0.6"
+        out = f"{tmp}/v{n:02d}.mp4"; partes.append(out)
+        run(["ffmpeg", "-y", "-loop", "1", "-i", lienzo, "-vf",
+             f"scale=2160:3840,zoompan=z='{z}':x='{x}':y='{y}':d={nf}:s={W}x{H}:fps={FPS},format=yuv420p",
+             "-frames:v", str(nf), "-c:v", "libx264", "-crf", "17", "-preset", "medium", out])
+        t += d
+    total = round(t, 3)
+    with open(f"{tmp}/lista.txt", "w") as f:
+        for p in partes: f.write(f"file '{os.path.abspath(p)}'\n")
+    run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", f"{tmp}/lista.txt", "-c", "copy", f"{tmp}/video.mp4"])
+    if SIN_CARTEL: Image.new("RGBA", (W, H), (0, 0, 0, 0)).save(f"{tmp}/cartel.png")
+    else: cartel_png(sh["cartel"], f"{tmp}/cartel.png")
+    ass = ["[Script Info]", "ScriptType: v4.00+", f"PlayResX: {W}", f"PlayResY: {H}", "WrapStyle: 2", "",
+           "[V4+ Styles]",
+           "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
+           "Style: Sub,Anton,96,&H00FFFFFF,&H00FFFFFF,&H00141414,&H80000000,0,0,0,0,100,100,1,0,1,8,3,2,70,70,520,1",
+           "", "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"] + eventos
+    open(f"{tmp}/subs.ass", "w").write("\n".join(ass) + "\n")
+    # audio: voces en su lugar + remate
+    ent = []; fc = []; mez = []
+    for k, (wav, at) in enumerate(audios):
+        ent += ["-i", wav]; ms = int(at * 1000)
+        fc.append(f"[{k}:a]adelay={ms}|{ms}[v{k}]"); mez.append(f"[v{k}]")
+    k = len(audios)
+    if remate_t is not None:
+        ent += ["-i", "sonido/remate.mp3"]; ms = int((remate_t + 0.1) * 1000)
+        fc.append(f"[{k}:a]aresample=48000,volume=0.35,adelay={ms}|{ms}[r]"); mez.append("[r]"); k += 1
+    fc.append("".join(mez) + f"amix=inputs={len(mez)}:normalize=0,atrim=0:{total},loudnorm=I=-15:TP=-1.5[a]")
+    ent += ["-i", f"{tmp}/video.mp4", "-i", f"{tmp}/cartel.png"]
+    vi, ci = k, k + 1
+    fc.append(f"[{vi}:v][{ci}:v]overlay=0:0,subtitles='{os.path.abspath(tmp)}/subs.ass':fontsdir='{os.path.abspath('fuentes')}'[v]")
+    os.makedirs("salida/tiktok", exist_ok=True)
+    run(["ffmpeg", "-y", *ent, "-filter_complex", ";".join(fc), "-map", "[v]", "-map", "[a]", "-t", str(total),
+         "-c:v", "libx264", "-crf", "19", "-preset", "slow", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k",
+         "-movflags", "+faststart", (f"salida/tiktok/{sh['id']}.mp4" if SIN_CARTEL else f"salida/{sh['id']}.mp4")])
+    shutil.rmtree(tmp)
+    print(sh["id"], total, "s")
+
+if __name__ == "__main__":
+    todos = json.load(open("shorts.json"))
+    elegidos = [s for s in todos if not sys.argv[1:] or s["id"] in sys.argv[1:]]
+    for s in elegidos: armar(s)

@@ -1,0 +1,1254 @@
+[
+ {
+  "id": "01_tropiezo",
+  "cartel": "SE TROPEZÓ HACE 3 AÑOS…\nY SIGUE PENSANDO EN ESO",
+  "titulo": "Se tropezó hace 3 años y sigue pensando en eso 😭",
+  "lineas": [
+   [
+    "JUAN",
+    "Hace tres años me tropecé en la calle.",
+    "Juan",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "¿Y?",
+    "Doctor",
+    ""
+   ],
+   [
+    "JUAN",
+    "Lo vio todo el mundo. Seguro alguien lo grabó.",
+    "juan_tropiezo",
+    ""
+   ],
+   [
+    "JUAN",
+    "Seguro todavía soy viral.",
+    "juan_panico",
+    "temblor"
+   ],
+   [
+    "DOCTOR",
+    "Se llama efecto foco. Creemos que los demás nos miran mucho más de lo que realmente lo hacen.",
+    "Doctor",
+    ""
+   ],
+   [
+    "JUAN",
+    "O sea que nadie se acuerda.",
+    "Juan",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Nadie. Bueno, yo sí. Me lo cuenta todas las semanas.",
+    "doctor_ceja",
+    "remate"
+   ]
+  ]
+ },
+ {
+  "id": "02_jaja",
+  "cartel": "MANDÓ UN AUDIO DE 4 MINUTOS.\nLE CONTESTARON: \"JAJA\"",
+  "titulo": "Mandó un audio de 4 minutos y le contestaron \"jaja\" 💀",
+  "lineas": [
+   [
+    "MARIA",
+    "Le mandé un audio de cuatro minutos a mi amiga y me contestó: jaja.",
+    "maria_telefono",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "¿Y qué cree que significa?",
+    "Doctor",
+    ""
+   ],
+   [
+    "MARIA",
+    "Que está harta de mí. Que me tiene lástima. Que ya se lo contó a todo el grupo.",
+    "maria_telefono",
+    "temblor"
+   ],
+   [
+    "DOCTOR",
+    "Se llama lectura de mente: creer que sabemos lo que el otro piensa. Y siempre imaginamos lo peor.",
+    "Doctor",
+    ""
+   ],
+   [
+    "MARIA",
+    "Entonces, ¿qué hago?",
+    "Maria",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Pregúntele.",
+    "doctor_ceja",
+    ""
+   ],
+   [
+    "MARIA",
+    "¿Y si me contesta jaja?",
+    "maria_telefono",
+    "remate"
+   ]
+  ]
+ },
+ {
+  "id": "03_tenemos_que_hablar",
+  "cartel": "SU JEFE LE ESCRIBIÓ\nUN VIERNES A LAS 18:00",
+  "titulo": "Su jefe le escribió \"tenemos que hablar\" un viernes a las 18:00 😰",
+  "lineas": [
+   [
+    "JUAN",
+    "Mi jefe me escribió: tenemos que hablar el lunes. Un viernes a las seis de la tarde.",
+    "juan_panico",
+    "temblor"
+   ],
+   [
+    "DOCTOR",
+    "¿Y qué hizo el fin de semana?",
+    "Doctor",
+    ""
+   ],
+   [
+    "JUAN",
+    "Actualicé el currículum, puse el auto en venta y elegí la canción para mi funeral.",
+    "juan_funeral",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "¿Y el lunes?",
+    "Doctor",
+    ""
+   ],
+   [
+    "JUAN",
+    "Quería saber si yo tenía el cargador del proyector.",
+    "Juan",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Se llama catastrofización: la mente salta directo al peor final posible.",
+    "doctor_ceja",
+    ""
+   ],
+   [
+    "JUAN",
+    "Igual dejé elegida la canción. Por las dudas.",
+    "juan_funeral",
+    "remate"
+   ]
+  ]
+ },
+ {
+  "id": "04_nochebuena",
+  "cartel": "FALTAN 2 DÍAS PARA NOCHEBUENA…\nY YA ESTÁ ENSAYANDO",
+  "titulo": "Faltan 2 días para Nochebuena y ya preparó 40 respuestas para su tía 🎄",
+  "lineas": [
+   [
+    "MARIA",
+    "Doctor, en Nochebuena viene toda mi familia.",
+    "Maria",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Qué lindo.",
+    "doctor_navidad",
+    ""
+   ],
+   [
+    "MARIA",
+    "Mi tía me va a preguntar por qué sigo soltera. Ya preparé cuarenta respuestas. Con diapositivas.",
+    "maria_diapositivas",
+    "temblor"
+   ],
+   [
+    "DOCTOR",
+    "Eso se llama ansiedad anticipatoria: sufrir hoy por algo que todavía no pasó.",
+    "doctor_navidad",
+    ""
+   ],
+   [
+    "MARIA",
+    "Por eso tengo un plan B. Voy a anunciar que estoy embarazada.",
+    "Maria",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "¿Está embarazada?",
+    "doctor_ceja",
+    ""
+   ],
+   [
+    "MARIA",
+    "No. Pero nadie me va a preguntar por el novio.",
+    "maria_diapositivas",
+    "remate"
+   ]
+  ]
+ },
+ {
+  "id": "05_regalos_suegra",
+  "cartel": "COMPRÓ 14 REGALOS PARA SU SUEGRA…\nPOR LAS DUDAS",
+  "titulo": "Le compró 14 regalos a su suegra… por si no le gusta el primero 🎁",
+  "lineas": [
+   [
+    "JUAN",
+    "Doctor, le compré catorce regalos a mi suegra.",
+    "Juan",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "¿Catorce?",
+    "doctor_navidad",
+    ""
+   ],
+   [
+    "JUAN",
+    "Por si no le gusta el primero. Y el segundo. Y por si me odia desde dos mil diecinueve.",
+    "juan_panico",
+    "temblor"
+   ],
+   [
+    "DOCTOR",
+    "Eso se llama complacencia: querer que todos estén contentos, menos usted.",
+    "doctor_navidad",
+    ""
+   ],
+   [
+    "JUAN",
+    "¿Y usted qué me regala?",
+    "Juan",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Una factura. Las sesiones en Navidad cobran doble.",
+    "doctor_cobrando",
+    "remate"
+   ]
+  ]
+ },
+ {
+  "id": "06_luces",
+  "cartel": "PASÓ 6 HORAS DESENREDANDO\nLAS LUCES DEL ÁRBOL",
+  "titulo": "Pasó 6 horas desenredando las luces del árbol y ahora cree que el problema es él 🎄",
+  "lineas": [
+   [
+    "JUAN",
+    "Pasé seis horas desenredando las luces del árbol.",
+    "juan_luces",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "¿Y prendieron?",
+    "Doctor",
+    ""
+   ],
+   [
+    "JUAN",
+    "No. Y ahora sé que el problema soy yo. Siempre fui yo. Desde el kínder.",
+    "juan_luces",
+    "temblor"
+   ],
+   [
+    "DOCTOR",
+    "Eso se llama personalización: creer que todo lo malo es culpa suya.",
+    "Doctor",
+    ""
+   ],
+   [
+    "JUAN",
+    "¿Y no es culpa mía?",
+    "Juan",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "No. Es culpa de las luces. Yo tiré las mías en dos mil quince. Desde entonces soy feliz.",
+    "doctor_navidad",
+    "remate"
+   ]
+  ]
+ },
+ {
+  "id": "07_prima_perfecta",
+  "cartel": "ESTA NOCHE VIENE\nSU PRIMA \"PERFECTA\"",
+  "titulo": "Esta noche viene su prima perfecta… y ella solo tiene un cactus 🌵",
+  "lineas": [
+   [
+    "MARIA",
+    "Esta noche viene mi prima perfecta.",
+    "Maria",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "¿Perfecta?",
+    "Doctor",
+    ""
+   ],
+   [
+    "MARIA",
+    "Tiene novio, un ascenso y un perro que habla inglés. Yo tengo un cactus. Y se está muriendo.",
+    "maria_panico",
+    "temblor"
+   ],
+   [
+    "DOCTOR",
+    "Eso es comparación social: medir su vida contra lo mejor de la vida de otro.",
+    "doctor_navidad",
+    ""
+   ],
+   [
+    "MARIA",
+    "¿Y usted nunca se compara?",
+    "Maria",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Nunca.",
+    "doctor_ceja",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "¿Aló? Sí, mamá. Sí, ya sé que mi primo es cirujano.",
+    "doctor_telefono",
+    "remate"
+   ]
+  ]
+ },
+ {
+  "id": "08_recalentado",
+  "cartel": "COMIÓ 3 PLATOS DE PAVO…\nY HOY EMPIEZA UNA DIETA DE 2 AÑOS",
+  "titulo": "Comió 3 platos de pavo y hoy empieza una dieta de 2 años 🦃",
+  "lineas": [
+   [
+    "JUAN",
+    "Doctor, anoche comí tres platos de pavo, dos de ensalada y medio pan dulce.",
+    "juan_comiendo",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Feliz Navidad.",
+    "doctor_navidad",
+    ""
+   ],
+   [
+    "JUAN",
+    "Hoy empiezo una dieta de dos años. Y voy a correr hasta Guatemala.",
+    "juan_panico",
+    "temblor"
+   ],
+   [
+    "DOCTOR",
+    "Eso es pensamiento de todo o nada: o soy perfecto o soy un desastre.",
+    "Doctor",
+    ""
+   ],
+   [
+    "JUAN",
+    "¿Y cuál es el punto medio?",
+    "Juan",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Comer el recalentado con moderación. Yo voy por el cuarto táper.",
+    "doctor_navidad",
+    "remate"
+   ]
+  ]
+ },
+ {
+  "id": "09_crema_antiarrugas",
+  "cartel": "SU SUEGRA LE REGALÓ\nUNA CREMA ANTIARRUGAS",
+  "titulo": "Su suegra le regaló una crema antiarrugas 😳 ¿Mensaje oculto?",
+  "lineas": [
+   [
+    "MARIA",
+    "Mi suegra me regaló una crema antiarrugas.",
+    "Maria",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Qué detalle.",
+    "doctor_navidad",
+    ""
+   ],
+   [
+    "MARIA",
+    "¡Me está diciendo que estoy vieja! ¡Que su hijo merece algo mejor! ¡Y que no salgo en la foto familiar!",
+    "maria_panico",
+    "temblor"
+   ],
+   [
+    "DOCTOR",
+    "Eso se llama sobreinterpretar: leer un mensaje oculto donde no hay ninguno.",
+    "Doctor",
+    ""
+   ],
+   [
+    "MARIA",
+    "¿Entonces no significa nada?",
+    "Maria",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Nada. Yo le regalé la misma a mi mamá.",
+    "doctor_ceja",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "No me habla desde el martes.",
+    "doctor_telefono",
+    "remate"
+   ]
+  ]
+ },
+ {
+  "id": "10_bateria_social",
+  "cartel": "PASÓ 3 DÍAS CON SU FAMILIA…\nY QUEDÓ AL 1%",
+  "titulo": "Pasó 3 días con su familia y quedó con 1% de batería 🔋",
+  "lineas": [
+   [
+    "JUAN",
+    "Pasé tres días con mi familia.",
+    "Juan",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "¿Y cómo se siente?",
+    "Doctor",
+    ""
+   ],
+   [
+    "JUAN",
+    "Como un celular con uno por ciento. Sin cargador. En medio del desierto.",
+    "juan_panico",
+    "temblor"
+   ],
+   [
+    "DOCTOR",
+    "Es la batería social: estar con gente, aunque la quiera, también cansa.",
+    "Doctor",
+    ""
+   ],
+   [
+    "JUAN",
+    "¿Y cómo la recargo?",
+    "Juan",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Silencio, sillón y nadie que le pregunte nada. Como yo, ahora. ¿Ya terminó?",
+    "doctor_dormido",
+    "remate"
+   ]
+  ]
+ },
+ {
+  "id": "11_visto",
+  "cartel": "LA DEJARON EN VISTO…\nHACE 3 MINUTOS",
+  "titulo": "La dejaron en visto hace 3 minutos y ya está de luto 💔",
+  "lineas": [
+   [
+    "MARIA",
+    "Me dejó en visto.",
+    "maria_telefono",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "¿Hace cuánto?",
+    "Doctor",
+    ""
+   ],
+   [
+    "MARIA",
+    "Tres minutos. Ya borré sus fotos, bloqueé a su mamá y les avisé a mis amigas que estoy de luto.",
+    "maria_panico",
+    "temblor"
+   ],
+   [
+    "DOCTOR",
+    "Es intolerancia a la incertidumbre: como no sabe, la mente inventa lo peor.",
+    "Doctor",
+    ""
+   ],
+   [
+    "MARIA",
+    "¿Y usted qué hace cuando lo dejan en visto?",
+    "Maria",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Le cobro igual. La que me deja en visto es usted. Me debe tres meses.",
+    "doctor_cobrando",
+    "remate"
+   ]
+  ]
+ },
+ {
+  "id": "12_correo_2017",
+  "cartel": "SON LAS 4 AM Y SIGUE PENSANDO\nEN UN CORREO DE 2017",
+  "titulo": "Son las 4 a. m. y sigue pensando en un correo de 2017 😵",
+  "lineas": [
+   [
+    "FABRICIO",
+    "Doctor, no puedo dormir.",
+    "Fabricio",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "¿En qué piensa cuando se acuesta?",
+    "Doctor",
+    ""
+   ],
+   [
+    "FABRICIO",
+    "En un correo que mandé en dos mil diecisiete. Puse \"saludos\" en vez de \"saludos cordiales\".",
+    "Fabricio",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Eso es rumiación: darle vueltas a lo mismo, como una vaca. Pero con ansiedad.",
+    "Doctor",
+    ""
+   ],
+   [
+    "FABRICIO",
+    "¿Y usted cómo duerme?",
+    "Fabricio",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Perfecto. Gracias a sus sesiones. Son muy aburridas.",
+    "doctor_dormido",
+    "remate"
+   ]
+  ]
+ },
+ {
+  "id": "13_procrastinar",
+  "cartel": "TENÍA QUE MANDAR UN MAIL DE 2 LÍNEAS…\nLIMPIÓ TODA LA CASA",
+  "titulo": "Tenía que mandar un mail de 2 líneas y terminó aprendiendo a tejer 🧶",
+  "lineas": [
+   [
+    "JULI",
+    "Doctor, tenía que mandar un mail de dos líneas.",
+    "Juli",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "¿Y lo mandó?",
+    "Doctor",
+    ""
+   ],
+   [
+    "JULI",
+    "No. Pero limpié la casa, ordené las especias por color y aprendí a tejer.",
+    "Juli",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Eso es procrastinación: evitar lo que da ansiedad haciendo cualquier otra cosa.",
+    "Doctor",
+    ""
+   ],
+   [
+    "JULI",
+    "¿Y usted nunca procrastina?",
+    "Juli",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Jamás. Por cierto, sus notas de la sesión pasada las termino el año que viene.",
+    "doctor_ceja",
+    "remate"
+   ]
+  ]
+ },
+ {
+  "id": "14_balance_anual",
+  "cartel": "HIZO EL BALANCE DEL AÑO…\nY LE DIO NEGATIVO",
+  "titulo": "Hizo el balance del año y le dio negativo 📉",
+  "lineas": [
+   [
+    "JUAN",
+    "Hice el balance del año.",
+    "Juan",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "¿Y?",
+    "Doctor",
+    ""
+   ],
+   [
+    "JUAN",
+    "Cero metas cumplidas, tres plantas muertas, y cuando me dicen \"buen provecho\" contesto \"igualmente\".",
+    "juan_panico",
+    "temblor"
+   ],
+   [
+    "DOCTOR",
+    "Eso es filtro mental: ver solo lo malo y borrar todo lo bueno.",
+    "Doctor",
+    ""
+   ],
+   [
+    "JUAN",
+    "¿Y qué tuve de bueno?",
+    "Juan",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Vino a terapia todo el año. Fue muy bueno. Para mí. Me pagué las vacaciones.",
+    "doctor_cobrando",
+    "remate"
+   ]
+  ]
+ },
+ {
+  "id": "15_inocentes",
+  "cartel": "HOY ES EL DÍA DE LOS INOCENTES…\nY NO LE CREE A NADIE",
+  "titulo": "Hoy es el Día de los Inocentes y no le cree a nadie 🤡",
+  "lineas": [
+   [
+    "MARIA",
+    "Doctor, hoy es el Día de los Inocentes.",
+    "Maria",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Lo sé.",
+    "Doctor",
+    ""
+   ],
+   [
+    "MARIA",
+    "No le creo nada a nadie. Mi jefe me felicitó y llamé a un abogado.",
+    "maria_panico",
+    "temblor"
+   ],
+   [
+    "DOCTOR",
+    "Eso es hipervigilancia: estar siempre en alerta esperando que algo salga mal.",
+    "Doctor",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Tranquila. Por cierto, la sesión de hoy es gratis.",
+    "Doctor",
+    ""
+   ],
+   [
+    "MARIA",
+    "¿En serio?",
+    "Maria",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Inocente.",
+    "doctor_cobrando",
+    "remate"
+   ]
+  ]
+ },
+ {
+  "id": "16_saludo_equivocado",
+  "cartel": "LO SALUDARON EN LA CALLE…\nY SALUDABAN AL DE ATRÁS",
+  "titulo": "Lo saludaron en la calle… pero saludaban al de atrás 😭",
+  "lineas": [
+   [
+    "JUAN",
+    "Ayer alguien me saludó en la calle y yo lo saludé.",
+    "Juan",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "¿Y?",
+    "Doctor",
+    ""
+   ],
+   [
+    "JUAN",
+    "Saludaba al de atrás. Me tuve que mudar de colonia.",
+    "juan_panico",
+    "temblor"
+   ],
+   [
+    "DOCTOR",
+    "Es el sesgo de negatividad: el cerebro guarda lo vergonzoso en alta definición.",
+    "Doctor",
+    ""
+   ],
+   [
+    "JUAN",
+    "¿A usted le pasó alguna vez?",
+    "Juan",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Una vez. Por eso atiendo desde este sillón. No salgo desde dos mil doce.",
+    "doctor_ceja",
+    "remate"
+   ]
+  ]
+ },
+ {
+  "id": "17_200_fotos",
+  "cartel": "SE SACÓ 200 FOTOS…\nY NO SUBIÓ NINGUNA",
+  "titulo": "Se sacó 200 fotos con el vestido de Navidad y no subió ninguna 📸",
+  "lineas": [
+   [
+    "MARIA",
+    "Me saqué doscientas fotos con el vestido de Navidad.",
+    "maria_telefono",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "¿Y cuál subió?",
+    "Doctor",
+    ""
+   ],
+   [
+    "MARIA",
+    "Ninguna. En todas tengo cara de que debo dinero.",
+    "maria_telefono",
+    "temblor"
+   ],
+   [
+    "DOCTOR",
+    "Eso es perfeccionismo: si no sale perfecto, no sale.",
+    "Doctor",
+    ""
+   ],
+   [
+    "MARIA",
+    "¿Y usted se saca fotos?",
+    "Maria",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Una sola, en dos mil cinco. Es la de mi título. Y la de mi perfil de citas.",
+    "doctor_ceja",
+    "remate"
+   ]
+  ]
+ },
+ {
+  "id": "18_vacaciones",
+  "cartel": "LE DIERON VACACIONES…\nY REVISÓ EL CORREO 40 VECES",
+  "titulo": "Le dieron vacaciones y revisó el correo del trabajo 40 veces 💼",
+  "lineas": [
+   [
+    "JUAN",
+    "Me dieron una semana de vacaciones.",
+    "Juan",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Qué bien.",
+    "Doctor",
+    ""
+   ],
+   [
+    "JUAN",
+    "Ya revisé el correo cuarenta veces. Y soñé con mi jefe. Me estaba abrazando.",
+    "juan_panico",
+    "temblor"
+   ],
+   [
+    "DOCTOR",
+    "Eso es culpa por descansar: sentir que si no produce, no vale.",
+    "Doctor",
+    ""
+   ],
+   [
+    "JUAN",
+    "¿Y usted sabe descansar?",
+    "Juan",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Claro. Estoy descansando ahora. Usted habla y yo asiento.",
+    "doctor_dormido",
+    "remate"
+   ]
+  ]
+ },
+ {
+  "id": "19_gimnasio",
+  "cartel": "PAGA EL GIMNASIO HACE 8 MESES…\nY FUE CERO VECES",
+  "titulo": "Paga el gimnasio hace 8 meses y fue cero veces 🏋️",
+  "lineas": [
+   [
+    "FABRICIO",
+    "Me inscribí al gimnasio.",
+    "Fabricio",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "¿Y cuántas veces fue?",
+    "Doctor",
+    ""
+   ],
+   [
+    "FABRICIO",
+    "Ninguna. Pero pago todos los meses. Es como una donación. A mi culpa.",
+    "Fabricio",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Es la brecha entre intención y acción: decidir no es lo mismo que hacer.",
+    "Doctor",
+    ""
+   ],
+   [
+    "FABRICIO",
+    "¿Usted hace ejercicio?",
+    "Fabricio",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Todos los días. Subo a mi consultorio por la escalera. Es planta baja.",
+    "doctor_ceja",
+    "remate"
+   ]
+  ]
+ },
+ {
+  "id": "20_87_propositos",
+  "cartel": "YA TIENE 87 PROPÓSITOS\nPARA EL AÑO NUEVO",
+  "titulo": "Ya tiene 87 propósitos para el año nuevo 📝",
+  "lineas": [
+   [
+    "MARIA",
+    "Hice mi lista de propósitos para el año nuevo.",
+    "maria_lista",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "¿Cuántos?",
+    "Doctor",
+    ""
+   ],
+   [
+    "MARIA",
+    "Ochenta y siete. Aprender japonés, correr un maratón y perdonar a mi ex. Ese es el más difícil.",
+    "maria_lista",
+    "temblor"
+   ],
+   [
+    "DOCTOR",
+    "Demasiadas metas paralizan. Los cambios que duran son chiquitos y de a uno.",
+    "Doctor",
+    ""
+   ],
+   [
+    "MARIA",
+    "¿Y usted cuál tiene?",
+    "Maria",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Uno solo: subir la tarifa. Ese lo cumplo todos los años.",
+    "doctor_cobrando",
+    "remate"
+   ]
+  ]
+ },
+ {
+  "id": "21_feliz_año_ex",
+  "cartel": "LE ESCRIBIÓ \"FELIZ AÑO\" A SU EX…\nEL 30 DE DICIEMBRE",
+  "titulo": "Le escribió \"feliz año\" a su ex el 30 de diciembre 💀",
+  "lineas": [
+   [
+    "JUAN",
+    "Le escribí \"feliz año\" a mi ex.",
+    "Juan",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Todavía es treinta.",
+    "Doctor",
+    ""
+   ],
+   [
+    "JUAN",
+    "Quería ser el primero. Me contestó: \"¿Quién es?\".",
+    "juan_panico",
+    "temblor"
+   ],
+   [
+    "DOCTOR",
+    "Eso es idealizar el pasado: el cerebro guarda lo lindo y borra por qué terminó.",
+    "Doctor",
+    ""
+   ],
+   [
+    "JUAN",
+    "¿Usted le escribe a sus ex?",
+    "Juan",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "No hace falta. Mi ex me escribe a mí. Para pedir turno. Le cobro doble.",
+    "doctor_cobrando",
+    "remate"
+   ]
+  ]
+ },
+ {
+  "id": "22_cabalas",
+  "cartel": "CALZONES AMARILLOS, 12 UVAS Y UNA MALETA:\nYA TIENE TODO PARA AÑO NUEVO",
+  "titulo": "Calzones amarillos, 12 uvas y una maleta: ya tiene todo para año nuevo 🧳",
+  "lineas": [
+   [
+    "JULI",
+    "Para año nuevo ya tengo todo listo.",
+    "Juli",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "¿Qué cosa?",
+    "Doctor",
+    ""
+   ],
+   [
+    "JULI",
+    "Calzones amarillos, doce uvas, lentejas en el bolsillo y una maleta para dar la vuelta a la cuadra.",
+    "Juli",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Eso es ilusión de control: creer que un ritual garantiza cómo le va a ir.",
+    "Doctor",
+    ""
+   ],
+   [
+    "JULI",
+    "¿Y no funciona?",
+    "Juli",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Claro que funciona. Yo lo hago todos los años. Mire qué bien me va.",
+    "doctor_panico",
+    "remate"
+   ]
+  ]
+ },
+ {
+  "id": "23_12_uvas",
+  "cartel": "12 DESEOS EN 12 SEGUNDOS…\nCON LA BOCA LLENA",
+  "titulo": "12 deseos en 12 segundos con la boca llena de uvas 🍇😰",
+  "lineas": [
+   [
+    "JUAN",
+    "Esta noche hay que pedir doce deseos con las doce uvas.",
+    "Juan",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Es una tradición.",
+    "Doctor",
+    ""
+   ],
+   [
+    "JUAN",
+    "¡Doce deseos en doce segundos! ¡Con la boca llena! ¡El año pasado en la tercera me atraganté y pedí ayuda!",
+    "juan_comiendo",
+    "temblor"
+   ],
+   [
+    "DOCTOR",
+    "Eso es ansiedad por desempeño: convertir algo divertido en un examen.",
+    "Doctor",
+    ""
+   ],
+   [
+    "JUAN",
+    "¿Y usted qué pide?",
+    "Juan",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Lo mismo todos los años: que mis pacientes sigan igual. Si mejoran, me quedo sin trabajo.",
+    "doctor_cobrando",
+    "remate"
+   ]
+  ]
+ },
+ {
+  "id": "24_gato_planes",
+  "cartel": "PASA AÑO NUEVO CON SU GATO…\nY EL GATO TIENE PLANES",
+  "titulo": "Pasa año nuevo con su gato… y el gato tiene planes 🐈",
+  "lineas": [
+   [
+    "MARIA",
+    "Esta noche paso el año nuevo sola.",
+    "Maria",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "¿Sola?",
+    "Doctor",
+    ""
+   ],
+   [
+    "MARIA",
+    "Con mi gato. Pero él tiene planes. Lo vi mirando a la gata del vecino.",
+    "maria_panico",
+    "temblor"
+   ],
+   [
+    "DOCTOR",
+    "Estar sola no es lo mismo que sentirse sola. Una noche no define su año.",
+    "Doctor",
+    ""
+   ],
+   [
+    "MARIA",
+    "¿Y usted con quién lo pasa?",
+    "Maria",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Con mi mamá. Venga, si quiere. Así le pregunta a usted por qué sigue soltera.",
+    "doctor_telefono",
+    "remate"
+   ]
+  ]
+ },
+ {
+  "id": "25_propositos_rotos",
+  "cartel": "1 DE ENERO, 10 DE LA MAÑANA:\nYA ROMPIÓ TODOS SUS PROPÓSITOS",
+  "titulo": "1 de enero, 10 de la mañana: ya rompió todos sus propósitos 🫠",
+  "lineas": [
+   [
+    "JUAN",
+    "Ya rompí todos mis propósitos.",
+    "Juan",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Es uno de enero. Son las diez de la mañana.",
+    "Doctor",
+    ""
+   ],
+   [
+    "JUAN",
+    "Me levanté tarde, comí recalentado y le escribí a mi ex. Otra vez.",
+    "juan_panico",
+    "temblor"
+   ],
+   [
+    "DOCTOR",
+    "Es el efecto \"qué más da\": rompemos una regla y tiramos todo a la basura.",
+    "Doctor",
+    ""
+   ],
+   [
+    "JUAN",
+    "¿Y qué hago?",
+    "Juan",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Empiece mañana. O el lunes. Yo empiezo el lunes desde dos mil diez.",
+    "doctor_ceja",
+    "remate"
+   ]
+  ]
+ },
+ {
+  "id": "26_otra_persona",
+  "cartel": "\"ESTE AÑO VOY A SER\nOTRA PERSONA\"",
+  "titulo": "\"Este año voy a ser otra persona\" 🥗⏰",
+  "lineas": [
+   [
+    "MARIA",
+    "Doctor, este año voy a ser otra persona.",
+    "Maria",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "¿Quién?",
+    "Doctor",
+    ""
+   ],
+   [
+    "MARIA",
+    "Una que se levanta a las cinco, toma jugo verde y no le contesta al ex.",
+    "maria_lista",
+    "temblor"
+   ],
+   [
+    "DOCTOR",
+    "Nadie cambia de un día para otro. Se cambia de a poquito, y con recaídas.",
+    "Doctor",
+    ""
+   ],
+   [
+    "MARIA",
+    "¿Y usted cambió algo este año?",
+    "Maria",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Sí. Ahora acepto tarjeta.",
+    "doctor_cobrando",
+    "remate"
+   ]
+  ]
+ },
+ {
+  "id": "27_200_mensajes",
+  "cartel": "TIENE 200 MENSAJES DE \"FELIZ AÑO\"\nSIN CONTESTAR",
+  "titulo": "Tiene 200 mensajes de \"feliz año\" sin contestar 📱",
+  "lineas": [
+   [
+    "FABRICIO",
+    "Tengo doscientos mensajes de feliz año sin contestar.",
+    "Fabricio",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "¿Y?",
+    "Doctor",
+    ""
+   ],
+   [
+    "FABRICIO",
+    "Si contesto uno, tengo que contestar todos. Si no contesto, soy mala persona. Me voy a cambiar el número.",
+    "Fabricio",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Es la tiranía de los \"debería\": reglas que se pone y que nadie le pidió.",
+    "Doctor",
+    ""
+   ],
+   [
+    "FABRICIO",
+    "¿Usted contesta todos?",
+    "Fabricio",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Todos. Con el mismo mensaje: feliz año, su próxima sesión es el martes.",
+    "doctor_cobrando",
+    "remate"
+   ]
+  ]
+ },
+ {
+  "id": "28_ok_con_punto",
+  "cartel": "SU JEFA LE CONTESTÓ \"OK\"…\nCON PUNTO",
+  "titulo": "Su jefa le contestó \"ok.\" con punto 😰🐈",
+  "lineas": [
+   [
+    "MARIA",
+    "Doctor, mi jefa me contestó: ok. Con punto.",
+    "maria_gato",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "¿Y?",
+    "Doctor",
+    ""
+   ],
+   [
+    "MARIA",
+    "¡Con punto, doctor! ¡Me va a despedir! ¡Voy a terminar viviendo debajo de un puente!",
+    "maria_gato_panico",
+    "temblor"
+   ],
+   [
+    "DOCTOR",
+    "Baje la voz. Asustó al gato.",
+    "doctor_gato_escondido",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Usted no lee mentes, María. Lee puntos.",
+    "doctor_gato_escondido",
+    ""
+   ],
+   [
+    "MARIA",
+    "¿Y usted cómo contesta los mensajes?",
+    "maria_gato",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Ok. Punto. Y la factura.",
+    "doctor_cobrando",
+    "remate"
+   ]
+  ]
+ }
+]
