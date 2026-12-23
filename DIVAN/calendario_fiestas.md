@@ -29,3 +29,8 @@ Subidos como privados programados con el escenario de Make **"El Diván · Subir
 | Tiene 200 mensajes de "feliz año" sin contestar 📱 | ⏸ en pausa (sin subir) | — |
 
 **En pausa:** 24, 25, 26 y 27 (gato, propósitos rotos, otra persona, 200 mensajes). Ya están armados en `salida/`; se suben con el mismo escenario pasando el id, con la fecha que se decida.
+
+**Extra:** "Su jefa le contestó 'ok.' con punto" (gato) · https://youtube.com/shorts/yyvWzXmH66o · público 23-12 19:39
+**Movido:** "Tenemos que hablar" · https://youtube.com/shorts/J_odF_PtSi0 → 01-01 19:00 (Montevideo), justo un viernes de vuelta al trabajo.
+
+Regla: no publicar seguidos dos shorts del mismo tema (jefe, ex, WhatsApp).
