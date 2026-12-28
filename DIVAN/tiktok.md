@@ -22,3 +22,5 @@ Su jefe le escribió "tenemos que hablar" un viernes a las 6 😰 ¿Cuál es el 
 - **30_terapeuta_ia:** Lo engañó con una IA que le da la razón en todo 💔🤖 #humor #inteligenciaartificial #comedia #gatos #fyp
 - **34_celular_novio:** Le revisó el celular al novio y encontró algo PEOR 😱📱 ¿Cómo lo tienes agendado? #humor #parejas #novios #comedia #fyp
 - **35_grupo_suegra:** Criticó a su suegra… en el grupo de la suegra 😱📱 ¿Te pasó? #humor #suegra #familia #comedia #fyp
+- **36_terapeuta_sincero:** El doctor más SINCERO del mundo 💀 ¿Tú qué le preguntarías? #humor #comedia #sinceridad #gatos #fyp
+- **37_nunca_me_escucha:** "Mi novio nunca me escucha" 😤🍗 Etiqueta al tuyo #humor #parejas #novios #comedia #fyp

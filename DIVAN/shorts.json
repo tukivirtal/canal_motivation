@@ -1380,5 +1380,97 @@
     "remate"
    ]
   ]
+ },
+ {
+  "id": "36_terapeuta_sincero",
+  "cartel": "EL TERAPEUTA MÁS\nSINCERO DEL MUNDO",
+  "titulo": "El terapeuta más SINCERO del mundo 💀🛋️ (sesión 1)",
+  "lineas": [
+   [
+    "MARIA",
+    "Doctor, mi ex me bloqueó.",
+    "36_a",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Por fin uno de los dos avanza.",
+    "36_b",
+    ""
+   ],
+   [
+    "JUAN",
+    "Soy demasiado bueno con la gente.",
+    "36_c",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "La gente opina otra cosa.",
+    "36_d",
+    ""
+   ],
+   [
+    "FABRICIO",
+    "¿Usted cree que puedo cambiar?",
+    "36_e",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "De terapeuta, sí.",
+    "36_f",
+    "remate"
+   ]
+  ]
+ },
+ {
+  "id": "37_nunca_me_escucha",
+  "cartel": "\"MI NOVIO NUNCA\nME ESCUCHA\"",
+  "titulo": "\"Mi novio nunca me escucha\" 😤🍗 Terapia de pareja",
+  "lineas": [
+   [
+    "JULI",
+    "Doctor, él nunca me escucha.",
+    "37_a",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Juan, ¿usted qué opina?",
+    "37_b",
+    ""
+   ],
+   [
+    "JUAN",
+    "Pollo está bien.",
+    "37_c",
+    ""
+   ],
+   [
+    "JULI",
+    "¿Ve? ¡Seis años así!",
+    "37_d",
+    "temblor"
+   ],
+   [
+    "DOCTOR",
+    "El amor es paciencia, Juli.",
+    "37_e",
+    ""
+   ],
+   [
+    "JULI",
+    "¿Y cuánta me falta?",
+    "37_f",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Con él, otro terapeuta.",
+    "37_g",
+    "remate"
+   ]
+  ]
  }
 ]

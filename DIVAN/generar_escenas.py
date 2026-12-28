@@ -5,6 +5,7 @@ import json, os, sys, threading, time, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 AQUI = os.path.dirname(os.path.abspath(__file__)); os.chdir(AQUI)
 CANDADO = threading.Lock()
+TAREAS = (sys.argv[1] if len(sys.argv) > 1 else "x.json").replace(".json", "_tareas.json")  # un archivo por lote
 BARATO = os.environ.get("BARATO") == "1"  # nano-banana-edit, bastante más barato
 API = "https://api.kie.ai/api/v1/jobs/"
 def api(ruta, body=None):
@@ -12,16 +13,16 @@ def api(ruta, body=None):
                                {"Authorization": "Bearer dummy", "Content-Type": "application/json"})
     return json.load(urllib.request.urlopen(r, timeout=60))
 def crear(nombre, prompt, refs):
-    # las tareas pedidas quedan en tareas_kie.json: si se corta, se retoman sin pagar de nuevo
+    # las tareas pedidas quedan en <lote>_tareas.json: si se corta, se retoman sin pagar de nuevo
     with CANDADO:
-        T = json.load(open("tareas_kie.json")) if os.path.exists("tareas_kie.json") else {}
+        T = json.load(open(TAREAS)) if os.path.exists(TAREAS) else {}
         tid = T.get(nombre)
         if not tid:
             if BARATO: cuerpo = {"model": "google/nano-banana-edit", "input": {"prompt": prompt, "image_urls": refs, "image_size": "9:16", "output_format": "png"}}
             else: cuerpo = {"model": "nano-banana-pro", "input": {"prompt": prompt, "image_input": refs, "aspect_ratio": "9:16", "resolution": "2K", "output_format": "png"}}
             d = api("createTask", cuerpo)
             if d.get("code") != 200: print("ERROR", nombre, d, flush=True); return None
-            tid = T[nombre] = d["data"]["taskId"]; json.dump(T, open("tareas_kie.json", "w"), indent=1)
+            tid = T[nombre] = d["data"]["taskId"]; json.dump(T, open(TAREAS, "w"), indent=1)
     for _ in range(int(os.environ.get("INTENTOS", 100))):
         time.sleep(5); q = api("recordInfo?taskId=" + tid)["data"]
         if q["state"] == "success":
@@ -31,7 +32,7 @@ def crear(nombre, prompt, refs):
             print("ok", nombre, flush=True); return url
         if q["state"] == "fail":
             print("FALLO", nombre, q.get("failMsg"), flush=True)
-            with CANDADO: T = json.load(open("tareas_kie.json")); T.pop(nombre, None); json.dump(T, open("tareas_kie.json", "w"), indent=1)
+            with CANDADO: T = json.load(open(TAREAS)); T.pop(nombre, None); json.dump(T, open(TAREAS, "w"), indent=1)
             return None
     print("SIN TERMINAR", nombre, tid, flush=True)
 if __name__ == "__main__":

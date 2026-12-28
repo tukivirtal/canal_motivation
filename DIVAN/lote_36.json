@@ -1,0 +1,58 @@
+{
+ "refs": {
+  "DOCTOR": "https://res.cloudinary.com/ddbjsjmzj/image/upload/v1785369741/Doctor_elj6ei.png",
+  "JUAN": "https://res.cloudinary.com/ddbjsjmzj/image/upload/v1785369743/Juan_c0fmwo.png",
+  "MARIA": "https://res.cloudinary.com/ddbjsjmzj/image/upload/v1785369738/Maria_xbz18p.png",
+  "FAB": "https://res.cloudinary.com/ddbjsjmzj/image/upload/v1786060268/Fabricio_wybzwe.png",
+  "JULI": "https://res.cloudinary.com/ddbjsjmzj/image/upload/v1786060150/Juli_g3zsmb.png",
+  "GATO": "https://raw.githubusercontent.com/tukivirtal/canal_motivation/claude/peaceful-dirac-98n793/DIVAN/escenas/doctor_gato_escondido.png"
+ },
+ "estilo": "Hand-drawn stick-figure cartoon for a comedy short, vertical 9:16. Keep each character EXACTLY as in the reference images: Doctor = round head, round glasses, one tuft of hair; every patient = exactly the hair and face of the reference image. Stick bodies, clean uneven black ink line. Characters are plain line drawings with pure WHITE filled heads (never skin colour); the room has flat soft colours and one accent colour, no gradients, no shading. The cat is small, white with black outline, one black ear, big round eyes. COMPOSITION: the top 22% is plain empty wall, the faces and action sit between 25% and 65% of the height, the bottom 30% is plain floor. No captions, no speech bubbles, no watermark, no text unless requested. Exaggerated, readable expressions. Draw the picture from scratch as one clean finished drawing, no ghosting, no leftovers of other drawings, each character and the cat appear at most once.",
+ "decorado": "elegant therapist office: teal wall, three framed diplomas without text, a red velvet couch, a dark wooden desk with a small bell and a stack of folders, a wooden door on the right, cream carpet.",
+ "cuadros": [
+  {
+   "nombre": "36_a",
+   "refs": [
+    "MARIA"
+   ],
+   "escena": "María sits on the red velvet couch, sobbing dramatically with streams of tears like fountains, holding up a smartphone, a mountain of used tissues around her. Alone, large in the frame."
+  },
+  {
+   "nombre": "36_b",
+   "refs": [
+    "DOCTOR"
+   ],
+   "escena": "Medium shot: the Doctor alone behind the desk, totally deadpan, sipping coffee from a cup, half-closed eyes, small puffs of steam. Only the characters named here are in the picture; remove everybody else seen in the room reference."
+  },
+  {
+   "nombre": "36_c",
+   "refs": [
+    "JUAN"
+   ],
+   "escena": "Medium shot: the PATIENT JUAN from the first reference image sits alone on the red couch: messy short spiky hair, simple dot eyes, absolutely NO GLASSES (he is not the Doctor), thin stick body without clothes. He is extremely smug and saintly: a yellow halo above his head, one hand on his chest, proud closed-eye smile. No Doctor in the picture."
+  },
+  {
+   "nombre": "36_d",
+   "refs": [
+    "DOCTOR",
+    "GATO"
+   ],
+   "escena": "Medium shot: the Doctor alone at the desk holding a gigantic pile of folders taller than his head, one eyebrow raised, bored; the cat sits on the desk looking shocked at the pile. Only the characters named here are in the picture; remove everybody else seen in the room reference."
+  },
+  {
+   "nombre": "36_e",
+   "refs": [
+    "FAB"
+   ],
+   "escena": "Medium shot: Fabricio alone on his knees in front of the red couch, hopeful shiny puppy eyes, hands clasped, begging smile. Only the characters named here are in the picture; remove everybody else seen in the room reference."
+  },
+  {
+   "nombre": "36_f",
+   "refs": [
+    "DOCTOR",
+    "GATO"
+   ],
+   "escena": "The Doctor alone stands beside the open wooden door on the right, politely pointing to the exit with his arm extended, calm polite smile; the cat waves goodbye with one paw. Only the characters named here are in the picture; remove everybody else seen in the room reference."
+  }
+ ]
+}
