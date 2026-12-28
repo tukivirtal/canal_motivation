@@ -1337,5 +1337,48 @@
     "remate"
    ]
   ]
+ },
+ {
+  "id": "35_grupo_suegra",
+  "cartel": "CRITICÓ A SU SUEGRA…\nEN EL GRUPO DE LA SUEGRA",
+  "titulo": "Criticó a su suegra… en el grupo de la suegra 😱📱",
+  "lineas": [
+   [
+    "JUAN",
+    "Doctor, critiqué a mi suegra en su propio grupo.",
+    "35_a",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "¿Y lo borró?",
+    "35_b",
+    ""
+   ],
+   [
+    "JUAN",
+    "¡Lo borré para mí! ¡Solo para mí!",
+    "35_c",
+    "temblor"
+   ],
+   [
+    "DOCTOR",
+    "Tranquilo, Juan. Todo pasa por algo.",
+    "35_d",
+    ""
+   ],
+   [
+    "JUAN",
+    "Qué hermoso, doctor.",
+    "35_e",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Lo suyo pasa por no leer antes de enviar.",
+    "35_f",
+    "remate"
+   ]
+  ]
  }
 ]

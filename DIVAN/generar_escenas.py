@@ -1,27 +1,38 @@
 #!/usr/bin/env python3
 """Genera cuadros 9:16 con nano-banana-pro (kie.ai). Uso: generar_escenas.py <lote.json> [nombre ...]
 El primer cuadro del lote fija el decorado y se usa de referencia para el resto. No repite los que ya existen."""
-import json, os, sys, time, urllib.request
+import json, os, sys, threading, time, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 AQUI = os.path.dirname(os.path.abspath(__file__)); os.chdir(AQUI)
+CANDADO = threading.Lock()
+BARATO = os.environ.get("BARATO") == "1"  # nano-banana-edit, bastante más barato
 API = "https://api.kie.ai/api/v1/jobs/"
 def api(ruta, body=None):
     r = urllib.request.Request(API + ruta, json.dumps(body).encode() if body else None,
                                {"Authorization": "Bearer dummy", "Content-Type": "application/json"})
     return json.load(urllib.request.urlopen(r, timeout=60))
 def crear(nombre, prompt, refs):
-    d = api("createTask", {"model": "nano-banana-pro", "input": {"prompt": prompt, "image_input": refs,
-            "aspect_ratio": "9:16", "resolution": "2K", "output_format": "png"}})
-    if d.get("code") != 200: raise SystemExit(f"{nombre}: {d}")
-    tid = d["data"]["taskId"]
-    for _ in range(100):
+    # las tareas pedidas quedan en tareas_kie.json: si se corta, se retoman sin pagar de nuevo
+    with CANDADO:
+        T = json.load(open("tareas_kie.json")) if os.path.exists("tareas_kie.json") else {}
+        tid = T.get(nombre)
+        if not tid:
+            if BARATO: cuerpo = {"model": "google/nano-banana-edit", "input": {"prompt": prompt, "image_urls": refs, "image_size": "9:16", "output_format": "png"}}
+            else: cuerpo = {"model": "nano-banana-pro", "input": {"prompt": prompt, "image_input": refs, "aspect_ratio": "9:16", "resolution": "2K", "output_format": "png"}}
+            d = api("createTask", cuerpo)
+            if d.get("code") != 200: print("ERROR", nombre, d, flush=True); return None
+            tid = T[nombre] = d["data"]["taskId"]; json.dump(T, open("tareas_kie.json", "w"), indent=1)
+    for _ in range(int(os.environ.get("INTENTOS", 100))):
         time.sleep(5); q = api("recordInfo?taskId=" + tid)["data"]
         if q["state"] == "success":
             url = json.loads(q["resultJson"])["resultUrls"][0]
             req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
             open(f"escenas/{nombre}.png", "wb").write(urllib.request.urlopen(req, timeout=120).read())
             print("ok", nombre, flush=True); return url
-        if q["state"] == "fail": print("FALLO", nombre, q.get("failMsg"), flush=True); return None
+        if q["state"] == "fail":
+            print("FALLO", nombre, q.get("failMsg"), flush=True)
+            with CANDADO: T = json.load(open("tareas_kie.json")); T.pop(nombre, None); json.dump(T, open("tareas_kie.json", "w"), indent=1)
+            return None
     print("SIN TERMINAR", nombre, tid, flush=True)
 if __name__ == "__main__":
     L = json.load(open(sys.argv[1])); solo = sys.argv[2:]

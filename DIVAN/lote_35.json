@@ -1,0 +1,55 @@
+{
+ "refs": {
+  "DOCTOR": "https://res.cloudinary.com/ddbjsjmzj/image/upload/v1785369741/Doctor_elj6ei.png",
+  "JUAN": "https://res.cloudinary.com/ddbjsjmzj/image/upload/v1785369743/Juan_c0fmwo.png",
+  "GATO": "https://raw.githubusercontent.com/tukivirtal/canal_motivation/claude/peaceful-dirac-98n793/DIVAN/escenas/doctor_gato_escondido.png"
+ },
+ "estilo": "Hand-drawn stick-figure cartoon for a comedy short, vertical 9:16. Keep each character EXACTLY as in the reference images: Doctor = round head, round glasses, one tuft of hair; Juan = exactly the hair and face of his reference image. Stick bodies, clean uneven black ink line. Characters are plain line drawings with pure WHITE filled heads (never skin colour); the room has flat soft colours and one accent colour, no gradients, no shading. The cat is small, white with black outline, one black ear, big round eyes. COMPOSITION: the top 22% is plain empty wall, the faces and action sit between 25% and 65% of the height, the bottom 30% is plain floor. No captions, no speech bubbles, no watermark, no text unless requested. Exaggerated, readable expressions. Draw the picture from scratch as one clean finished drawing, no ghosting, no leftovers of other drawings, each character and the cat appear at most once.",
+ "decorado": "therapist office in a bright MORNING, like a small greenhouse: coral pink wall, a big round window with light blue sky and one white cloud, many green potted plants and hanging ferns, a purple couch, a white armchair, light wooden floor.",
+ "cuadros": [
+  {
+   "nombre": "35_a",
+   "refs": [
+    "JUAN",
+    "GATO"
+   ],
+   "escena": "Juan hides UNDER the purple couch in terror, only his head and arms stick out, holding a smartphone at arm's length as if it were a bomb, huge panicked eyes. The cat sits on top of the couch looking down at him."
+  },
+  {
+   "nombre": "35_b",
+   "refs": [
+    "DOCTOR"
+   ],
+   "escena": "Medium shot of the Doctor alone in the white armchair, calmly watering a small plant with a watering can, one eyebrow raised, looking at the viewer."
+  },
+  {
+   "nombre": "35_c",
+   "refs": [
+    "JUAN"
+   ],
+   "escena": "Close-up of Juan alone, screaming with a huge open mouth, both hands pulling his own hair, sweat drops flying, a smartphone flying in the air next to him."
+  },
+  {
+   "nombre": "35_d",
+   "refs": [
+    "DOCTOR"
+   ],
+   "escena": "The Doctor alone, standing in front of the big round window like a wise saint, the round window makes a halo behind his head, eyes closed, serene smile, one hand on his chest, the other raised."
+  },
+  {
+   "nombre": "35_e",
+   "refs": [
+    "JUAN",
+    "GATO"
+   ],
+   "escena": "Medium shot of Juan sitting on the purple couch, deeply moved, shiny teary eyes, big trembling smile, hands together on his heart, hugging the cat, who also has teary shiny eyes."
+  },
+  {
+   "nombre": "35_f",
+   "refs": [
+    "DOCTOR"
+   ],
+   "escena": "Close-up of the Doctor alone, deadpan flat face, half-closed eyes, holding up a large smartphone towards the viewer with one hand; the phone shows a simple green chat screen with a red exclamation mark and no letters."
+  }
+ ]
+}
