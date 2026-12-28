@@ -28,8 +28,11 @@ Cartel: "MI NOVIO NUNCA ME ESCUCHA"
 - JULI: Doctor, él nunca me escucha. / DOCTOR: Juan, ¿usted qué opina?
 - JUAN: Pollo está bien. / JULI: ¿Ve? ¡Seis años así!
 - DOCTOR: El amor es paciencia, Juli. / JULI: ¿Y cuánta me falta? / DOCTOR: Con él, otro terapeuta.
-### 38 · Dilema de diván (Juan)
-Cartel: ¿A QUIÉN SALVA: A SU SUEGRA O A SU CELULAR?
-- DOCTOR: Se caen al agua su suegra y su celular. ¿A quién salva?
-- JUAN: ¿El celular tiene copia de seguridad? / DOCTOR: Sí. / JUAN: Entonces a mi suegra.
-- DOCTOR: Qué noble. Pase, señora. Ya escuchó.
+### 38 · Dilema de diván (Juan y la vecina)
+Cartel: ¿A QUIÉN SALVA: A SU VECINA O A SU CELULAR?
+- DOCTOR: Se caen al agua su vecina y su celular. ¿A quién salva?
+- JUAN: ¿La vecina que pone música a las tres de la mañana? / DOCTOR: Esa.
+- JUAN: ¿El celular tiene copia de seguridad? / DOCTOR: Sí. / JUAN: Igual, el celular.
+- DOCTOR: Pase, vecina. Ya escuchó.
+
+Regla: la suegra descansa (ya salió en 05, 09 y 35). Rotar: vecina, jefe, ex, cuñado, mamá, grupo del edificio.
