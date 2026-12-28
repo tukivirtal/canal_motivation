@@ -36,3 +36,7 @@ Subidos como privados programados con el escenario de Make **"El Diván · Subir
 Regla: no publicar seguidos dos shorts del mismo tema (jefe, ex, WhatsApp).
 
 **27-12, 21:20:** se sacaron de la programación los 11 que faltaban (los 10 de la tabla y "Tenemos que hablar"). Siguen en el canal, privados y sin fecha. Los reemplazan los de `guiones_v3.md`.
+
+**Formato nuevo (decorado propio, sin definición en voz):**
+- "Engañó a su terapeuta con una inteligencia artificial" · https://youtube.com/shorts/4t8obyyOB7E · 27-12 21:35
+- "Le revisó el celular a su novio" · https://youtube.com/shorts/9Oi8VDdTmXU · 27-12 23:00
