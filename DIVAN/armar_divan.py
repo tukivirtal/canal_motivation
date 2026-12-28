@@ -2,8 +2,9 @@
 """Arma los shorts de El Diván 2.0 a partir de shorts.json.
 Uso: python3 armar_divan.py [id ...]   -> salida/<id>.mp4
 Necesita la clave de ElevenLabs (la inyecta el proxy del entorno)."""
-import base64, json, os, subprocess, sys, shutil, urllib.request
-from PIL import Image, ImageDraw, ImageFont
+import base64, json, os, random, subprocess, sys, shutil, urllib.request
+import numpy as np
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 AQUI = os.path.dirname(os.path.abspath(__file__)); os.chdir(AQUI)
 W, H, FPS = 1080, 1920, 30
@@ -49,6 +50,8 @@ def imagen_lienzo(nombre, destino):
     ruta = f"personajes/{nombre}.png" if os.path.exists(f"personajes/{nombre}.png") else f"escenas/{nombre}.png"
     im = Image.open(ruta).convert("RGB")
     w, h = im.size
+    if h / w > 1.6:  # cuadro ya vertical 9:16: ocupa toda la pantalla
+        im.resize((W, H), Image.LANCZOS).save(destino, quality=95); return None
     borde = im.getpixel((int(w * .5), int(h * .97)))
     ImageDraw.Draw(im).rectangle((int(w * .80), int(h * .84), w, h), fill=borde)  # marca ✦
     im = im.resize((W, int(h * W / w)), Image.LANCZOS)
@@ -57,6 +60,21 @@ def imagen_lienzo(nombre, destino):
     lienzo.paste(im, (0, max(380, y)))
     lienzo.save(destino, quality=95)
     return borde
+
+def lluvia(lienzo, carpeta, nf, f0):
+    """Anima lluvia solo sobre el vidrio azul noche; devuelve False si no hay ventana."""
+    base = Image.open(lienzo).convert("RGB"); a = np.asarray(base).astype(int)
+    m = (np.abs(a - np.array([24, 29, 64])).max(2) < 22)
+    if m.mean() < 0.01: return False
+    mask = Image.fromarray((m * 255).astype("uint8")).filter(ImageFilter.MinFilter(5)); os.makedirs(carpeta)
+    rnd = random.Random(7); gotas = [(rnd.randrange(W + 200), rnd.randrange(H), rnd.uniform(34, 52), rnd.randint(28, 60)) for _ in range(420)]
+    for i in range(nf):
+        capa = base.copy(); d = ImageDraw.Draw(capa)
+        for x, y, v, l in gotas:
+            yy = (y + v * (i + f0)) % (H + 80) - 80; xx = x - yy * 0.12
+            d.line((xx, yy, xx - l * 0.12, yy + l), fill=(150, 180, 215), width=3)
+        Image.composite(capa, base, mask).save(f"{carpeta}/{i:04d}.jpg", quality=93)
+    return True
 
 def cartel_png(texto, destino):
     img = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(img)
@@ -114,8 +132,10 @@ def armar(sh):
             z0, z1 = (1.0, 1.05) if n % 2 == 0 else (1.05, 1.0)
             z = f"{z0}+({z1}-{z0})*on/{nf}"; x = "(iw-iw/zoom)/2"; y = "(ih-ih/zoom)*0.6"
         out = f"{tmp}/v{n:02d}.mp4"; partes.append(out)
-        run(["ffmpeg", "-y", "-loop", "1", "-i", lienzo, "-vf",
-             f"scale=2160:3840,zoompan=z='{z}':x='{x}':y='{y}':d={nf}:s={W}x{H}:fps={FPS},format=yuv420p",
+        llueve = sh.get("lluvia") and lluvia(lienzo, f"{tmp}/ll{n:02d}", nf, int(t * FPS))
+        ent_v = ["-framerate", str(FPS), "-i", f"{tmp}/ll{n:02d}/%04d.jpg"] if llueve else ["-loop", "1", "-i", lienzo]
+        run(["ffmpeg", "-y", *ent_v, "-vf",
+             f"scale=2160:3840,zoompan=z='{z}':x='{x}':y='{y}':d={1 if llueve else nf}:s={W}x{H}:fps={FPS},format=yuv420p",
              "-frames:v", str(nf), "-c:v", "libx264", "-crf", "17", "-preset", "medium", out])
         t += d
     total = round(t, 3)
@@ -139,6 +159,9 @@ def armar(sh):
     if remate_t is not None:
         ent += ["-i", "sonido/remate.mp3"]; ms = int((remate_t + 0.1) * 1000)
         fc.append(f"[{k}:a]aresample=48000,volume=0.35,adelay={ms}|{ms}[r]"); mez.append("[r]"); k += 1
+    if sh.get("lluvia"):  # murmullo de lluvia sintetizado
+        ent += ["-f", "lavfi", "-i", f"anoisesrc=color=pink:r=48000:a=0.5:d={total}"]
+        fc.append(f"[{k}:a]highpass=f=500,lowpass=f=6000,volume=0.035[ll]"); mez.append("[ll]"); k += 1
     fc.append("".join(mez) + f"amix=inputs={len(mez)}:normalize=0,atrim=0:{total},loudnorm=I=-15:TP=-1.5[a]")
     ent += ["-i", f"{tmp}/video.mp4", "-i", f"{tmp}/cartel.png"]
     vi, ci = k, k + 1

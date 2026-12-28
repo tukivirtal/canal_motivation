@@ -1250,5 +1250,92 @@
     "remate"
    ]
   ]
+ },
+ {
+  "id": "30_terapeuta_ia",
+  "cartel": "CAMBIÓ A SU TERAPEUTA\nPOR UNA IA",
+  "titulo": "Engañó a su terapeuta con una inteligencia artificial 💔🤖",
+  "lluvia": true,
+  "lineas": [
+   [
+    "FABRICIO",
+    "Doctor, lo engañé con una inteligencia artificial.",
+    "30_a",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "¿Desde cuándo?",
+    "30_b",
+    ""
+   ],
+   [
+    "FABRICIO",
+    "Tres meses. ¡Me dice que tengo razón en todo!",
+    "30_c",
+    "temblor"
+   ],
+   [
+    "DOCTOR",
+    "¿Y por qué volvió?",
+    "30_d",
+    ""
+   ],
+   [
+    "FABRICIO",
+    "Le hablé de usted. Me dio la razón.",
+    "30_e",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Páseme el enlace.",
+    "30_f",
+    "remate"
+   ]
+  ]
+ },
+ {
+  "id": "34_celular_novio",
+  "cartel": "LE REVISÓ EL CELULAR A SU NOVIO…\nY ENCONTRÓ ALGO PEOR",
+  "titulo": "Le revisó el celular a su novio… y encontró algo PEOR que otra 😱📱",
+  "lineas": [
+   [
+    "JULI",
+    "Doctor, le revisé el celular a mi novio.",
+    "34_a",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "¿Encontró a otra?",
+    "34_b",
+    ""
+   ],
+   [
+    "JULI",
+    "¡Peor! ¡Me tiene agendada como: Juli Trabajo!",
+    "34_c",
+    "temblor"
+   ],
+   [
+    "DOCTOR",
+    "¿Y cómo lo tiene usted a él?",
+    "34_d",
+    ""
+   ],
+   [
+    "JULI",
+    "No contestar.",
+    "34_e",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Hacen linda pareja.",
+    "34_f",
+    "remate"
+   ]
+  ]
  }
 ]
