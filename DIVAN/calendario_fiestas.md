@@ -41,3 +41,7 @@ Regla: no publicar seguidos dos shorts del mismo tema (jefe, ex, WhatsApp).
 - "Engañó a su terapeuta con una inteligencia artificial" · https://youtube.com/shorts/4t8obyyOB7E · 27-12 21:35
 - "Le revisó el celular a su novio" · https://youtube.com/shorts/9Oi8VDdTmXU · 27-12 23:00
 - "Criticó a su suegra… en el grupo de la suegra" (frase motivacional + sarcasmo) · https://youtube.com/shorts/ZcdifC3G7yg · 27-12 22:21
+- "El terapeuta más SINCERO del mundo (sesión 1)" · https://youtube.com/shorts/bwwHk5gYlJc · 28-12 20:00
+- "Mi novio nunca me escucha" · https://youtube.com/shorts/54Go4hKCHFw · 29-12 15:00
+
+Horarios: 15:00 y 20:00 de Uruguay. No publicar más tarde de las 20:00.
