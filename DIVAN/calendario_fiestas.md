@@ -13,16 +13,16 @@ Subidos como privados programados con el escenario de Make **"El Diván · Subir
 | La dejaron en visto hace 3 minutos y ya está de luto 💔 | https://youtube.com/shorts/BKblxLMxxPg | 26-12 19:00 |
 | Son las 4 a. m. y sigue pensando en un correo de 2017 😵 | https://youtube.com/shorts/q0PSgCkxqAc | 26-12 23:00 |
 | Tenía que mandar un mail de 2 líneas y terminó aprendiendo a tejer 🧶 | https://youtube.com/shorts/I-iipsufbpQ | 27-12 16:00 |
-| Hizo el balance del año y le dio negativo 📉 | https://youtube.com/shorts/bmysJ7x22a4 | 27-12 23:00 |
-| Hoy es el Día de los Inocentes y no le cree a nadie 🤡 | https://youtube.com/shorts/GRaSjBvL7B8 | 28-12 15:00 |
-| Lo saludaron en la calle… pero saludaban al de atrás 😭 | https://youtube.com/shorts/MEI0LTh6uxk | 28-12 19:00 |
-| Se sacó 200 fotos con el vestido de Navidad y no subió ninguna 📸 | https://youtube.com/shorts/Fa9bFNsXQT0 | 28-12 23:00 |
-| Le dieron vacaciones y revisó el correo del trabajo 40 veces 💼 | https://youtube.com/shorts/DJoeQ1G5byw | 29-12 16:00 |
-| Paga el gimnasio hace 8 meses y fue cero veces 🏋️ | https://youtube.com/shorts/izraYbQeLa0 | 29-12 23:00 |
-| Ya tiene 87 propósitos para el año nuevo 📝 | https://youtube.com/shorts/Eb8ZDf158oc | 30-12 15:00 |
-| Le escribió "feliz año" a su ex el 30 de diciembre 💀 | https://youtube.com/shorts/YJDBhtUmlyI | 30-12 19:00 |
-| Calzones amarillos, 12 uvas y una maleta: ya tiene todo para año nuevo 🧳 | https://youtube.com/shorts/kjRyY0T5o2o | 30-12 23:00 |
-| 12 deseos en 12 segundos con la boca llena de uvas 🍇😰 | https://youtube.com/shorts/qlv_ZIrVOrw | 31-12 15:00 |
+| Hizo el balance del año y le dio negativo 📉 | https://youtube.com/shorts/bmysJ7x22a4 | ⏹ sin fecha (privado) |
+| Hoy es el Día de los Inocentes y no le cree a nadie 🤡 | https://youtube.com/shorts/GRaSjBvL7B8 | ⏹ sin fecha (privado) |
+| Lo saludaron en la calle… pero saludaban al de atrás 😭 | https://youtube.com/shorts/MEI0LTh6uxk | ⏹ sin fecha (privado) |
+| Se sacó 200 fotos con el vestido de Navidad y no subió ninguna 📸 | https://youtube.com/shorts/Fa9bFNsXQT0 | ⏹ sin fecha (privado) |
+| Le dieron vacaciones y revisó el correo del trabajo 40 veces 💼 | https://youtube.com/shorts/DJoeQ1G5byw | ⏹ sin fecha (privado) |
+| Paga el gimnasio hace 8 meses y fue cero veces 🏋️ | https://youtube.com/shorts/izraYbQeLa0 | ⏹ sin fecha (privado) |
+| Ya tiene 87 propósitos para el año nuevo 📝 | https://youtube.com/shorts/Eb8ZDf158oc | ⏹ sin fecha (privado) |
+| Le escribió "feliz año" a su ex el 30 de diciembre 💀 | https://youtube.com/shorts/YJDBhtUmlyI | ⏹ sin fecha (privado) |
+| Calzones amarillos, 12 uvas y una maleta: ya tiene todo para año nuevo 🧳 | https://youtube.com/shorts/kjRyY0T5o2o | ⏹ sin fecha (privado) |
+| 12 deseos en 12 segundos con la boca llena de uvas 🍇😰 | https://youtube.com/shorts/qlv_ZIrVOrw | ⏹ sin fecha (privado) |
 | Pasa año nuevo con su gato… y el gato tiene planes 🐈 | ⏸ en pausa (sin subir) | — |
 | 1 de enero, 10 de la mañana: ya rompió todos sus propósitos 🫠 | ⏸ en pausa (sin subir) | — |
 | "Este año voy a ser otra persona" 🥗⏰ | ⏸ en pausa (sin subir) | — |
@@ -34,3 +34,5 @@ Subidos como privados programados con el escenario de Make **"El Diván · Subir
 **Movido:** "Tenemos que hablar" · https://youtube.com/shorts/J_odF_PtSi0 → 01-01 19:00 (Montevideo), justo un viernes de vuelta al trabajo.
 
 Regla: no publicar seguidos dos shorts del mismo tema (jefe, ex, WhatsApp).
+
+**27-12, 21:20:** se sacaron de la programación los 11 que faltaban (los 10 de la tabla y "Tenemos que hablar"). Siguen en el canal, privados y sin fecha. Los reemplazan los de `guiones_v3.md`.
