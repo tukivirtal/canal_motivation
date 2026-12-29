@@ -1536,5 +1536,65 @@
   "destello": [
    2
   ]
+ },
+ {
+  "id": "40_tres_minutos",
+  "cartel": "\"TARDÓ 3 MINUTOS\nEN CONTESTARME\"",
+  "titulo": "Su novia tardó 3 minutos en contestar… y llamó a los bomberos 🚒📱",
+  "cola": 0.6,
+  "sonidos": [
+   [
+    2,
+    "sirena.mp3",
+    0.22
+   ]
+  ],
+  "lineas": [
+   [
+    "JUAN",
+    "Mi novia tardó tres minutos en contestarme.",
+    "40_a",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "¿Y usted qué hizo?",
+    "40_b",
+    ""
+   ],
+   [
+    "JUAN",
+    "¡Llamé a la policía, a los bomberos y a su mamá!",
+    "40_c",
+    "temblor"
+   ],
+   [
+    "JULI",
+    "¡Me estaba bañando!",
+    "40_d",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "El que confía, espera, Juan.",
+    "40_e",
+    ""
+   ],
+   [
+    "JUAN",
+    "¿Cuánto?",
+    "40_f",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Más que una ducha.",
+    "40_g",
+    "remate"
+   ]
+  ],
+  "sirenas": [
+   2
+  ]
  }
 ]

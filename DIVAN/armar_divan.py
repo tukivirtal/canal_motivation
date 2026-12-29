@@ -137,7 +137,9 @@ def armar(sh):
         ent_v = ["-framerate", str(FPS), "-i", f"{tmp}/ll{n:02d}/%04d.jpg"] if llueve else ["-loop", "1", "-i", lienzo]
         run(["ffmpeg", "-y", *ent_v, "-vf",
              f"scale=2160:3840,zoompan=z='{z}':x='{x}':y='{y}':d={1 if llueve else nf}:s={W}x{H}:fps={FPS},"
-             + ("eq=brightness='0.55*max(0,1-n/8)':eval=frame," if n in sh.get("destello", []) else "") + "format=yuv420p",
+             + ("eq=brightness='0.55*max(0,1-n/8)':eval=frame," if n in sh.get("destello", []) else "")
+             + ("drawbox=color=red@0.13:t=fill:enable='lt(mod(t,0.8),0.4)',drawbox=color=blue@0.13:t=fill:enable='gte(mod(t,0.8),0.4)'," if n in sh.get("sirenas", []) else "")
+             + "format=yuv420p",
              "-frames:v", str(nf), "-c:v", "libx264", "-crf", "17", "-preset", "medium", out])
         t += d
     total = round(t, 3)
