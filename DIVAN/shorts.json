@@ -1472,5 +1472,69 @@
     "remate"
    ]
   ]
+ },
+ {
+  "id": "39_no_le_pasa_nada",
+  "cartel": "\"MI NOVIA DICE QUE\nNO LE PASA NADA\"",
+  "titulo": "\"Mi novia dice que no le pasa nada\" 😬⛈️ Terapia de pareja",
+  "lluvia": true,
+  "cola": 0.6,
+  "sonidos": [
+   [
+    2,
+    "trueno.mp3",
+    0.55
+   ]
+  ],
+  "lineas": [
+   [
+    "JUAN",
+    "Mi novia dice que no le pasa nada.",
+    "39_a",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Juli, ¿le pasa algo?",
+    "39_b",
+    ""
+   ],
+   [
+    "JULI",
+    "Nada.",
+    "39_c",
+    "temblor"
+   ],
+   [
+    "JUAN",
+    "¿Ve? ¡Está perfecta!",
+    "39_d",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Quien ama, escucha, Juan.",
+    "39_e",
+    ""
+   ],
+   [
+    "JUAN",
+    "¿Y qué hago?",
+    "39_f",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Corra.",
+    "39_g",
+    "remate"
+   ]
+  ],
+  "silencios": {
+   "2": 0.8
+  },
+  "destello": [
+   2
+  ]
  }
 ]

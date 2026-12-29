@@ -36,3 +36,8 @@ Cartel: ¿A QUIÉN SALVA: A SU VECINA O A SU CELULAR?
 - DOCTOR: Pase, vecina. Ya escuchó.
 
 Regla: la suegra descansa (ya salió en 05, 09 y 35). Rotar: vecina, jefe, ex, cuñado, mamá, grupo del edificio.
+
+## Reglas nuevas (retención del 29-12)
+- No empezar con "Doctor,": abrir directo con el conflicto.
+- Sorpresa visual y sonora en el segundo 4. Final corto para que se repita.
+- Alternar quién queda mal parado: 37 y 39 cargan a Juan y a Juli; el próximo de pareja, Juan es el celoso o exagerado.

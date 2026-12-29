@@ -103,7 +103,8 @@ def armar(sh):
         run(["ffmpeg", "-y", "-i", base + ".mp3", "-af", "loudnorm=I=-16:TP=-2:LRA=7", "-ar", "48000", "-ac", "1", wav])
         d_voz = dur(wav)
         siguiente_es_remate = n + 1 < len(sh["lineas"]) and sh["lineas"][n + 1][3] == "remate"
-        pausa = COLA if efecto == "remate" else (PAUSA_REMATE if siguiente_es_remate else PAUSA)
+        pausa = sh.get("cola", COLA) if efecto == "remate" else (PAUSA_REMATE if siguiente_es_remate else PAUSA)
+        pausa += sh.get("silencios", {}).get(str(n), 0)  # silencio extra tras una línea
         d = round(d_voz + pausa, 3); nf = int(round(d * FPS))
         audios.append((wav, t))
         if efecto == "remate": remate_t = t + d_voz
@@ -135,7 +136,8 @@ def armar(sh):
         llueve = sh.get("lluvia") and lluvia(lienzo, f"{tmp}/ll{n:02d}", nf, int(t * FPS))
         ent_v = ["-framerate", str(FPS), "-i", f"{tmp}/ll{n:02d}/%04d.jpg"] if llueve else ["-loop", "1", "-i", lienzo]
         run(["ffmpeg", "-y", *ent_v, "-vf",
-             f"scale=2160:3840,zoompan=z='{z}':x='{x}':y='{y}':d={1 if llueve else nf}:s={W}x{H}:fps={FPS},format=yuv420p",
+             f"scale=2160:3840,zoompan=z='{z}':x='{x}':y='{y}':d={1 if llueve else nf}:s={W}x{H}:fps={FPS},"
+             + ("eq=brightness='0.55*max(0,1-n/8)':eval=frame," if n in sh.get("destello", []) else "") + "format=yuv420p",
              "-frames:v", str(nf), "-c:v", "libx264", "-crf", "17", "-preset", "medium", out])
         t += d
     total = round(t, 3)
@@ -159,6 +161,9 @@ def armar(sh):
     if remate_t is not None:
         ent += ["-i", "sonido/remate.mp3"]; ms = int((remate_t + 0.1) * 1000)
         fc.append(f"[{k}:a]aresample=48000,volume=0.35,adelay={ms}|{ms}[r]"); mez.append("[r]"); k += 1
+    for n_l, archivo, vol in sh.get("sonidos", []):  # efectos: [línea, archivo, volumen]
+        ent += ["-i", f"sonido/{archivo}"]; ms = int(audios[n_l][1] * 1000)
+        fc.append(f"[{k}:a]aresample=48000,volume={vol},adelay={ms}|{ms}[fx{k}]"); mez.append(f"[fx{k}]"); k += 1
     if sh.get("lluvia"):  # murmullo de lluvia sintetizado
         ent += ["-f", "lavfi", "-i", f"anoisesrc=color=pink:r=48000:a=0.5:d={total}"]
         fc.append(f"[{k}:a]highpass=f=500,lowpass=f=6000,volume=0.035[ll]"); mez.append("[ll]"); k += 1
