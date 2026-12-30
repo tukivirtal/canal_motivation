@@ -48,3 +48,5 @@ Horarios: 15:00 y 20:00 de Uruguay. No publicar más tarde de las 20:00.
 - "Mi novia dice que no le pasa nada" · https://youtube.com/shorts/Y7rkmJKVwUQ · 29-12 20:46
 - "Su novia tardó 3 minutos en contestar" · https://youtube.com/shorts/0DQvf8Uce1s · 30-12 15:00
 - "Lo echó de casa… y ya conoció a otro" · https://youtube.com/shorts/vZ8ughSg1-U · 30-12 20:12
+- "Ya estoy llegando… dijo desde la ducha" · https://youtube.com/shorts/B6F_M3i51dI · 31-12 15:00
+- "Mañana me cambia la vida" · https://youtube.com/shorts/WdKJA-zs0yE · 31-12 20:00
