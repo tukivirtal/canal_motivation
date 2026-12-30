@@ -41,3 +41,7 @@ Regla: la suegra descansa (ya salió en 05, 09 y 35). Rotar: vecina, jefe, ex, c
 - No empezar con "Doctor,": abrir directo con el conflicto.
 - Sorpresa visual y sonora en el segundo 4. Final corto para que se repita.
 - Alternar quién queda mal parado: 37 y 39 cargan a Juan y a Juli; el próximo de pareja, Juan es el celoso o exagerado.
+
+## Prueba del primer segundo (30-12, short 41)
+- Problema: solo 53-55% se queda a mirar. Meta: pasar de 60%.
+- Cambios: acción desde el primer cuadro (caja animada hacia la cámara, "lanza" en shorts.json), portazo al inicio y cartel de 3-5 palabras que deja una duda.

@@ -1596,5 +1596,67 @@
   "sirenas": [
    2
   ]
+ },
+ {
+  "id": "41_lo_echo_de_casa",
+  "cartel": "LO ECHÓ DE CASA",
+  "titulo": "Lo echó de casa… y ya conoció a otro 🚪📦 Terapia de fin de año",
+  "cola": 0.6,
+  "lanza": {
+   "0": "41_caja_suelta"
+  },
+  "sonidos": [
+   [
+    0,
+    "portazo.mp3",
+    0.6
+   ],
+   [
+    2,
+    "explosion.mp3",
+    0.45
+   ]
+  ],
+  "lineas": [
+   [
+    "JULI",
+    "¡Fuera de mi vida!",
+    "41_a",
+    "temblor"
+   ],
+   [
+    "DOCTOR",
+    "¿A quién echó?",
+    "41_b",
+    ""
+   ],
+   [
+    "JULI",
+    "¡A dos mil veintiséis!",
+    "41_c",
+    "temblor"
+   ],
+   [
+    "DOCTOR",
+    "Soltar también es avanzar, Juli.",
+    "41_d",
+    ""
+   ],
+   [
+    "JULI",
+    "Ya conocí a otro. Se llama dos mil veintisiete. Dice que es distinto.",
+    "41_e",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Eso mismo dijo dos mil veintiséis.",
+    "41_f",
+    "remate"
+   ]
+  ],
+  "silencios": {
+   "2": 0.35
+  }
  }
 ]

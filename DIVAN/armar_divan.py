@@ -76,6 +76,19 @@ def lluvia(lienzo, carpeta, nf, f0):
         Image.composite(capa, base, mask).save(f"{carpeta}/{i:04d}.jpg", quality=93)
     return True
 
+def lanzar(lienzo, sprite, carpeta, nf, cuadros=17):
+    """Objeto que vuela hacia la cámara en los primeros cuadros de una línea."""
+    base = Image.open(lienzo).convert("RGB"); sp = Image.open(f"escenas/{sprite}.png").convert("RGBA"); os.makedirs(carpeta)
+    for i in range(nf):
+        c = base.copy()
+        if i < cuadros:
+            p = i / (cuadros - 1); ancho = int(330 * (9.5 ** (p ** 1.5)))
+            o = sp.resize((ancho, int(sp.height * ancho / sp.width)), Image.LANCZOS).rotate(-12 + 70 * p, expand=True, resample=Image.BICUBIC)
+            if p > .35: o = o.filter(ImageFilter.GaussianBlur(10 * (p - .35)))
+            c.paste(o, (int(W * (.5 + .12 * p) - o.width / 2), int(H * (.60 + .25 * p) - o.height / 2)), o)
+        c.save(f"{carpeta}/{i:04d}.jpg", quality=93)
+    return True
+
 def cartel_png(texto, destino):
     img = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(img)
     f = ImageFont.truetype(FUENTE_CARTEL, 60)
@@ -134,6 +147,7 @@ def armar(sh):
             z = f"{z0}+({z1}-{z0})*on/{nf}"; x = "(iw-iw/zoom)/2"; y = "(ih-ih/zoom)*0.6"
         out = f"{tmp}/v{n:02d}.mp4"; partes.append(out)
         llueve = sh.get("lluvia") and lluvia(lienzo, f"{tmp}/ll{n:02d}", nf, int(t * FPS))
+        if str(n) in sh.get("lanza", {}): llueve = lanzar(lienzo, sh["lanza"][str(n)], f"{tmp}/ll{n:02d}", nf)
         ent_v = ["-framerate", str(FPS), "-i", f"{tmp}/ll{n:02d}/%04d.jpg"] if llueve else ["-loop", "1", "-i", lienzo]
         run(["ffmpeg", "-y", *ent_v, "-vf",
              f"scale=2160:3840,zoompan=z='{z}':x='{x}':y='{y}':d={1 if llueve else nf}:s={W}x{H}:fps={FPS},"
