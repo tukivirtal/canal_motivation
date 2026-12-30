@@ -27,3 +27,5 @@ Su jefe le escribió "tenemos que hablar" un viernes a las 6 😰 ¿Cuál es el 
 - **39_no_le_pasa_nada:** "No me pasa nada" 😬⛈️ ¿Quién lo dice más, tú o tu pareja? #humor #parejas #novios #comedia #fyp
 - **40_tres_minutos:** Tardó 3 minutos en contestar… y llamó a los bomberos 🚒📱 #humor #parejas #novios #comedia #fyp
 - **41_lo_echo_de_casa:** Lo echó de casa… y ya conoció a otro 🚪📦 #humor #añonuevo #2027 #comedia #fyp
+- **42_ya_llegando:** "Ya estoy llegando"… dijo desde la ducha 🚿📱 #humor #añonuevo #impuntual #comedia #fyp
+- **43_cambia_todo:** "Mañana me cambia la vida" 🎉 #humor #añonuevo #2027 #comedia #fyp

@@ -1658,5 +1658,129 @@
   "silencios": {
    "2": 0.35
   }
+ },
+ {
+  "id": "42_ya_llegando",
+  "cartel": "\"YA ESTOY LLEGANDO\"",
+  "titulo": "\"Ya estoy llegando\"… dijo desde la ducha 🚿📱",
+  "cola": 0.6,
+  "lanza": {
+   "0": "42_jabon_suelta"
+  },
+  "silencios": {
+   "2": 0.3
+  },
+  "sonidos": [
+   [
+    0,
+    "ducha.mp3",
+    0.5
+   ],
+   [
+    2,
+    "bocina.mp3",
+    0.3
+   ]
+  ],
+  "lineas": [
+   [
+    "JUAN",
+    "¡Ya estoy llegando!",
+    "42_a",
+    "temblor"
+   ],
+   [
+    "DOCTOR",
+    "¿Dónde está?",
+    "42_b",
+    ""
+   ],
+   [
+    "JUAN",
+    "¡En la ducha! ¡Hice ruido de tránsito con la boca!",
+    "42_c",
+    "temblor"
+   ],
+   [
+    "DOCTOR",
+    "¿Y le creyeron?",
+    "42_d",
+    ""
+   ],
+   [
+    "JUAN",
+    "Sí. Ellos también estaban llegando.",
+    "42_e",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Yo también.",
+    "42_f",
+    "remate"
+   ]
+  ]
+ },
+ {
+  "id": "43_cambia_todo",
+  "cartel": "MAÑANA CAMBIA TODO",
+  "titulo": "\"Mañana me cambia la vida\" 🎉 El terapeuta más sincero en Año Nuevo",
+  "cola": 0.6,
+  "lanza": {
+   "0": "confeti"
+  },
+  "silencios": {
+   "2": 0.3
+  },
+  "sonidos": [
+   [
+    0,
+    "canon.mp3",
+    0.6
+   ],
+   [
+    2,
+    "golpe.mp3",
+    0.5
+   ]
+  ],
+  "lineas": [
+   [
+    "FABRICIO",
+    "¡Mañana me cambia la vida!",
+    "43_a",
+    "temblor"
+   ],
+   [
+    "DOCTOR",
+    "¿Y qué va a hacer?",
+    "43_b",
+    ""
+   ],
+   [
+    "FABRICIO",
+    "¿Yo? Nada. ¡Cambia el número!",
+    "43_c",
+    "temblor"
+   ],
+   [
+    "DOCTOR",
+    "Todo cambio empieza por uno, Fabricio.",
+    "43_d",
+    ""
+   ],
+   [
+    "FABRICIO",
+    "¡Exacto! ¡Uno más: dos mil veintisiete!",
+    "43_e",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Lo espero en dos mil veintiocho.",
+    "43_f",
+    "remate"
+   ]
+  ]
  }
 ]

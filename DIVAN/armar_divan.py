@@ -76,8 +76,23 @@ def lluvia(lienzo, carpeta, nf, f0):
         Image.composite(capa, base, mask).save(f"{carpeta}/{i:04d}.jpg", quality=93)
     return True
 
+def confeti(lienzo, carpeta, nf):
+    """Papelitos que salen del centro hacia la cámara y después caen."""
+    base = Image.open(lienzo).convert("RGB"); os.makedirs(carpeta); r = random.Random(5)
+    col = [(255, 209, 59), (255, 92, 92), (72, 201, 176), (120, 170, 255), (255, 140, 210), (255, 255, 255)]
+    P = [(r.uniform(-1, 1) * 1500, r.uniform(-1.3, .55) * 1700, r.uniform(16, 46), r.choice(col), r.uniform(0, 6.3), r.uniform(-9, 9)) for _ in range(230)]
+    for i in range(nf):
+        c = base.copy(); d = ImageDraw.Draw(c); t = (i + 1.5) / FPS; a = 1 - 2.718 ** (-4.5 * t)
+        for vx, vy, z, co, g, vg in P:
+            x = W * .53 + vx * a; y = H * .56 + vy * a + 520 * t * t; k = z * (.35 + 1.1 * a); an = g + vg * t
+            ux, uy = np.cos(an) * k, np.sin(an) * k; q = .45 * np.cos(an * 1.7)
+            d.polygon([(x - ux + uy * q, y - uy - ux * q), (x + ux + uy * q, y + uy - ux * q), (x + ux - uy * q, y + uy + ux * q), (x - ux - uy * q, y - uy + ux * q)], fill=co, outline=(20, 20, 20))
+        c.save(f"{carpeta}/{i:04d}.jpg", quality=93)
+    return True
+
 def lanzar(lienzo, sprite, carpeta, nf, cuadros=17):
     """Objeto que vuela hacia la cámara en los primeros cuadros de una línea."""
+    if sprite == "confeti": return confeti(lienzo, carpeta, nf)
     base = Image.open(lienzo).convert("RGB"); sp = Image.open(f"escenas/{sprite}.png").convert("RGBA"); os.makedirs(carpeta)
     for i in range(nf):
         c = base.copy()
