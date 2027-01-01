@@ -1,0 +1,66 @@
+{
+ "refs": {
+  "DOCTOR": "https://res.cloudinary.com/ddbjsjmzj/image/upload/v1785369741/Doctor_elj6ei.png",
+  "JUAN": "https://res.cloudinary.com/ddbjsjmzj/image/upload/v1785369743/Juan_c0fmwo.png",
+  "MARIA": "https://res.cloudinary.com/ddbjsjmzj/image/upload/v1785369738/Maria_xbz18p.png",
+  "FAB": "https://res.cloudinary.com/ddbjsjmzj/image/upload/v1786060268/Fabricio_wybzwe.png",
+  "JULI": "https://res.cloudinary.com/ddbjsjmzj/image/upload/v1786060150/Juli_g3zsmb.png",
+  "GATO": "https://raw.githubusercontent.com/tukivirtal/canal_motivation/claude/peaceful-dirac-98n793/DIVAN/escenas/doctor_gato_escondido.png"
+ },
+ "estilo": "Hand-drawn stick-figure cartoon for a comedy short, vertical 9:16. Keep each character EXACTLY as in the reference images: Doctor = round head, round glasses, one tuft of hair; every patient = exactly the hair and face of the reference image. Stick bodies, clean uneven black ink line. Characters are plain line drawings with pure WHITE filled heads (never skin colour); the room has flat soft colours and one accent colour, no gradients, no shading. Only the Doctor wears glasses; Juan and Juli NEVER wear glasses. The cat is small, white with black outline, one black ear, big round eyes. COMPOSITION: the top 22% is plain empty wall, the faces and action sit between 25% and 65% of the height, the bottom 30% is plain floor. No captions, no speech bubbles, no watermark, no text unless requested. Exaggerated, readable expressions. Draw the picture from scratch as one clean finished drawing, no ghosting, no leftovers of other drawings, each character and the cat appear at most once.",
+ "decorado": "cosy therapist office in the afternoon: raspberry pink wall, one big round window with a pale blue sky, a cream-coloured couch, a tall green monstera plant in an orange pot, a small TV on a low wooden table, a checkered light blue rug.",
+ "cuadros": [
+  {
+   "nombre": "44_a",
+   "refs": [
+    "JUAN"
+   ],
+   "escena": "Juan alone, his head VERY LARGE in the foreground, ecstatic, enormous sparkling eyes, gigantic open-mouthed smile, on the couch, holding a black video game controller up with both hands, a slice of pizza on his lap, excitement lines around his head. No glasses. No Doctor, no cat, no other person."
+  },
+  {
+   "nombre": "44_b",
+   "refs": [
+    "DOCTOR",
+    "GATO"
+   ],
+   "escena": "Medium shot: the Doctor alone, alarmed, slowly lowering his notepad, one eyebrow raised, one drop of sweat. The cat beside him covers its eyes with both paws. Only the characters named here are in the picture; remove everybody else seen in the room reference."
+  },
+  {
+   "nombre": "44_c",
+   "refs": [
+    "JUAN"
+   ],
+   "escena": "Medium shot: Juan alone, proud, arms open wide, wearing a football fan scarf, holding the game controller, surrounded by three empty pizza boxes, soda cans and a football. No glasses. Only the characters named here are in the picture; remove everybody else seen in the room reference."
+  },
+  {
+   "nombre": "44_d",
+   "refs": [
+    "JULI",
+    "JUAN"
+   ],
+   "escena": "Dark scene, the lights have gone out: the whole room is in deep dark purple shadow. Juli stands right behind the couch, lit from below, with a calm very sweet tight smile, arms crossed, LARGE in the frame. In front of her, small, Juan sits frozen with huge scared eyes, hair standing up. Exactly two people, no Doctor, no cat."
+  },
+  {
+   "nombre": "44_e",
+   "refs": [
+    "DOCTOR"
+   ],
+   "escena": "Medium shot: the Doctor alone, serene wise smile, eyes closed, one hand raised in blessing, holding a lit candle in the other hand, warm candle light, darker room. Only the characters named here are in the picture; remove everybody else seen in the room reference."
+  },
+  {
+   "nombre": "44_f",
+   "refs": [
+    "JUAN"
+   ],
+   "escena": "Close-up: Juan alone, pale, swallowing, guilty puppy eyes, biting his lip, holding a video game controller against his chest, sweat drops. No glasses. Only the characters named here are in the picture; remove everybody else seen in the room reference."
+  },
+  {
+   "nombre": "44_g",
+   "refs": [
+    "DOCTOR",
+    "GATO"
+   ],
+   "escena": "Medium shot: the Doctor alone, deadpan flat face with half-closed eyes, handing a folded blanket and a pillow towards the viewer. The cat already sleeps on the cream couch beside him. Only the characters named here are in the picture; remove everybody else seen in the room reference."
+  }
+ ]
+}

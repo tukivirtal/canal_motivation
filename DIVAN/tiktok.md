@@ -29,3 +29,4 @@ Su jefe le escribió "tenemos que hablar" un viernes a las 6 😰 ¿Cuál es el 
 - **41_lo_echo_de_casa:** Lo echó de casa… y ya conoció a otro 🚪📦 #humor #añonuevo #2027 #comedia #fyp
 - **42_ya_llegando:** "Ya estoy llegando"… dijo desde la ducha 🚿📱 #humor #añonuevo #impuntual #comedia #fyp
 - **43_cambia_todo:** "Mañana me cambia la vida" 🎉 #humor #añonuevo #2027 #comedia #fyp
+- **44_lo_que_quieras:** Le dijo "haz lo que quieras"… y él lo hizo 💀 #humor #parejas #novios #comedia #fyp

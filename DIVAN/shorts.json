@@ -1782,5 +1782,65 @@
     "remate"
    ]
   ]
+ },
+ {
+  "id": "44_lo_que_quieras",
+  "cartel": "\"HAZ LO QUE QUIERAS\"",
+  "titulo": "Su novia le dijo \"haz lo que quieras\"… y él lo hizo 💀 Terapia de pareja",
+  "cola": 0.6,
+  "silencios": {
+   "3": 0.3
+  },
+  "sonidos": [
+   [
+    3,
+    "apagon.mp3",
+    0.5
+   ]
+  ],
+  "lineas": [
+   [
+    "JUAN",
+    "Mi novia me dijo: haz lo que quieras.",
+    "44_a",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "¿Y usted qué hizo?",
+    "44_b",
+    ""
+   ],
+   [
+    "JUAN",
+    "¡Lo que quise!",
+    "44_c",
+    ""
+   ],
+   [
+    "JULI",
+    "Qué bueno, mi amor.",
+    "44_d",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "La libertad tiene un precio, Juan.",
+    "44_e",
+    ""
+   ],
+   [
+    "JUAN",
+    "¿Cuánto?",
+    "44_f",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "El sofá.",
+    "44_g",
+    "remate"
+   ]
+  ]
  }
 ]
