@@ -18,3 +18,10 @@ El 42 salió a las 15:00 y tampoco se mostró: la hora sola no garantiza nada.
 
 ## Prueba propuesta
 Un short por día, 15:00, tema pareja, 13-14 s. A: fórmula del 40 sin objeto animado. B: igual, con objeto animado.
+
+## Agregado: fuentes de tráfico y retención
+- 96,9 % de las vistas viene del feed de Shorts (14.467 de 14.934); búsqueda, 375.
+- El feed bajó de unas 2.200 vistas el 30-12 a unas 260 el 31-12 para todo el canal, no solo para los nuevos (el 31 puede estar incompleto).
+- Público principal según la cuenta: mujeres de 24 a 35. Línea: ella tiene razón, él hace el ridículo.
+- Juli a mitad del video aplana la curva (40). El 43, sin conflicto, pierde 54 % entre los segundos 4 y 9 (muestra chica).
+- 44: prueba sin objeto animado, publicada 01-01 20:27 (no a las 15:00).
