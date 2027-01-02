@@ -52,3 +52,4 @@ Horarios: 15:00 y 20:00 de Uruguay. No publicar más tarde de las 20:00.
 - "Mañana me cambia la vida" · https://youtube.com/shorts/WdKJA-zs0yE · 31-12 20:00
 - "Haz lo que quieras… y él lo hizo" · https://youtube.com/shorts/1Poc4iLmjoQ · 01-01 20:27
 - "Cinco minutos… y sigue jugando" · https://youtube.com/shorts/-0LmLUBejeA · programado 02-01 20:00
+- Presentación del canal (horizontal, tráiler) · https://youtu.be/wscIWXdn_Mg · 01-01 22:56
