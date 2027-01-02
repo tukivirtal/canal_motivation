@@ -1,0 +1,57 @@
+{
+ "refs": {
+  "DOCTOR": "https://res.cloudinary.com/ddbjsjmzj/image/upload/v1785369741/Doctor_elj6ei.png",
+  "JUAN": "https://res.cloudinary.com/ddbjsjmzj/image/upload/v1785369743/Juan_c0fmwo.png",
+  "MARIA": "https://res.cloudinary.com/ddbjsjmzj/image/upload/v1785369738/Maria_xbz18p.png",
+  "FAB": "https://res.cloudinary.com/ddbjsjmzj/image/upload/v1786060268/Fabricio_wybzwe.png",
+  "JULI": "https://res.cloudinary.com/ddbjsjmzj/image/upload/v1786060150/Juli_g3zsmb.png",
+  "GATO": "https://raw.githubusercontent.com/tukivirtal/canal_motivation/claude/peaceful-dirac-98n793/DIVAN/escenas/doctor_gato_escondido.png"
+ },
+ "estilo": "Hand-drawn stick-figure cartoon for a comedy short, vertical 9:16. Keep each character EXACTLY as in the reference images: Doctor = round head, round glasses, one tuft of hair; every patient = exactly the hair and face of the reference image. Stick bodies, clean uneven black ink line. Characters are plain line drawings with pure WHITE filled heads (never skin colour); the room has flat soft colours and one accent colour, no gradients, no shading. Only the Doctor wears glasses; Juan and Juli NEVER wear glasses. The cat is small, white with black outline, one black ear, big round eyes. COMPOSITION: the top 22% is plain empty wall, the faces and action sit between 25% and 65% of the height, the bottom 30% is plain floor. No captions, no speech bubbles, no watermark, no text unless requested. Exaggerated, readable expressions. Draw the picture from scratch as one clean finished drawing, no ghosting, no leftovers of other drawings, each character and the cat appear at most once.",
+ "decorado": "entrance hall of a therapist office on New Year's Eve at NIGHT: warm yellow wall, a big teal front door wide open on the right showing a dark purple night sky with colorful fireworks, a small pink bench on the left, a string of party lanterns along the top, terracotta floor tiles.",
+ "cuadros": [
+  {
+   "nombre": "41_a",
+   "refs": [
+    "JULI"
+   ],
+   "escena": "Juli alone, VERY LARGE in the foreground, furious, screaming with a huge open mouth, lunging forward in the pose of someone who has just thrown something heavy straight at the viewer: both arms stretched out towards the viewer with open EMPTY hands, hair flying, speed lines around her. No box and no object in the picture. No Doctor, no cat, no other person."
+  },
+  {
+   "nombre": "41_b",
+   "refs": [
+    "DOCTOR"
+   ],
+   "escena": "Medium shot: the Doctor alone, knocked backwards by a big cardboard box that he has just caught against his chest, glasses crooked, hair blown back, eyes wide open, one leg in the air. Only the characters named here are in the picture; remove everybody else seen in the room reference."
+  },
+  {
+   "nombre": "41_c",
+   "refs": [
+    "JULI"
+   ],
+   "escena": "Medium shot: Juli alone, shouting and pointing down with one finger at an open cardboard box on the floor that EXPLODES like a volcano: paper bills, two dumbbells, a roast turkey, a scale and a party hat fly up everywhere around her. Only the characters named here are in the picture; remove everybody else seen in the room reference."
+  },
+  {
+   "nombre": "41_d",
+   "refs": [
+    "DOCTOR"
+   ],
+   "escena": "Medium shot: the Doctor alone, serene wise smile, eyes closed, one hand on his chest, a whole roast turkey sitting on top of his head, papers floating down around him. Only the characters named here are in the picture; remove everybody else seen in the room reference."
+  },
+  {
+   "nombre": "41_e",
+   "refs": [
+    "JULI"
+   ],
+   "escena": "Medium shot: Juli alone, madly in love, heart-shaped eyes, dreamy smile, hugging a big shiny golden gift box with a red bow that has the number 2027 written on it, small red hearts floating. Only the characters named here are in the picture; remove everybody else seen in the room reference."
+  },
+  {
+   "nombre": "41_f",
+   "refs": [
+    "DOCTOR",
+    "GATO"
+   ],
+   "escena": "Medium shot: the Doctor alone, deadpan flat face with half-closed eyes, holding up towards the viewer an old crumpled wall calendar page with the number 2026 written on it. The cat beside him wears a tiny party hat and is also unimpressed. Only the characters named here are in the picture; remove everybody else seen in the room reference."
+  }
+ ]
+}

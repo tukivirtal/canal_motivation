@@ -1,0 +1,58 @@
+{
+ "refs": {
+  "DOCTOR": "https://res.cloudinary.com/ddbjsjmzj/image/upload/v1785369741/Doctor_elj6ei.png",
+  "FAB": "https://res.cloudinary.com/ddbjsjmzj/image/upload/v1786060268/Fabricio_wybzwe.png",
+  "JULI": "https://res.cloudinary.com/ddbjsjmzj/image/upload/v1786060150/Juli_g3zsmb.png",
+  "GATO": "https://raw.githubusercontent.com/tukivirtal/canal_motivation/claude/peaceful-dirac-98n793/DIVAN/escenas/doctor_gato_escondido.png"
+ },
+ "estilo": "Hand-drawn stick-figure cartoon for a comedy short, vertical 9:16. Keep each character EXACTLY as in the reference images: Doctor = round head, round glasses, one tuft of hair; Fabricio = curly hair and stubble; Juli = high round bun and straight fringe. Stick bodies, clean uneven black ink line. Characters are plain line drawings with white-filled heads; the room has flat soft colours and one accent colour, no gradients, no shading. The cat is small, white with black outline, one black ear, big round eyes. COMPOSITION: the top 22% is plain empty wall, the faces and action sit between 25% and 65% of the height, the bottom 30% is plain floor. No captions, no speech bubbles, no watermark, no text unless requested. Exaggerated, readable expressions.",
+ "decorado": "therapist office at NIGHT: dusty blue wall, a large rectangular window with dark navy glass (empty glass, no rain drawn), a lit yellow floor lamp, a tall bookshelf, a green armchair, a striped rug.",
+ "cuadros": [
+  {
+   "nombre": "30_a",
+   "refs": [
+    "FAB",
+    "DOCTOR"
+   ],
+   "escena": "Wide shot. Fabricio on his knees on the rug, begging with clasped hands around a smartphone, crying like an unfaithful husband confessing. The Doctor sits in the green armchair looking down at him, unimpressed. The big window is behind and between them."
+  },
+  {
+   "nombre": "30_b",
+   "refs": [
+    "DOCTOR"
+   ],
+   "escena": "Close-up of the Doctor from the chest up, centred, leaning toward the viewer with narrowed suspicious eyes and one raised eyebrow, like a betrayed spouse. Bookshelf behind him."
+  },
+  {
+   "nombre": "30_c",
+   "refs": [
+    "FAB",
+    "GATO"
+   ],
+   "escena": "Medium shot. Fabricio standing, in love, hugging a big smartphone against his cheek, eyes closed, many red hearts floating out of the phone. The cat beside him looks at him in disgust."
+  },
+  {
+   "nombre": "30_d",
+   "refs": [
+    "DOCTOR"
+   ],
+   "escena": "The Doctor stands with his back half turned next to the big window, arms crossed, offended, looking away with a jealous pout. The window takes the right half of the picture."
+  },
+  {
+   "nombre": "30_e",
+   "refs": [
+    "FAB",
+    "GATO"
+   ],
+   "escena": "Close-up of Fabricio with a guilty awkward grimace, sweating, shoulders up to his ears, hiding the phone behind him. The cat on the back of a sofa covers its eyes with both paws."
+  },
+  {
+   "nombre": "30_f",
+   "refs": [
+    "DOCTOR",
+    "GATO"
+   ],
+   "escena": "Medium shot. The Doctor in the green armchair holding out his own smartphone eagerly with one hand, notebook thrown on the floor, wide hopeful smile and shining eyes, a few red hearts near his phone. The cat on the armrest facepalms."
+  }
+ ]
+}

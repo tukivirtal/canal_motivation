@@ -1,0 +1,66 @@
+{
+ "refs": {
+  "DOCTOR": "https://res.cloudinary.com/ddbjsjmzj/image/upload/v1785369741/Doctor_elj6ei.png",
+  "JUAN": "https://res.cloudinary.com/ddbjsjmzj/image/upload/v1785369743/Juan_c0fmwo.png",
+  "MARIA": "https://res.cloudinary.com/ddbjsjmzj/image/upload/v1785369738/Maria_xbz18p.png",
+  "FAB": "https://res.cloudinary.com/ddbjsjmzj/image/upload/v1786060268/Fabricio_wybzwe.png",
+  "JULI": "https://res.cloudinary.com/ddbjsjmzj/image/upload/v1786060150/Juli_g3zsmb.png",
+  "GATO": "https://raw.githubusercontent.com/tukivirtal/canal_motivation/claude/peaceful-dirac-98n793/DIVAN/escenas/doctor_gato_escondido.png"
+ },
+ "estilo": "Hand-drawn stick-figure cartoon for a comedy short, vertical 9:16. Keep each character EXACTLY as in the reference images: Doctor = round head, round glasses, one tuft of hair; every patient = exactly the hair and face of the reference image. Stick bodies, clean uneven black ink line. Characters are plain line drawings with pure WHITE filled heads (never skin colour); the room has flat soft colours and one accent colour, no gradients, no shading. Only the Doctor wears glasses; Juan and Juli NEVER wear glasses. The cat is small, white with black outline, one black ear, big round eyes. COMPOSITION: the top 22% is plain empty wall, the faces and action sit between 25% and 65% of the height, the bottom 30% is plain floor. No captions, no speech bubbles, no watermark, no text unless requested. Exaggerated, readable expressions. Draw the picture from scratch as one clean finished drawing, no ghosting, no leftovers of other drawings, each character and the cat appear at most once.",
+ "decorado": "therapist office on a STORMY evening: lavender wall, a tall arched window with flat dark navy glass (empty glass, no rain drawn), a turquoise couch, a red floor lamp, a round wall clock without numbers, dark wooden floor.",
+ "cuadros": [
+  {
+   "nombre": "39_a",
+   "refs": [
+    "JULI",
+    "JUAN"
+   ],
+   "escena": "Juli sits in the foreground on the turquoise couch, VERY LARGE in the frame, arms crossed, terrifying tight fake smile, one twitching eye, thick steam blowing out of both ears. Beside her, a bit behind, Juan smiles happily, clueless, pointing at her with his thumb. No Doctor."
+  },
+  {
+   "nombre": "39_b",
+   "refs": [
+    "DOCTOR"
+   ],
+   "escena": "Medium shot: the Doctor alone, standing, leaning forward very cautiously as if approaching a bomb, eyes wide behind the glasses, holding a stethoscope towards the viewer. Only the characters named here are in the picture; remove everybody else seen in the room reference."
+  },
+  {
+   "nombre": "39_c",
+   "refs": [
+    "JULI",
+    "GATO"
+   ],
+   "escena": "Medium shot: Juli alone sits stiffly on the turquoise couch with an icy calm smile and burning eyes; behind her a huge black crack splits the whole lavender wall and a yellow lightning bolt is seen in the window. The cat next to her wears a yellow construction helmet, terrified. Only the characters named here are in the picture; remove everybody else seen in the room reference."
+  },
+  {
+   "nombre": "39_d",
+   "refs": [
+    "JUAN"
+   ],
+   "escena": "Medium shot: Juan alone, radiant clueless smile with both thumbs up, while behind him the lavender wall is full of black cracks, pieces of plaster fall and the wall clock hangs crooked. Only the characters named here are in the picture; remove everybody else seen in the room reference."
+  },
+  {
+   "nombre": "39_e",
+   "refs": [
+    "DOCTOR"
+   ],
+   "escena": "Medium shot: the Doctor alone, serene wise smile, eyes closed, one hand on his chest, wearing a yellow construction helmet, small pieces of plaster falling around him, cracked wall behind. Only the characters named here are in the picture; remove everybody else seen in the room reference."
+  },
+  {
+   "nombre": "39_f",
+   "refs": [
+    "JUAN"
+   ],
+   "escena": "Close-up: Juan alone, suddenly understanding, pale, enormous eyes, tiny mouth, hair standing up, many sweat drops, a dark angry shadow with a round bun on top cast on the cracked wall behind him. Only the characters named here are in the picture; remove everybody else seen in the room reference."
+  },
+  {
+   "nombre": "39_g",
+   "refs": [
+    "DOCTOR",
+    "GATO"
+   ],
+   "escena": "The Doctor alone runs away at full speed to the right with speed lines and dust clouds, wearing the yellow construction helmet, carrying the cat under his arm; the cat also wears a tiny yellow helmet. Dynamic running pose. Only the characters named here are in the picture; remove everybody else seen in the room reference."
+  }
+ ]
+}

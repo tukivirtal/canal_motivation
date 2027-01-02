@@ -1,0 +1,58 @@
+{
+ "refs": {
+  "DOCTOR": "https://res.cloudinary.com/ddbjsjmzj/image/upload/v1785369741/Doctor_elj6ei.png",
+  "FAB": "https://res.cloudinary.com/ddbjsjmzj/image/upload/v1786060268/Fabricio_wybzwe.png",
+  "JULI": "https://res.cloudinary.com/ddbjsjmzj/image/upload/v1786060150/Juli_g3zsmb.png",
+  "GATO": "https://raw.githubusercontent.com/tukivirtal/canal_motivation/claude/peaceful-dirac-98n793/DIVAN/escenas/doctor_gato_escondido.png"
+ },
+ "estilo": "Hand-drawn stick-figure cartoon for a comedy short, vertical 9:16. Keep each character EXACTLY as in the reference images: Doctor = round head, round glasses, one tuft of hair; Fabricio = curly hair and stubble; Juli = high round bun and straight fringe. Stick bodies, clean uneven black ink line. Characters are plain line drawings with white-filled heads; the room has flat soft colours and one accent colour, no gradients, no shading. The cat is small, white with black outline, one black ear, big round eyes. COMPOSITION: the top 22% is plain empty wall, the faces and action sit between 25% and 65% of the height, the bottom 30% is plain floor. No captions, no speech bubbles, no watermark, no text unless requested. Exaggerated, readable expressions.",
+ "decorado": "therapist office in the AFTERNOON turned into a detective office: mustard yellow wall, venetian blinds, a big corkboard, a wooden desk with a coffee mug and a green banker lamp, checkered floor.",
+ "cuadros": [
+  {
+   "nombre": "34_a",
+   "refs": [
+    "JULI"
+   ],
+   "escena": "Medium shot. Juli dressed as a detective, beige trench coat, holding a huge magnifying glass over a smartphone; one of her eyes looks enormous through the lens. Her bun and fringe are clearly visible, no hat. Corkboard behind."
+  },
+  {
+   "nombre": "34_b",
+   "refs": [
+    "DOCTOR",
+    "GATO"
+   ],
+   "escena": "The Doctor sits behind the wooden desk, hands joined under his chin like a police chief, very interested. The cat sleeps on the desk beside the lamp."
+  },
+  {
+   "nombre": "34_c",
+   "refs": [
+    "JULI"
+   ],
+   "escena": "Juli in the trench coat, screaming with hair messy and arms wide open, in front of the corkboard full of pinned small photos of a man and red string connecting everything. In one hand she holds a large smartphone facing the viewer whose screen shows exactly the text \"JULI TRABAJO\"."
+  },
+  {
+   "nombre": "34_d",
+   "refs": [
+    "DOCTOR"
+   ],
+   "escena": "Extreme close-up of the Doctor's face, pulling his round glasses down his nose with one finger and looking over them at the viewer, sceptical. Venetian blinds behind."
+  },
+  {
+   "nombre": "34_e",
+   "refs": [
+    "JULI",
+    "GATO"
+   ],
+   "escena": "Close-up of Juli in the trench coat, caught, tiny embarrassed smile, eyes looking sideways, slowly showing her large smartphone whose screen shows exactly the text \"NO CONTESTAR\". The cat behind her stares at her with judgement."
+  },
+  {
+   "nombre": "34_f",
+   "refs": [
+    "DOCTOR",
+    "JULI",
+    "GATO"
+   ],
+   "escena": "Wide shot. The Doctor sits at the desk calmly stamping a paper with a red heart on it, deadpan face. Juli in the trench coat slumps on a chair opposite. The cat sits between them on the desk wearing a tiny detective hat."
+  }
+ ]
+}

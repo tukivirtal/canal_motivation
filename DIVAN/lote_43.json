@@ -1,0 +1,58 @@
+{
+ "refs": {
+  "DOCTOR": "https://res.cloudinary.com/ddbjsjmzj/image/upload/v1785369741/Doctor_elj6ei.png",
+  "JUAN": "https://res.cloudinary.com/ddbjsjmzj/image/upload/v1785369743/Juan_c0fmwo.png",
+  "MARIA": "https://res.cloudinary.com/ddbjsjmzj/image/upload/v1785369738/Maria_xbz18p.png",
+  "FAB": "https://res.cloudinary.com/ddbjsjmzj/image/upload/v1786060268/Fabricio_wybzwe.png",
+  "JULI": "https://res.cloudinary.com/ddbjsjmzj/image/upload/v1786060150/Juli_g3zsmb.png",
+  "GATO": "https://raw.githubusercontent.com/tukivirtal/canal_motivation/claude/peaceful-dirac-98n793/DIVAN/escenas/doctor_gato_escondido.png",
+  "FABRICIO": "https://res.cloudinary.com/ddbjsjmzj/image/upload/v1786060268/Fabricio_wybzwe.png"
+ },
+ "estilo": "Hand-drawn stick-figure cartoon for a comedy short, vertical 9:16. Keep each character EXACTLY as in the reference images: Doctor = round head, round glasses, one tuft of hair; every patient = exactly the hair and face of the reference image. Stick bodies, clean uneven black ink line. Characters are plain line drawings with pure WHITE filled heads (never skin colour); the room has flat soft colours and one accent colour, no gradients, no shading. Only the Doctor wears glasses; Juan and Juli NEVER wear glasses. The cat is small, white with black outline, one black ear, big round eyes. COMPOSITION: the top 22% is plain empty wall, the faces and action sit between 25% and 65% of the height, the bottom 30% is plain floor. No captions, no speech bubbles, no watermark, no text unless requested. Exaggerated, readable expressions. Draw the picture from scratch as one clean finished drawing, no ghosting, no leftovers of other drawings, each character and the cat appear at most once.",
+ "decorado": "therapist office decorated for New Year's Eve at night: deep navy blue wall, many shiny golden balloons on the ceiling, a white couch, a big golden wall clock without numbers, a small table with two champagne glasses, dark blue carpet.",
+ "cuadros": [
+  {
+   "nombre": "43_a",
+   "refs": [
+    "FABRICIO"
+   ],
+   "escena": "Fabricio alone, VERY LARGE in the foreground, euphoric, huge open-mouthed shout, wearing a small golden party hat, firing a party confetti cannon tube straight at the viewer with both hands; the round open mouth of the tube points at the viewer in the centre of the picture. No confetti in the air. No Doctor, no cat, no other person."
+  },
+  {
+   "nombre": "43_b",
+   "refs": [
+    "DOCTOR"
+   ],
+   "escena": "Medium shot: the Doctor alone, totally unenthusiastic, arms crossed, wearing a crooked golden party hat, an unrolled party blower hanging from his mouth, colorful confetti all over his head and shoulders. Only the characters named here are in the picture; remove everybody else seen in the room reference."
+  },
+  {
+   "nombre": "43_c",
+   "refs": [
+    "FABRICIO"
+   ],
+   "escena": "Medium shot: Fabricio alone, EXACTLY as in his reference: short curly hair and short stubble BEARD on his jaw, standing relaxed with both hands behind his head and a carefree smile, small golden party hat. Next to him a GIANT heavy golden number 7 has just crushed the white couch, dust clouds and broken pieces. Only the characters named here are in the picture; remove everybody else seen in the room reference."
+  },
+  {
+   "nombre": "43_d",
+   "refs": [
+    "DOCTOR"
+   ],
+   "escena": "Medium shot: the Doctor alone, serene wise smile, eyes closed, one finger raised, a champagne glass balanced on top of his head, golden confetti falling. Only the characters named here are in the picture; remove everybody else seen in the room reference."
+  },
+  {
+   "nombre": "43_e",
+   "refs": [
+    "FABRICIO"
+   ],
+   "escena": "Medium shot: Fabricio alone, LARGE in the frame, EXACTLY as in his reference: short curly hair and short stubble BEARD on his jaw, white head, thick black lines, HUGE EUPHORIC OPEN-MOUTHED SMILE, very happy, jumping with arms up, holding by strings four bright shiny golden balloons with the digits 2 0 2 7. Same deep navy wall and white couch, bright colours. Only the characters named here are in the picture; remove everybody else seen in the room reference."
+  },
+  {
+   "nombre": "43_f",
+   "refs": [
+    "DOCTOR",
+    "GATO"
+   ],
+   "escena": "Medium shot: the Doctor alone, deadpan flat face with half-closed eyes, holding up towards the viewer an open appointment book with the number 2028 written big on it. The cat beside him wears funny golden party glasses, unimpressed. Only the characters named here are in the picture; remove everybody else seen in the room reference."
+  }
+ ]
+}

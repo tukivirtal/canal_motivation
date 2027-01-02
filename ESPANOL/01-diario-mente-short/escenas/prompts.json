@@ -1,0 +1,17 @@
+{
+ "estilo": "Elegant semi-realistic editorial illustration, soft painterly shading, refined proportions, palette camel, terracotta, ivory and gold. Vertical 9:16 composition. No text, no letters, no numbers except where stated.",
+ "ella": "the woman from the first reference image exactly (long dark-chestnut wavy hair, warm brown eyes, early thirties, elegant, small gold hoop earrings), wearing cream silk pajamas",
+ "diario": "the leather journal character from the second reference image exactly (camel stitched leather, brass corners, ivory ribbon, gold-foil face, thin gold-wire arms)",
+ "escenas": {
+  "00": ["PE", "Night bedroom seen from slightly above. ELLA lies in bed on her back, eyes wide open staring at the ceiling, worried. On the nightstand a digital clock shows 3:00 in glowing digits, and DIARIO rests closed with its eyes closed, asleep. Cool blue moonlight from the window, warm dark shadows, lamp off."]," ": [],
+  "01": ["P", "Night bedroom wall lit by moonlight, ELLA in bed seen from behind in the lower part of the frame, looking at the wall where three soft glowing translucent memory vignettes appear like projected light: a medical appointment card, a wrapped birthday gift with a ribbon, and a family dinner table with an older woman (her mother). Dreamy, calm."],
+  "02": ["P", "Close-up portrait of ELLA lying on her pillow at night, tired but beautiful, eyes open, a hand on her forehead. Behind her on the headboard wall, many small pastel sticky notes multiply (blank, no writing). Moonlight blue with warm skin tones."],
+  "03": ["D", "Close-up of DIARIO on a wooden nightstand at night beside a small digital clock: the journal opens its eyes gently and opens its cover slightly, warm golden light glowing out from its pages, illuminating the dark room. Magical but subtle."],
+  "04": ["", "An academic study desk from the late 1990s: stacks of philosophy books, scattered papers, a beige CRT computer, a coffee mug, a desk lamp with warm light, a window with a grey Scottish sky. No people. Wall calendar with blank pages."],
+  "05": ["", "An older man in his sixties wearing a long camel coat and a scarf stands on a New York sidewalk in autumn in front of a classic museum facade, calmly consulting a small worn leather notebook he holds. Pedestrians blurred. Warm afternoon light. No readable signs."],
+  "06": ["", "Same older man in a camel coat on a New York sidewalk holding a small leather notebook; a delicate glowing golden line connects the notebook to his temple, as if the notebook were part of his mind. Soft bokeh city background, warm light. No readable signs."],
+  "07": ["", "A bright university psychology lab room: several diverse anonymous adults sit at a long table writing plans on sheets of paper, calm focused expressions, a researcher with a clipboard in the background. Editorial illustration, warm daylight. No readable text."],
+  "08": ["PD", "Night bedroom with a warm bedside lamp on. ELLA sits up in bed with legs crossed, writing with a gold fountain pen in DIARIO which lies open on her lap; DIARIO smiles peacefully with eyes closed. Cozy, relieved atmosphere, warm amber light mixed with blue moonlight."],
+  "09": ["PE", "Same night bedroom framing as a top-down-ish view of the bed. ELLA sleeps peacefully on her side with a soft half smile, eyes closed. On the nightstand the digital clock shows 3:05 in glowing digits and DIARIO rests closed with its eyes closed, smiling. Calm blue moonlight, warm shadows."]
+ }
+}

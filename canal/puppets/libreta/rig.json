@@ -1,0 +1,105 @@
+{
+ "version": 2,
+ "name": "libreta",
+ "size": [
+  743,
+  1000
+ ],
+ "feetY": 998,
+ "layers": {
+  "legL": {
+   "file": "legL.png",
+   "box": [
+    181,
+    684,
+    111,
+    316
+   ],
+   "pivot": [
+    236.6,
+    717.4
+   ]
+  },
+  "legR": {
+   "file": "legR.png",
+   "box": [
+    450,
+    684,
+    111,
+    316
+   ],
+   "pivot": [
+    505.3,
+    717.4
+   ]
+  },
+  "armL": {
+   "file": "armL.png",
+   "box": [
+    0,
+    385,
+    120,
+    402
+   ],
+   "pivot": [
+    89.9,
+    408.7
+   ]
+  },
+  "armR": {
+   "file": "armR.png",
+   "box": [
+    622,
+    385,
+    121,
+    402
+   ],
+   "pivot": [
+    652.0,
+    409.0
+   ]
+  },
+  "body": {
+   "file": "body.png",
+   "box": [
+    368,
+    769,
+    6,
+    6
+   ],
+   "pivot": [
+    371.0,
+    769.5
+   ]
+  },
+  "head": {
+   "file": "head.png",
+   "box": [
+    66,
+    0,
+    611,
+    855
+   ],
+   "pivot": [
+    371.0,
+    427.5
+   ]
+  }
+ },
+ "order": [
+  "legL",
+  "legR",
+  "armL",
+  "armR",
+  "body",
+  "head"
+ ],
+ "head": {
+  "center": [
+   371.5,
+   384.75
+  ],
+  "diameter": 611.0
+ },
+ "skin": "#d2785e"
+}

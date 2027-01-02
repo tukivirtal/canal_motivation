@@ -1,0 +1,59 @@
+{
+ "refs": {
+  "DOCTOR": "https://res.cloudinary.com/ddbjsjmzj/image/upload/v1785369741/Doctor_elj6ei.png",
+  "JUAN": "https://res.cloudinary.com/ddbjsjmzj/image/upload/v1785369743/Juan_c0fmwo.png",
+  "MARIA": "https://res.cloudinary.com/ddbjsjmzj/image/upload/v1785369738/Maria_xbz18p.png",
+  "FAB": "https://res.cloudinary.com/ddbjsjmzj/image/upload/v1786060268/Fabricio_wybzwe.png",
+  "JULI": "https://res.cloudinary.com/ddbjsjmzj/image/upload/v1786060150/Juli_g3zsmb.png",
+  "GATO": "https://raw.githubusercontent.com/tukivirtal/canal_motivation/claude/peaceful-dirac-98n793/DIVAN/escenas/doctor_gato_escondido.png",
+  "FABRICIO": "https://res.cloudinary.com/ddbjsjmzj/image/upload/v1786060268/Fabricio_wybzwe.png"
+ },
+ "estilo": "Hand-drawn stick-figure cartoon for a comedy short, vertical 9:16. Keep each character EXACTLY as in the reference images: Doctor = round head, round glasses, one tuft of hair; every patient = exactly the hair and face of the reference image. Stick bodies, clean uneven black ink line. Characters are plain line drawings with pure WHITE filled heads (never skin colour); the room has flat soft colours and one accent colour, no gradients, no shading. Only the Doctor wears glasses; Juan and Juli NEVER wear glasses. The cat is small, white with black outline, one black ear, big round eyes. COMPOSITION: the top 22% is plain empty wall, the faces and action sit between 25% and 65% of the height, the bottom 30% is plain floor. No captions, no speech bubbles, no watermark, no text unless requested. Exaggerated, readable expressions. Draw the picture from scratch as one clean finished drawing, no ghosting, no leftovers of other drawings, each character and the cat appear at most once.",
+ "decorado": "absurd therapy session inside a BATHROOM: turquoise square wall tiles, a big white clawfoot bathtub full of thick white foam, a shower head above, a coral shower curtain pulled aside, a round mirror, white floor with a yellow bath mat.",
+ "cuadros": [
+  {
+   "nombre": "42_a",
+   "refs": [
+    "JUAN"
+   ],
+   "escena": "Juan alone, VERY LARGE in the foreground, sits in the bathtub covered in thick white foam up to his chest, a tall mountain of shampoo foam on his head, water falling on him, screaming with a huge open mouth into a smartphone held at his ear, panicked wide eyes. No Doctor, no cat, no other person."
+  },
+  {
+   "nombre": "42_b",
+   "refs": [
+    "DOCTOR"
+   ],
+   "escena": "Medium shot: the Doctor alone sits very calm on a green armchair placed next to the bathtub, holding an open red umbrella over himself, notepad on his lap, one eyebrow raised, some foam on the floor. Only the characters named here are in the picture; remove everybody else seen in the room reference."
+  },
+  {
+   "nombre": "42_c",
+   "refs": [
+    "JUAN",
+    "GATO"
+   ],
+   "escena": "Medium shot: Juan alone in the foam-filled bathtub, foam on his head, cheeks inflated blowing hard through his lips to imitate a car horn, turning a round toilet seat with both hands as if it were a steering wheel. The cat jumps away terrified, hair standing on end. Only the characters named here are in the picture; remove everybody else seen in the room reference."
+  },
+  {
+   "nombre": "42_d",
+   "refs": [
+    "DOCTOR"
+   ],
+   "escena": "Close-up portrait: the Doctor alone fills the frame, head and shoulders very large, sitting in the green armchair OUTSIDE the bathtub on the dry side of the bathroom, turquoise tiles and coral curtain behind him, NO bathtub visible, holding the open red umbrella above his head, sceptical look over his glasses, water drops on the lenses. Only the characters named here are in the picture; remove everybody else seen in the room reference."
+  },
+  {
+   "nombre": "42_e",
+   "refs": [
+    "JUAN"
+   ],
+   "escena": "Medium shot: Juan alone in the foam-filled bathtub, smug proud smile, winking, shampoo foam shaped like a crown on his head, holding up his smartphone. Only the characters named here are in the picture; remove everybody else seen in the room reference."
+  },
+  {
+   "nombre": "42_f",
+   "refs": [
+    "DOCTOR",
+    "GATO"
+   ],
+   "escena": "Medium shot: the Doctor alone stands next to the bathtub wearing a white bathrobe, a big mountain of shampoo foam on his head, deadpan guilty face, smartphone at his ear. The cat beside him wears a towel turban and stares at the viewer. Only the characters named here are in the picture; remove everybody else seen in the room reference."
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "refs": {
+  "DOCTOR": "https://res.cloudinary.com/ddbjsjmzj/image/upload/v1785369741/Doctor_elj6ei.png",
+  "JUAN": "https://res.cloudinary.com/ddbjsjmzj/image/upload/v1785369743/Juan_c0fmwo.png",
+  "MARIA": "https://res.cloudinary.com/ddbjsjmzj/image/upload/v1785369738/Maria_xbz18p.png",
+  "FAB": "https://res.cloudinary.com/ddbjsjmzj/image/upload/v1786060268/Fabricio_wybzwe.png",
+  "JULI": "https://res.cloudinary.com/ddbjsjmzj/image/upload/v1786060150/Juli_g3zsmb.png",
+  "GATO": "https://raw.githubusercontent.com/tukivirtal/canal_motivation/claude/peaceful-dirac-98n793/DIVAN/escenas/doctor_gato_escondido.png"
+ },
+ "estilo": "Hand-drawn stick-figure cartoon for a comedy short, vertical 9:16. Keep each character EXACTLY as in the reference images: Doctor = round head, round glasses, one tuft of hair; every patient = exactly the hair and face of the reference image. Stick bodies, clean uneven black ink line. Characters are plain line drawings with pure WHITE filled heads (never skin colour); the room has flat soft colours and one accent colour, no gradients, no shading. The cat is small, white with black outline, one black ear, big round eyes. COMPOSITION: the top 22% is plain empty wall, the faces and action sit between 25% and 65% of the height, the bottom 30% is plain floor. No captions, no speech bubbles, no watermark, no text unless requested. Exaggerated, readable expressions. Draw the picture from scratch as one clean finished drawing, no ghosting, no leftovers of other drawings, each character and the cat appear at most once.",
+ "decorado": "cosy couples therapy room at SUNSET: olive green wall, a wide window with a flat orange sky, a mustard loveseat, a pink armchair, a small round table with a tissue box, a rug with a zigzag pattern.",
+ "cuadros": [
+  {
+   "nombre": "37_a",
+   "refs": [
+    "JULI",
+    "JUAN"
+   ],
+   "escena": "Juli and Juan sit at opposite ends of the mustard loveseat. Juli is furious, arms crossed, small steam puffs from her head, looking at Juan. Juan stares into nothing with a dreamy empty smile, not paying attention at all."
+  },
+  {
+   "nombre": "37_b",
+   "refs": [
+    "DOCTOR"
+   ],
+   "escena": "Medium shot: the Doctor alone in the pink armchair leaning forward with a notepad and a pen, interested look. Only the characters named here are in the picture; remove everybody else seen in the room reference."
+  },
+  {
+   "nombre": "37_c",
+   "refs": [
+    "JUAN"
+   ],
+   "escena": "Medium shot: Juan alone on the loveseat, happy absent smile, eyes looking up, a thought bubble above his head containing a roast chicken on a plate. Only the characters named here are in the picture; remove everybody else seen in the room reference."
+  },
+  {
+   "nombre": "37_d",
+   "refs": [
+    "JULI",
+    "GATO"
+   ],
+   "escena": "Medium shot: Juli alone standing, exploding with rage, huge open mouth, arms up, bun coming undone, red angry marks around her head; the cat jumps in fright with its fur standing on end. Only the characters named here are in the picture; remove everybody else seen in the room reference."
+  },
+  {
+   "nombre": "37_e",
+   "refs": [
+    "DOCTOR"
+   ],
+   "escena": "The Doctor alone in the pink armchair, eyes closed, serene wise smile, one finger raised like a guru, the orange sunset window behind his head like a halo. Only the characters named here are in the picture; remove everybody else seen in the room reference."
+  },
+  {
+   "nombre": "37_f",
+   "refs": [
+    "JULI"
+   ],
+   "escena": "Close-up: Juli alone, hopeful teary shiny eyes, hands together under her chin. Only the characters named here are in the picture; remove everybody else seen in the room reference."
+  },
+  {
+   "nombre": "37_g",
+   "refs": [
+    "DOCTOR",
+    "JUAN",
+    "GATO"
+   ],
+   "escena": "The Doctor stands deadpan in the foreground holding out a small blank business card towards the viewer. Behind him Juan sits on the loveseat happily eating a chicken leg, and the cat stares at the chicken leg."
+  }
+ ]
+}
