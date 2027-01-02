@@ -1980,5 +1980,82 @@
     "remate"
    ]
   ]
+ },
+ {
+  "id": "46_vertical",
+  "cartel": "TERAPEUTA SINCERO\nBUSCA PACIENTES",
+  "titulo": "Bienvenido a El Diván | Terapia con humor",
+  "cola": 0.5,
+  "silencios": {
+   "2": 0.35,
+   "4": 0.2
+  },
+  "cierre": [
+   "46v_cierre",
+   3
+  ],
+  "sonidos": [
+   [
+    8,
+    "golpe.mp3",
+    0.25
+   ]
+  ],
+  "lineas": [
+   [
+    "DOCTOR",
+    "Bienvenido a El Diván. Soy terapeuta.",
+    "46v_a",
+    ""
+   ],
+   [
+    "JUAN",
+    "¿Y cura?",
+    "46v_b",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "No. Cobro.",
+    "46v_c",
+    ""
+   ],
+   [
+    "JULI",
+    "¡Nunca me escucha!",
+    "46v_d",
+    ""
+   ],
+   [
+    "JUAN",
+    "¿Qué?",
+    "46v_e",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Aquí decimos en broma lo que en casa nadie dice.",
+    "46v_f",
+    ""
+   ],
+   [
+    "JULI",
+    "¿Y después?",
+    "46v_g",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Después, lo hablan.",
+    "46v_h",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Pase. El gato ya lo está juzgando.",
+    "46v_i",
+    "remate"
+   ]
+  ]
  }
 ]

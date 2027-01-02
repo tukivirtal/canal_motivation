@@ -173,6 +173,7 @@ def armar(sh):
              + "format=yuv420p",
              "-frames:v", str(nf), "-c:v", "libx264", "-crf", "17", "-preset", "medium", out])
         t += d
+    t_cierre = t  # el cartel desaparece en la placa final
     if sh.get("cierre"):  # placa final sin voz: [imagen, segundos]
         nf = int(sh["cierre"][1] * FPS); lienzo = f"{tmp}/cierre.jpg"; imagen_lienzo(sh["cierre"][0], lienzo)
         out = f"{tmp}/cierre.mp4"; partes.append(out); t += nf / FPS
@@ -207,7 +208,7 @@ def armar(sh):
     fc.append("".join(mez) + f"amix=inputs={len(mez)}:normalize=0,apad,atrim=0:{total},loudnorm=I=-15:TP=-1.5[a]")
     ent += ["-i", f"{tmp}/video.mp4", "-i", f"{tmp}/cartel.png"]
     vi, ci = k, k + 1
-    fc.append(f"[{vi}:v][{ci}:v]overlay=0:0,subtitles='{os.path.abspath(tmp)}/subs.ass':fontsdir='{os.path.abspath('fuentes')}'[v]")
+    fc.append(f"[{vi}:v][{ci}:v]overlay=0:0:enable='lt(t,{t_cierre:.3f})',subtitles='{os.path.abspath(tmp)}/subs.ass':fontsdir='{os.path.abspath('fuentes')}'[v]")
     os.makedirs("salida/tiktok", exist_ok=True)
     run(["ffmpeg", "-y", *ent, "-filter_complex", ";".join(fc), "-map", "[v]", "-map", "[a]", "-t", str(total),
          "-c:v", "libx264", "-crf", "19", "-preset", "slow", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k",
