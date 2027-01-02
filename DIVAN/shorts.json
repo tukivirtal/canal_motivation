@@ -1842,5 +1842,65 @@
     "remate"
    ]
   ]
+ },
+ {
+  "id": "45_cinco_minutos",
+  "cartel": "\"CINCO MINUTOS\nY VOY\"",
+  "titulo": "Le dijo \"cinco minutos\"… y sigue jugando 🎮⏰ Terapia de pareja",
+  "cola": 0.6,
+  "silencios": {
+   "5": 0.25
+  },
+  "sonidos": [
+   [
+    0,
+    "despertador.mp3",
+    0.18
+   ]
+  ],
+  "lineas": [
+   [
+    "JULI",
+    "¡Me dijo cinco minutos y está jugando!",
+    "45_a",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "¿Hace cuánto?",
+    "45_b",
+    ""
+   ],
+   [
+    "JULI",
+    "¡Tres horas!",
+    "45_c",
+    ""
+   ],
+   [
+    "JUAN",
+    "¡Ya termino!",
+    "45_d",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "El tiempo lo cura todo, Juli.",
+    "45_e",
+    ""
+   ],
+   [
+    "JULI",
+    "¿A él también?",
+    "45_f",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "A él, no.",
+    "45_g",
+    "remate"
+   ]
+  ]
  }
 ]

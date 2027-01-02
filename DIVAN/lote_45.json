@@ -1,0 +1,66 @@
+{
+ "refs": {
+  "DOCTOR": "https://res.cloudinary.com/ddbjsjmzj/image/upload/v1785369741/Doctor_elj6ei.png",
+  "JUAN": "https://res.cloudinary.com/ddbjsjmzj/image/upload/v1785369743/Juan_c0fmwo.png",
+  "MARIA": "https://res.cloudinary.com/ddbjsjmzj/image/upload/v1785369738/Maria_xbz18p.png",
+  "FAB": "https://res.cloudinary.com/ddbjsjmzj/image/upload/v1786060268/Fabricio_wybzwe.png",
+  "JULI": "https://res.cloudinary.com/ddbjsjmzj/image/upload/v1786060150/Juli_g3zsmb.png",
+  "GATO": "https://raw.githubusercontent.com/tukivirtal/canal_motivation/claude/peaceful-dirac-98n793/DIVAN/escenas/doctor_gato_escondido.png"
+ },
+ "estilo": "Hand-drawn stick-figure cartoon for a comedy short, vertical 9:16. Keep each character EXACTLY as in the reference images: Doctor = round head, round glasses, one tuft of hair; every patient = exactly the hair and face of the reference image. Stick bodies, clean uneven black ink line. Characters are plain line drawings with pure WHITE filled heads (never skin colour); the room has flat soft colours and one accent colour, no gradients, no shading. Only the Doctor wears glasses; Juan and Juli NEVER wear glasses. The cat is small, white with black outline, one black ear, big round eyes. COMPOSITION: the top 22% is plain empty wall, the faces and action sit between 25% and 65% of the height, the bottom 30% is plain floor. No captions, no speech bubbles, no watermark, no text unless requested. Exaggerated, readable expressions. Draw the picture from scratch as one clean finished drawing, no ghosting, no leftovers of other drawings, each character and the cat appear at most once.",
+ "decorado": "therapist office in the evening: sky blue wall, one tall rectangular window with sunny yellow curtains and a dark evening sky, a coral pink armchair-style couch, a big round wall clock, a white floor lamp, a warm orange rug on a light wooden floor.",
+ "cuadros": [
+  {
+   "nombre": "45_a",
+   "refs": [
+    "JULI"
+   ],
+   "escena": "Juli alone, her head VERY LARGE in the foreground, comically exasperated, huge wide eyes, wide open mouth, elegantly ready to go out with a small red handbag on her shoulder and a red flower in her hair, holding a big ringing alarm clock towards the viewer, vibration lines around the clock. No glasses. No Doctor, no cat, no other person."
+  },
+  {
+   "nombre": "45_b",
+   "refs": [
+    "DOCTOR",
+    "GATO"
+   ],
+   "escena": "Medium shot: the Doctor alone, curious, looking at a big wristwatch on his stick arm, one eyebrow raised, pen behind his ear. The cat beside him also wears a tiny wristwatch. Only the characters named here are in the picture; remove everybody else seen in the room reference."
+  },
+  {
+   "nombre": "45_c",
+   "refs": [
+    "JULI",
+    "JUAN"
+   ],
+   "escena": "Wide shot: Juli stands on the left with a small red handbag, both arms stretched pointing at Juan. Juan sits on the coral couch on the right, hypnotised, holding a video game controller, with a very long white beard down to his knees, thick spider webs between his head and the couch, a small spider hanging, a plant growing out of his hair. No glasses. Exactly two people, no Doctor, no cat. Only the characters named here are in the picture; remove everybody else seen in the room reference."
+  },
+  {
+   "nombre": "45_d",
+   "refs": [
+    "JUAN"
+   ],
+   "escena": "Close-up: Juan alone, head LARGE, very long white beard, spider webs on his hair, red tired eyes with swirls fixed on something in front of him, silly happy smile, one finger raised asking for a moment, the other hand holding a video game controller. No glasses. Only the characters named here are in the picture; remove everybody else seen in the room reference."
+  },
+  {
+   "nombre": "45_e",
+   "refs": [
+    "DOCTOR"
+   ],
+   "escena": "Medium shot: the Doctor alone, serene wise smile, eyes closed, palms together like a guru, sitting cross-legged and floating a little above the coral couch, a soft glow circle behind his head. Only the characters named here are in the picture; remove everybody else seen in the room reference."
+  },
+  {
+   "nombre": "45_f",
+   "refs": [
+    "JULI"
+   ],
+   "escena": "Close-up: Juli alone, head LARGE, hopeful big shiny eyes, hands clasped together under her chin, small red handbag on her arm, a little hopeful smile. No glasses. Only the characters named here are in the picture; remove everybody else seen in the room reference."
+  },
+  {
+   "nombre": "45_g",
+   "refs": [
+    "DOCTOR",
+    "JUAN"
+   ],
+   "escena": "Medium shot: the Doctor on the left, LARGE, deadpan flat face with half-closed eyes, dusting Juan's head with a feather duster, dust cloud. Juan on the right, smaller, sits on the couch still playing with the video game controller, very long white beard and spider webs, not noticing anything. Exactly two people, no cat. Only the characters named here are in the picture; remove everybody else seen in the room reference."
+  }
+ ]
+}
