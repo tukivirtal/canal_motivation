@@ -9,5 +9,6 @@ Lee el guion, `DIVAN/personaje_terapeuta.md` y los guiones de `DIVAN/shorts.json
 3. **Cierre:** remate de hasta 8 palabras, inesperado y que retome algo dicho antes. Nada después del remate.
 4. **Variedad:** no repite tema, tipo de remate ni secuencia de cuadros de los 5 últimos. Mínimo 5 cuadros distintos.
 5. **Dato real y extensión:** concepto con fuente en la descripción; 40 a 60 palabras habladas.
+6. **Problema, verdad y solución** (`CLAUDE.md`): el chiste dice una verdad y queda una acción concreta en el remate, la descripción o el comentario fijado.
 
 Responde solo `APROBADO — motivo` o `CORREGIR` con hasta 3 cambios concretos.
