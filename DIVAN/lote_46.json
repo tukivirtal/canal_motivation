@@ -5,7 +5,8 @@
   "MARIA": "https://res.cloudinary.com/ddbjsjmzj/image/upload/v1785369738/Maria_xbz18p.png",
   "FAB": "https://res.cloudinary.com/ddbjsjmzj/image/upload/v1786060268/Fabricio_wybzwe.png",
   "JULI": "https://res.cloudinary.com/ddbjsjmzj/image/upload/v1786060150/Juli_g3zsmb.png",
-  "GATO": "https://raw.githubusercontent.com/tukivirtal/canal_motivation/claude/peaceful-dirac-98n793/DIVAN/escenas/doctor_gato_escondido.png"
+  "GATO": "https://raw.githubusercontent.com/tukivirtal/canal_motivation/claude/peaceful-dirac-98n793/DIVAN/escenas/doctor_gato_escondido.png",
+  "PAREJA": "https://tempfile.aiquickdraw.com/as/dc8c2da44a9a8aedc50c0d4e773ad077_1798854651121.png"
  },
  "estilo": "Hand-drawn stick-figure cartoon for a comedy short, horizontal widescreen 16:9. Keep each character EXACTLY as in the reference images: Doctor = round head, round glasses, one tuft of hair; every patient = exactly the hair and face of the reference image. Stick bodies, clean uneven black ink line. Characters are plain line drawings with pure WHITE filled heads (never skin colour); the room has flat soft colours and one accent colour, no gradients, no shading. Only the Doctor wears glasses; Juan and Juli NEVER wear glasses. The cat is small, white with black outline, one black ear, big round eyes. COMPOSITION: horizontal wide frame, every character and the action are close together in the CENTRE third of the width, heads fully visible with empty wall above them, faces in the upper 60% of the height, the left and right sides show only the room, the bottom 20% is plain floor. No captions, no speech bubbles, no watermark, no text unless requested. Exaggerated, readable expressions. Draw the picture from scratch as one clean finished drawing, no ghosting, no leftovers of other drawings, each character and the cat appear at most once.",
  "decorado": "charming old therapist consulting room: deep teal wall with three framed diplomas, a classic RED velvet chaise longue (therapy divan) with one raised end, a tall wooden bookcase on the far left, a wooden door on the far right, a brass floor lamp, a mustard yellow round rug on a dark wooden floor.",
@@ -57,11 +58,9 @@
   {
    "nombre": "46_h",
    "refs": [
-    "DOCTOR",
-    "JULI",
-    "JUAN"
+    "PAREJA"
    ],
-   "escena": "Medium shot: Juli and Juan sit on the red divan facing each other, holding hands, looking at each other with shy little smiles, a tiny red heart above them. The Doctor stands behind the divan between them, wearing his round glasses, calmly looking at his wristwatch. Exactly three people. Only the characters named here are in the picture; remove everybody else seen in the room reference."
+   "escena": "The same two people as in the first reference image, sitting on the red divan, with exactly the same white-filled line-art hair and plain black stick bodies, now closer together, turned towards each other, holding both hands, looking into each other's eyes with warm shy smiles, one tiny red heart floating between their heads. Exactly two people, no Doctor, no cat. Nobody wears glasses or clothes with colour."
   },
   {
    "nombre": "46_i",

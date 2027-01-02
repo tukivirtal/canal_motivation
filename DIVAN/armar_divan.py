@@ -204,7 +204,7 @@ def armar(sh):
     if sh.get("lluvia"):  # murmullo de lluvia sintetizado
         ent += ["-f", "lavfi", "-i", f"anoisesrc=color=pink:r=48000:a=0.5:d={total}"]
         fc.append(f"[{k}:a]highpass=f=500,lowpass=f=6000,volume=0.035[ll]"); mez.append("[ll]"); k += 1
-    fc.append("".join(mez) + f"amix=inputs={len(mez)}:normalize=0,atrim=0:{total},loudnorm=I=-15:TP=-1.5[a]")
+    fc.append("".join(mez) + f"amix=inputs={len(mez)}:normalize=0,apad,atrim=0:{total},loudnorm=I=-15:TP=-1.5[a]")
     ent += ["-i", f"{tmp}/video.mp4", "-i", f"{tmp}/cartel.png"]
     vi, ci = k, k + 1
     fc.append(f"[{vi}:v][{ci}:v]overlay=0:0,subtitles='{os.path.abspath(tmp)}/subs.ass':fontsdir='{os.path.abspath('fuentes')}'[v]")
