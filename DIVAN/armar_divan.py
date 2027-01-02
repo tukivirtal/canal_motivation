@@ -50,7 +50,7 @@ def imagen_lienzo(nombre, destino):
     ruta = f"personajes/{nombre}.png" if os.path.exists(f"personajes/{nombre}.png") else f"escenas/{nombre}.png"
     im = Image.open(ruta).convert("RGB")
     w, h = im.size
-    if h / w > 1.6:  # cuadro ya vertical 9:16: ocupa toda la pantalla
+    if h / w > 1.6 or W > H:  # cuadro ya vertical 9:16: ocupa toda la pantalla
         im.resize((W, H), Image.LANCZOS).save(destino, quality=95); return None
     borde = im.getpixel((int(w * .5), int(h * .97)))
     ImageDraw.Draw(im).rectangle((int(w * .80), int(h * .84), w, h), fill=borde)  # marca ✦
@@ -122,6 +122,8 @@ def ts(x):
     return f"{int(x // 3600)}:{int(x % 3600 // 60):02d}:{x % 60:05.2f}"
 
 def armar(sh):
+    global W, H
+    horiz = sh.get("horizontal"); W, H = (1920, 1080) if horiz else (1080, 1920)
     tmp = f"salida/tmp_{sh['id']}"; os.makedirs(tmp, exist_ok=True); os.makedirs("voces", exist_ok=True)
     t = 0.0; partes = []; eventos = []; audios = []; remate_t = None
     for n, (pj, texto, img, efecto) in enumerate(sh["lineas"]):
@@ -165,22 +167,26 @@ def armar(sh):
         if str(n) in sh.get("lanza", {}): llueve = lanzar(lienzo, sh["lanza"][str(n)], f"{tmp}/ll{n:02d}", nf)
         ent_v = ["-framerate", str(FPS), "-i", f"{tmp}/ll{n:02d}/%04d.jpg"] if llueve else ["-loop", "1", "-i", lienzo]
         run(["ffmpeg", "-y", *ent_v, "-vf",
-             f"scale=2160:3840,zoompan=z='{z}':x='{x}':y='{y}':d={1 if llueve else nf}:s={W}x{H}:fps={FPS},"
+             f"scale={W*2}:{H*2},zoompan=z='{z}':x='{x}':y='{y}':d={1 if llueve else nf}:s={W}x{H}:fps={FPS},"
              + ("eq=brightness='0.55*max(0,1-n/8)':eval=frame," if n in sh.get("destello", []) else "")
              + ("drawbox=color=red@0.13:t=fill:enable='lt(mod(t,0.8),0.4)',drawbox=color=blue@0.13:t=fill:enable='gte(mod(t,0.8),0.4)'," if n in sh.get("sirenas", []) else "")
              + "format=yuv420p",
              "-frames:v", str(nf), "-c:v", "libx264", "-crf", "17", "-preset", "medium", out])
         t += d
+    if sh.get("cierre"):  # placa final sin voz: [imagen, segundos]
+        nf = int(sh["cierre"][1] * FPS); lienzo = f"{tmp}/cierre.jpg"; imagen_lienzo(sh["cierre"][0], lienzo)
+        out = f"{tmp}/cierre.mp4"; partes.append(out); t += nf / FPS
+        run(["ffmpeg", "-y", "-loop", "1", "-i", lienzo, "-vf", f"fps={FPS},format=yuv420p", "-frames:v", str(nf), "-c:v", "libx264", "-crf", "17", "-preset", "medium", out])
     total = round(t, 3)
     with open(f"{tmp}/lista.txt", "w") as f:
         for p in partes: f.write(f"file '{os.path.abspath(p)}'\n")
     run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", f"{tmp}/lista.txt", "-c", "copy", f"{tmp}/video.mp4"])
-    if SIN_CARTEL: Image.new("RGBA", (W, H), (0, 0, 0, 0)).save(f"{tmp}/cartel.png")
+    if SIN_CARTEL or not sh.get("cartel"): Image.new("RGBA", (W, H), (0, 0, 0, 0)).save(f"{tmp}/cartel.png")
     else: cartel_png(sh["cartel"], f"{tmp}/cartel.png")
     ass = ["[Script Info]", "ScriptType: v4.00+", f"PlayResX: {W}", f"PlayResY: {H}", "WrapStyle: 2", "",
            "[V4+ Styles]",
            "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
-           "Style: Sub,Anton,96,&H00FFFFFF,&H00FFFFFF,&H00141414,&H80000000,0,0,0,0,100,100,1,0,1,8,3,2,70,70,520,1",
+           f"Style: Sub,Anton,{84 if horiz else 96},&H00FFFFFF,&H00FFFFFF,&H00141414,&H80000000,0,0,0,0,100,100,1,0,1,8,3,2,70,70,{70 if horiz else 520},1",
            "", "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"] + eventos
     open(f"{tmp}/subs.ass", "w").write("\n".join(ass) + "\n")
     # audio: voces en su lugar + remate

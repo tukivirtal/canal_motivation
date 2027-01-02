@@ -1,0 +1,74 @@
+{
+ "refs": {
+  "DOCTOR": "https://res.cloudinary.com/ddbjsjmzj/image/upload/v1785369741/Doctor_elj6ei.png",
+  "JUAN": "https://res.cloudinary.com/ddbjsjmzj/image/upload/v1785369743/Juan_c0fmwo.png",
+  "MARIA": "https://res.cloudinary.com/ddbjsjmzj/image/upload/v1785369738/Maria_xbz18p.png",
+  "FAB": "https://res.cloudinary.com/ddbjsjmzj/image/upload/v1786060268/Fabricio_wybzwe.png",
+  "JULI": "https://res.cloudinary.com/ddbjsjmzj/image/upload/v1786060150/Juli_g3zsmb.png",
+  "GATO": "https://raw.githubusercontent.com/tukivirtal/canal_motivation/claude/peaceful-dirac-98n793/DIVAN/escenas/doctor_gato_escondido.png"
+ },
+ "estilo": "Hand-drawn stick-figure cartoon for a comedy short, horizontal widescreen 16:9. Keep each character EXACTLY as in the reference images: Doctor = round head, round glasses, one tuft of hair; every patient = exactly the hair and face of the reference image. Stick bodies, clean uneven black ink line. Characters are plain line drawings with pure WHITE filled heads (never skin colour); the room has flat soft colours and one accent colour, no gradients, no shading. Only the Doctor wears glasses; Juan and Juli NEVER wear glasses. The cat is small, white with black outline, one black ear, big round eyes. COMPOSITION: horizontal wide frame, every character and the action are close together in the CENTRE third of the width, heads fully visible with empty wall above them, faces in the upper 60% of the height, the left and right sides show only the room, the bottom 20% is plain floor. No captions, no speech bubbles, no watermark, no text unless requested. Exaggerated, readable expressions. Draw the picture from scratch as one clean finished drawing, no ghosting, no leftovers of other drawings, each character and the cat appear at most once.",
+ "decorado": "charming old therapist consulting room: deep teal wall with three framed diplomas, a classic RED velvet chaise longue (therapy divan) with one raised end, a tall wooden bookcase on the far left, a wooden door on the far right, a brass floor lamp, a mustard yellow round rug on a dark wooden floor.",
+ "cuadros": [
+  {
+   "nombre": "46_a",
+   "refs": [
+    "DOCTOR"
+   ],
+   "escena": "The Doctor stands in the centre in front of the red divan, medium-large, facing the viewer, arms open wide in a theatrical welcome, polite little smile, one eyebrow raised, a notepad in one hand. No cat, no other person."
+  },
+  {
+   "nombre": "46_b",
+   "refs": [
+    "JUAN"
+   ],
+   "escena": "Medium shot: Juan alone lies back on the red divan, head raised and turned to the viewer, big hopeful shiny eyes, hands clasped. No glasses. Only the characters named here are in the picture; remove everybody else seen in the room reference."
+  },
+  {
+   "nombre": "46_c",
+   "refs": [
+    "DOCTOR"
+   ],
+   "escena": "Medium shot: the Doctor alone, deadpan flat face, half-closed eyes behind his round glasses, holding out a card payment terminal towards the viewer, a long paper receipt curls down from it to the floor. Only the characters named here are in the picture; remove everybody else seen in the room reference."
+  },
+  {
+   "nombre": "46_d",
+   "refs": [
+    "JULI",
+    "JUAN"
+   ],
+   "escena": "Medium shot: Juli and Juan sit together on the red divan. Juli on the left shouts with a huge open mouth at Juan, pointing at his ear. Juan on the right looks straight ahead, completely absent, happy silly smile, a little butterfly on his head. No glasses. Exactly two people. Only the characters named here are in the picture; remove everybody else seen in the room reference."
+  },
+  {
+   "nombre": "46_e",
+   "refs": [
+    "JUAN"
+   ],
+   "escena": "Close-up: Juan alone, head LARGE, slowly pulling a big cork plug out of his ear, blank confused face, mouth slightly open. No glasses. Only the characters named here are in the picture; remove everybody else seen in the room reference."
+  },
+  {
+   "nombre": "46_g",
+   "refs": [
+    "JULI",
+    "JUAN"
+   ],
+   "escena": "Medium shot: Juli and Juan sit side by side on the red divan, leaning forward towards the viewer, both curious with wide eyes, Juli with one finger on her chin. No glasses. Exactly two people. Only the characters named here are in the picture; remove everybody else seen in the room reference."
+  },
+  {
+   "nombre": "46_h",
+   "refs": [
+    "DOCTOR",
+    "JULI",
+    "JUAN"
+   ],
+   "escena": "Medium shot: Juli and Juan sit on the red divan facing each other, holding hands, looking at each other with shy little smiles, a tiny red heart above them. The Doctor stands behind the divan between them, wearing his round glasses, calmly looking at his wristwatch. Exactly three people. Only the characters named here are in the picture; remove everybody else seen in the room reference."
+  },
+  {
+   "nombre": "46_i",
+   "refs": [
+    "GATO"
+   ],
+   "escena": "The cat alone, LARGE in the centre, sits upright on the red divan like a judge, wearing tiny round glasses and a small black judge robe, one paw on a little wooden gavel, staring at the viewer with a very severe half-closed judging look. No people. Only the characters named here are in the picture; remove everybody else seen in the room reference."
+  }
+ ]
+}

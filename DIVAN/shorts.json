@@ -1902,5 +1902,83 @@
     "remate"
    ]
   ]
+ },
+ {
+  "id": "46_presentacion",
+  "horizontal": true,
+  "cartel": "",
+  "titulo": "Bienvenido a El Diván | Terapia con humor",
+  "cola": 0.5,
+  "silencios": {
+   "2": 0.35,
+   "4": 0.2
+  },
+  "cierre": [
+   "46_cierre",
+   3
+  ],
+  "sonidos": [
+   [
+    8,
+    "golpe.mp3",
+    0.25
+   ]
+  ],
+  "lineas": [
+   [
+    "DOCTOR",
+    "Bienvenido a El Diván. Soy terapeuta.",
+    "46_a",
+    ""
+   ],
+   [
+    "JUAN",
+    "¿Y cura?",
+    "46_b",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "No. Cobro.",
+    "46_c",
+    ""
+   ],
+   [
+    "JULI",
+    "¡Nunca me escucha!",
+    "46_d",
+    ""
+   ],
+   [
+    "JUAN",
+    "¿Qué?",
+    "46_e",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Aquí decimos en broma lo que en casa nadie dice.",
+    "46_f",
+    ""
+   ],
+   [
+    "JULI",
+    "¿Y después?",
+    "46_g",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Después, lo hablan.",
+    "46_h",
+    ""
+   ],
+   [
+    "DOCTOR",
+    "Pase. El gato ya lo está juzgando.",
+    "46_i",
+    "remate"
+   ]
+  ]
  }
 ]

@@ -7,6 +7,7 @@ AQUI = os.path.dirname(os.path.abspath(__file__)); os.chdir(AQUI)
 CANDADO = threading.Lock()
 TAREAS = (sys.argv[1] if len(sys.argv) > 1 else "x.json").replace(".json", "_tareas.json")  # un archivo por lote
 BARATO = os.environ.get("BARATO") == "1"  # nano-banana-edit, bastante más barato
+FORMATO = os.environ.get("FORMATO", "9:16")
 API = "https://api.kie.ai/api/v1/jobs/"
 def api(ruta, body=None):
     r = urllib.request.Request(API + ruta, json.dumps(body).encode() if body else None,
@@ -18,8 +19,8 @@ def crear(nombre, prompt, refs):
         T = json.load(open(TAREAS)) if os.path.exists(TAREAS) else {}
         tid = T.get(nombre)
         if not tid:
-            if BARATO: cuerpo = {"model": "google/nano-banana-edit", "input": {"prompt": prompt, "image_urls": refs, "image_size": "9:16", "output_format": "png"}}
-            else: cuerpo = {"model": "nano-banana-pro", "input": {"prompt": prompt, "image_input": refs, "aspect_ratio": "9:16", "resolution": "2K", "output_format": "png"}}
+            if BARATO: cuerpo = {"model": "google/nano-banana-edit", "input": {"prompt": prompt, "image_urls": refs, "image_size": FORMATO, "output_format": "png"}}
+            else: cuerpo = {"model": "nano-banana-pro", "input": {"prompt": prompt, "image_input": refs, "aspect_ratio": FORMATO, "resolution": "2K", "output_format": "png"}}
             d = api("createTask", cuerpo)
             if d.get("code") != 200: print("ERROR", nombre, d, flush=True); return None
             tid = T[nombre] = d["data"]["taskId"]; json.dump(T, open(TAREAS, "w"), indent=1)
